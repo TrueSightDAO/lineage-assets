@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "count": 3,
-  "generated_at": "2026-12-06T19:46:58Z",
+  "count": 4,
+  "generated_at": "2026-12-06T19:52:06Z",
   "source": "gary-mac truesight_media_courier",
   "daemon_running": true,
   "items": [
@@ -11,6 +11,12 @@
       "status": "uploading",
       "sha256": "e6fb314dcf84d0704869ecb0cb97579c87f399e378a452d191f57c52287a91cc",
       "added_at": "2026-11-04T15:15:03Z"
+    },
+    {
+      "filename": "rhythm_and_stones_chocolate_tasting.zip",
+      "size_bytes": 393385362,
+      "status": "queued",
+      "added_at": "2026-12-06T19:48:42Z"
     },
     {
       "filename": "santos_2026.zip",
