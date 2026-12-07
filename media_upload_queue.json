@@ -1,16 +1,8 @@
 {
   "status": "success",
-  "count": 1,
-  "generated_at": "2026-12-07T20:43:08Z",
+  "count": 0,
+  "generated_at": "2026-12-07T20:48:14Z",
   "source": "gary-mac truesight_media_courier",
   "daemon_running": true,
-  "items": [
-    {
-      "filename": "zeebo_camp_rebuild_quartize_and_drink_cacao.zip",
-      "size_bytes": 509507499,
-      "status": "uploading",
-      "sha256": "923dda9824b4d6a168d95f266fafbfdb94683c527f226f5e407b993bc2fb1f01",
-      "added_at": "2026-12-06T19:45:10Z"
-    }
-  ]
+  "items": []
 }
