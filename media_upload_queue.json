@@ -1,7 +1,7 @@
 {
   "status": "success",
   "count": 2,
-  "generated_at": "2026-12-07T16:26:03Z",
+  "generated_at": "2026-12-07T16:31:09Z",
   "source": "gary-mac truesight_media_courier",
   "daemon_running": true,
   "items": [
@@ -9,6 +9,7 @@
       "filename": "schooliepalooza_2026.zip",
       "size_bytes": 4763486251,
       "status": "uploading",
+      "sha256": "2bf1e9fd54117bb29a25c4137b1a03b92362acce52cbb6e4dfcd6ce0d8480ab6",
       "added_at": "2026-12-06T19:58:18Z"
     },
     {
