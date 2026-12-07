@@ -1,14 +1,15 @@
 {
   "status": "success",
   "count": 5,
-  "generated_at": "2026-12-07T03:43:33Z",
+  "generated_at": "2026-12-07T03:48:41Z",
   "source": "gary-mac truesight_media_courier",
   "daemon_running": true,
   "items": [
     {
       "filename": "bombay_beach_2025_2026.zip",
       "size_bytes": 1366421954,
-      "status": "queued",
+      "status": "uploading",
+      "sha256": "d6aa051ea8146ce1f469954cd601655dd5a8633f1b353e406850d7e930a601fd",
       "added_at": "2026-12-07T03:35:08Z"
     },
     {
