@@ -1,17 +1,10 @@
 {
   "status": "success",
-  "count": 7,
-  "generated_at": "2026-12-07T03:38:29Z",
+  "count": 5,
+  "generated_at": "2026-12-07T03:43:33Z",
   "source": "gary-mac truesight_media_courier",
   "daemon_running": true,
   "items": [
-    {
-      "filename": "2026_cic.zip",
-      "size_bytes": 3878494163,
-      "status": "uploading",
-      "sha256": "e6fb314dcf84d0704869ecb0cb97579c87f399e378a452d191f57c52287a91cc",
-      "added_at": "2026-11-04T15:15:03Z"
-    },
     {
       "filename": "bombay_beach_2025_2026.zip",
       "size_bytes": 1366421954,
@@ -29,12 +22,6 @@
       "size_bytes": 393385362,
       "status": "queued",
       "added_at": "2026-12-06T19:48:42Z"
-    },
-    {
-      "filename": "santos_2026.zip",
-      "size_bytes": 592519528,
-      "status": "queued",
-      "added_at": "2026-10-24T02:28:50Z"
     },
     {
       "filename": "schooliepalooza_2026.zip",
