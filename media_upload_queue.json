@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "count": 6,
-  "generated_at": "2026-12-06T20:02:11Z",
+  "count": 7,
+  "generated_at": "2026-12-07T03:38:29Z",
   "source": "gary-mac truesight_media_courier",
   "daemon_running": true,
   "items": [
@@ -11,6 +11,12 @@
       "status": "uploading",
       "sha256": "e6fb314dcf84d0704869ecb0cb97579c87f399e378a452d191f57c52287a91cc",
       "added_at": "2026-11-04T15:15:03Z"
+    },
+    {
+      "filename": "bombay_beach_2025_2026.zip",
+      "size_bytes": 1366421954,
+      "status": "queued",
+      "added_at": "2026-12-07T03:35:08Z"
     },
     {
       "filename": "cooking_in_my_car_making_cactus_soup.zip",
