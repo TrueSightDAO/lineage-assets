@@ -1,21 +1,15 @@
 {
   "status": "success",
-  "count": 2,
-  "generated_at": "2026-12-07T16:31:09Z",
+  "count": 1,
+  "generated_at": "2026-12-07T20:43:08Z",
   "source": "gary-mac truesight_media_courier",
   "daemon_running": true,
   "items": [
     {
-      "filename": "schooliepalooza_2026.zip",
-      "size_bytes": 4763486251,
-      "status": "uploading",
-      "sha256": "2bf1e9fd54117bb29a25c4137b1a03b92362acce52cbb6e4dfcd6ce0d8480ab6",
-      "added_at": "2026-12-06T19:58:18Z"
-    },
-    {
       "filename": "zeebo_camp_rebuild_quartize_and_drink_cacao.zip",
       "size_bytes": 509507499,
-      "status": "queued",
+      "status": "uploading",
+      "sha256": "923dda9824b4d6a168d95f266fafbfdb94683c527f226f5e407b993bc2fb1f01",
       "added_at": "2026-12-06T19:45:10Z"
     }
   ]
