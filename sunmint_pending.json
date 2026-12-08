@@ -1,23 +1,7 @@
 {
   "status": "success",
-  "count": 542,
+  "count": 541,
   "items": [
-    {
-      "telegram_message_id": "Edgar_20260903083548_015",
-      "submitted_name": "Sophia Truesight",
-      "planting_date": "2026-09-03",
-      "photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20260902_bomsucesso_tree08.jpg",
-      "photo_hash": "0b23e5e78a14a060",
-      "latitude": "-3.094178",
-      "longitude": "-52.095142",
-      "coord_source": "submitted",
-      "species": "Cacau - Hybrid",
-      "status": "NEW",
-      "submission_source": "autopilot-sophia",
-      "program": "",
-      "request_txid": "mUVSeEkXvKwaRaq3ajyuggOaGyO2NokqzhNRhmfuSqqY/wPdRnV9Yq4IR923/Ip0air5GjQ8LYyaqJ+c85xCDoJgNSZm92S9/8uKqe7uOmgmyQcu91HnDMgj+3znr5xrlNvy+wNYH1zUhleMjSAYSxJAOy8QAXeJLPysE4PdmR596OtqMcpZnkZ1M6V4Ao185ns29Xzz43uoF7S25EzP2TNxi/+aikAG0izSSzcT1eFqqejH3IcWkzybFRC0ssifc16UXD2lO5luhzLvnHfpbS5bFhGi+X6/cdp0M4jfa2Y8VH4kI6MOgaZepk+gdb+EFNGinjcAOrB7x/FQcAr64A==",
-      "recipient_pk_hash": ""
-    },
     {
       "telegram_message_id": "Edgar_20260903083551_017",
       "submitted_name": "Sophia Truesight",
