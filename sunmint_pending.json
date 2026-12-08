@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "count": 541,
+  "count": 538,
   "items": [
     {
       "telegram_message_id": "Edgar_20260903083551_017",
@@ -771,22 +771,6 @@
       "recipient_pk_hash": ""
     },
     {
-      "telegram_message_id": "Edgar_20260908011216_185",
-      "submitted_name": "Sophia Truesight",
-      "planting_date": "2026-09-08",
-      "photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20260908011216_186.jpg",
-      "photo_hash": "e1713355cc8d6339",
-      "latitude": "-3.389906",
-      "longitude": "-51.850992",
-      "coord_source": "submitted",
-      "species": "Cacau - Hybrid",
-      "status": "NEW",
-      "submission_source": "autopilot-sophia",
-      "program": "",
-      "request_txid": "EO9tqRuf4KHJZ7oHKo5Qma4rWEF+MD+D2EEyRpv4wn7eRUJ6Z5EfF8IIjkBRg5vxDdETldH40uW5/fPWx/VWBD08sSgZyguq4a0HaSRmqPW38WZFWF9V9jq8sCv3qou1Txkg74X1rPVJ3fMTKjB3WYVLlqzPKB/2D7DIfP/VV/hWvOct5GcgkfmVU3XXt/NQSVjoLuvkLBRlW8XSFFQqqCpgt3gseWRcl6qGrWziterKOxxBYsG4YpdbjON+0fZpybyziLIIH571T98ArZj34nWHjzhXI3PzrymUqzK2gRoTg8WE6n+uiq+VLh1yt+TUDYgrCIUSZXU9/2hhghC65A==",
-      "recipient_pk_hash": ""
-    },
-    {
       "telegram_message_id": "Edgar_20260908011221_187",
       "submitted_name": "Sophia Truesight",
       "planting_date": "2026-09-08",
@@ -864,22 +848,6 @@
       "submission_source": "autopilot-sophia",
       "program": "",
       "request_txid": "AyggUPfc4ZZmCJm44gjT6UWyxxacPZgxwojLISmjTnyOuZ0gLbMeaEIR7AXt/hTHtzzNboJpISsg4UibjrET2w+USwP6i469YGoGPFhFAJ8w3c1yw1iHhxyV8d1zpjID42zcQ8UyMbQ7EY92w70UsUc1jMwpMLH7dS1mJhObj25AuUUXDgKDcSbAYAkIaedCVgmIiHBjUhXL17X+T9iuzoUqOiiLZQ2FrkLXA4M14VwdUnqMsklLFyffIKwL27h8mCTGmRHuRyE+19cJbk8FuJjwid7F5wnyYy42WVHbajknemL8W+sw5inTx738idxLOnTrMSKGcXOJ7u9qOsOADQ==",
-      "recipient_pk_hash": ""
-    },
-    {
-      "telegram_message_id": "Edgar_20260908011242_197",
-      "submitted_name": "Sophia Truesight",
-      "planting_date": "2026-09-08",
-      "photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20260908011242_198.jpg",
-      "photo_hash": "8db324cc8e9a194f",
-      "latitude": "-3.389906",
-      "longitude": "-51.850997",
-      "coord_source": "submitted",
-      "species": "Cacau - Hybrid",
-      "status": "NEW",
-      "submission_source": "autopilot-sophia",
-      "program": "",
-      "request_txid": "UcxziywqEgjvnJnsJWr3zIwN0x8UZ2Jjm0Zfu5ud/f6Q5E8Eac/vxJpNelNHVNjdHEDAnR/+ZW5laAd/9TN7YgwwngsyhWckN45uzdmr25t1KyBpBgsKfJjCL9UHYwUHUhbc6VzfPnRXhoXBb1XYvoM4xMKE2PukidlV+28BZOUEVxTC1+PhX0vcd70Ejr/20KnQgK7RWwrhOuoH3dSpxgaPJFgEmgvwpQewBUw4zlD0QKcR3im16KvAN26qdsKgQeQif2pfP7Wru1P06P9NXligQfNzoe4MHtQSdK5WMeW/G/8FStNNKBBwpT4mm4iKqO9lWDBK+T0lP9aRrtC59A==",
       "recipient_pk_hash": ""
     },
     {
@@ -1184,22 +1152,6 @@
       "submission_source": "autopilot-sophia",
       "program": "",
       "request_txid": "EydfoXUb1ww64jOtgMIU67axA+6viNr4WEi8KaJxq9ksWId0Se3YgYpuC7KuTjXqG6+twT58mX5wnG0IM6gEujoQc9jFWYwe2bHPYwBVgXXsUa58Z0EXfABwj4jFl2/z/VmJl4J/KBSgZvsvvQ5zeiXjTzFoJQ9dLrF8ldkTLohaZMDic3e/W9kI8pmUOyzJGZtf4/5GMlx4DVx+lkkRyZtsCm4gaXN0zdyX0xzEc+kz1k4uRQN+a/OwtY8qM7rt8Lt4ilPUvU3+vGhrTjhrEEo720Qtf0CkUSmynbhLNFlulhgrmOsNSir5qxcEDrsg7f5giAzv6bJE5qdZgqLyDA==",
-      "recipient_pk_hash": ""
-    },
-    {
-      "telegram_message_id": "Edgar_20260908011412_237",
-      "submitted_name": "Sophia Truesight",
-      "planting_date": "2026-09-08",
-      "photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20260908011412_238.jpg",
-      "photo_hash": "1c4fde1d6d6d5d1c",
-      "latitude": "-3.389714",
-      "longitude": "-51.852519",
-      "coord_source": "submitted",
-      "species": "Cacau - Hybrid",
-      "status": "NEW",
-      "submission_source": "autopilot-sophia",
-      "program": "",
-      "request_txid": "W+1mnMjnqlofSRKG9Tf3jCvVLlTmQyvDrNTeYZn5lptSdF2Y+4uLjNEH3onn5XuD9VPzEIhTw5LgmWYxWldaM7/ElBH2uEopyLTxtMwoRCM9p8/JatnLEu1WYyMOWhLsxmciL7OP1dKwnG14eeOJ87rw5IBfAC78qUh7Fhn2xcq5xqbiw5R1xkjvDYJ42WCumoC+OHsRhStjcv7WPFq3OOy7+20vP8DCimq0vBM+zGROzj/iP5JsZDu1ocmJNFfiGCNzv1YKpuzwtazuJI+MrB8NjArFVKuTxVKrM3ioR24EvyPvBiN7FY8R1Vcxr8WMGOPgW9bwi/OSaawHEor/QA==",
       "recipient_pk_hash": ""
     },
     {
