@@ -1,16 +1,8 @@
 {
   "status": "success",
-  "count": 1,
-  "generated_at": "2026-12-09T21:57:25Z",
+  "count": 0,
+  "generated_at": "2026-12-11T20:56:16Z",
   "source": "gary-mac truesight_media_courier",
   "daemon_running": true,
-  "items": [
-    {
-      "filename": "boondockers_bash_healing_sessions.zip",
-      "size_bytes": 358189763,
-      "status": "uploading",
-      "sha256": "ffc5224b760526889cb202f82db1ea0bcf91988051c430b9d2a8a2bb848f876b",
-      "added_at": "2026-12-09T21:52:16Z"
-    }
-  ]
+  "items": []
 }
