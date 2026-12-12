@@ -1,16 +1,8 @@
 {
   "status": "success",
-  "count": 1,
-  "generated_at": "2026-12-12T20:30:34Z",
+  "count": 0,
+  "generated_at": "2026-12-12T20:50:39Z",
   "source": "gary-mac truesight_media_courier",
   "daemon_running": true,
-  "items": [
-    {
-      "filename": "boondockers_bash_2026_winter_sao_jorge_beans_to_drink.zip",
-      "size_bytes": 847895315,
-      "status": "uploading",
-      "sha256": "05e76b887c5297e98052579945a0edcb90ba9fa7bfdff8a6762c5b6df87edfb4",
-      "added_at": "2026-12-12T20:25:23Z"
-    }
-  ]
+  "items": []
 }
