@@ -1,10 +1,10 @@
 {
   "qr_id": "2025_20261025_43",
-  "asset_type": "cacao_bag",
+  "asset_type": "tree",
   "schema_version": "v0",
   "minted_at": "2026-10-25",
   "minted_by": "Gary Teh",
-  "status": "MINTED",
+  "status": "ASSIGNED_TO_TREE",
   "current_holder": null,
   "lineage": {
     "farm": "Jesus do Deus",
@@ -13,7 +13,15 @@
     "harvest_year": "2025",
     "sku": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261025 | San Francisco - AGL13",
     "product_image": "https://agroverse.shop/assets/images/products/81-dark-chocolate-bar-50g-packaging.jpg",
-    "price": "10"
+    "price": "10",
+    "planted_at": "2026-09-08",
+    "latitude": "-3.3898333",
+    "longitude": "-51.8510139",
+    "planting_video_url": "",
+    "seedling_photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20260908011143_172.jpg",
+    "location_text": "https://github.com/TrueSightDAO/lineage-assets/blob/main/pngs/2025_20261025_43.png",
+    "linked_tree": "Edgar_20260908011143_171",
+    "linked_at": "2026-11-30T07:49:47.355Z"
   },
   "events": [
     {
@@ -21,16 +29,22 @@
       "at": "2026-10-25",
       "by": "Gary Teh",
       "notes": "QR generated and registered on Agroverse QR codes sheet"
+    },
+    {
+      "type": "planted",
+      "at": "2026-09-08",
+      "by": "Gary Teh",
+      "notes": "Tree planted in the field"
     }
   ],
-  "owner_email_hash": null,
-  "owner_email_present": false,
-  "sheet_row": 1858,
-  "sheet_url": "https://docs.google.com/spreadsheets/d/1GE7PUq-UT6x2rBN-Q2ksogbWpgyuh2SaxJyG_uEK6PU/edit#gid=472328231&range=A1858",
+  "owner_email_hash": "3ae2058b60c1b284",
+  "owner_email_present": true,
+  "sheet_row": 1857,
+  "sheet_url": "https://docs.google.com/spreadsheets/d/1GE7PUq-UT6x2rBN-Q2ksogbWpgyuh2SaxJyG_uEK6PU/edit#gid=472328231&range=A1857",
   "current_landing_page": "https://agroverse.shop/shipments/agl13/index.html",
   "qr_image_url": "https://raw.githubusercontent.com/TrueSightDAO/lineage-assets/main/pngs/2025_20261025_43.png",
   "scan_target": "https://truesight.me/qr/?id=2025_20261025_43",
   "edgar_resolve_url": "https://edgar.truesight.me/agroverse/qr-code-check?qr_code=2025_20261025_43",
-  "_seeded_at": "2026-11-27T02:46:49Z",
+  "_seeded_at": "2026-12-12T20:02:40Z",
   "_source": "seed_from_sheet.py"
 }

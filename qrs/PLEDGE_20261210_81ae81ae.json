@@ -1,0 +1,47 @@
+{
+  "qr_id": "PLEDGE_20261210_81ae81ae",
+  "asset_type": "tree",
+  "schema_version": "v0",
+  "minted_at": "2026-12-10",
+  "minted_by": "Sophia Truesight",
+  "status": "SOLD",
+  "current_holder": null,
+  "lineage": {
+    "farm": "",
+    "state": "",
+    "country": "",
+    "harvest_year": "",
+    "sku": "SunMint Tree Planting Pledge - QR Code",
+    "product_image": "",
+    "price": "5",
+    "planted_at": null,
+    "latitude": "",
+    "longitude": "",
+    "planting_video_url": "",
+    "seedling_photo_url": "",
+    "location_text": "https://github.com/TrueSightDAO/qr_codes/blob/main/PLEDGE_20261210_81ae81ae.png"
+  },
+  "events": [
+    {
+      "type": "minted",
+      "at": "2026-12-10",
+      "by": "Sophia Truesight",
+      "notes": "QR generated and registered on Agroverse QR codes sheet"
+    },
+    {
+      "type": "sold",
+      "by": "AGL4",
+      "notes": "Per Agroverse QR codes sheet status"
+    }
+  ],
+  "owner_email_hash": "6ee7a2508a8db139",
+  "owner_email_present": true,
+  "sheet_row": 2054,
+  "sheet_url": "https://docs.google.com/spreadsheets/d/1GE7PUq-UT6x2rBN-Q2ksogbWpgyuh2SaxJyG_uEK6PU/edit#gid=472328231&range=A2054",
+  "current_landing_page": "https://agroverse.shop/sunmint-pledge",
+  "qr_image_url": "https://raw.githubusercontent.com/TrueSightDAO/lineage-assets/main/pngs/PLEDGE_20261210_81ae81ae.png",
+  "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_81ae81ae",
+  "edgar_resolve_url": "https://edgar.truesight.me/agroverse/qr-code-check?qr_code=PLEDGE_20261210_81ae81ae",
+  "_seeded_at": "2026-12-12T20:02:40Z",
+  "_source": "seed_from_sheet.py"
+}

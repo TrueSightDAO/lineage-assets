@@ -1,10 +1,10 @@
 {
   "qr_id": "2024PAULO_20251008",
-  "asset_type": "cacao_bag",
+  "asset_type": "tree",
   "schema_version": "v0",
   "minted_at": "2025-10-01",
-  "minted_by": "Kirsten Ritschel",
-  "status": "MINTED",
+  "minted_by": "Gary Teh",
+  "status": "ASSIGNED_TO_TREE",
   "current_holder": null,
   "lineage": {
     "farm": "La do Sitio",
@@ -13,14 +13,28 @@
     "harvest_year": "2024",
     "sku": "Ceremonial Cacao Kraft Pouch - 20250219006 | Cacao Mass | 200 grams | Paulo 2024 | Santos 018-2025 016-2025 || Ilheus - AGL8 + 047-3175-3223 - San Francisco",
     "product_image": "https://static.wixstatic.com/media/0e2cde_43e4787aafc14e8b95fe84b826eecf7b~mv2.jpg/v1/fill/w_900,h_900,al_c,q_85,enc_avif,quality_auto/0e2cde_43e4787aafc14e8b95fe84b826eecf7b~mv2.jpg",
-    "price": "25"
+    "price": "25",
+    "planted_at": "2026-09-03",
+    "latitude": "-3.094178",
+    "longitude": "-52.095142",
+    "planting_video_url": "",
+    "seedling_photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20260902_bomsucesso_tree08.jpg",
+    "location_text": "https://github.com/TrueSightDAO/tokenomics/tree/main/python_scripts/agroverse_qr_code_generator/package_qr_codes/compiled_La_do_Sitio_2024PAULO_20251008.png",
+    "linked_tree": "Edgar_20260903083548_015",
+    "linked_at": "2026-12-08T03:31:34.762Z"
   },
   "events": [
     {
       "type": "minted",
       "at": "2025-10-01",
-      "by": "Kirsten Ritschel",
+      "by": "Gary Teh",
       "notes": "QR generated and registered on Agroverse QR codes sheet"
+    },
+    {
+      "type": "planted",
+      "at": "2026-09-03",
+      "by": "Gary Teh",
+      "notes": "Tree planted in the field"
     }
   ],
   "owner_email_hash": null,
@@ -31,6 +45,6 @@
   "qr_image_url": "https://raw.githubusercontent.com/TrueSightDAO/lineage-assets/main/pngs/2024PAULO_20251008.png",
   "scan_target": "https://truesight.me/qr/?id=2024PAULO_20251008",
   "edgar_resolve_url": "https://edgar.truesight.me/agroverse/qr-code-check?qr_code=2024PAULO_20251008",
-  "_seeded_at": "2026-11-27T02:46:49Z",
+  "_seeded_at": "2026-12-12T20:02:40Z",
   "_source": "seed_from_sheet.py"
 }

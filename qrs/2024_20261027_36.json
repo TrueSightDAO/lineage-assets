@@ -1,10 +1,10 @@
 {
   "qr_id": "2024_20261027_36",
-  "asset_type": "cacao_bag",
+  "asset_type": "tree",
   "schema_version": "v0",
   "minted_at": "2026-10-27",
-  "minted_by": "Sophia Truesight",
-  "status": "MINTED",
+  "minted_by": "Gary Teh",
+  "status": "ASSIGNED_TO_TREE",
   "current_holder": null,
   "lineage": {
     "farm": "Oscar's Farm",
@@ -13,24 +13,38 @@
     "harvest_year": "2024",
     "sku": "Agroverse 81% Cacao Chocolate Bar 50g | Oscar Cacao Nibs | Kirsten 20261027 | San Francisco - MAIN",
     "product_image": "",
-    "price": "10"
+    "price": "10",
+    "planted_at": "2026-09-08",
+    "latitude": "-3.3898667",
+    "longitude": "-51.8510778",
+    "planting_video_url": "",
+    "seedling_photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20260908011201_180.jpg",
+    "location_text": "",
+    "linked_tree": "Edgar_20260908011201_179",
+    "linked_at": "2026-11-30T07:49:58.283Z"
   },
   "events": [
     {
       "type": "minted",
       "at": "2026-10-27",
-      "by": "Sophia Truesight",
+      "by": "Gary Teh",
       "notes": "QR generated and registered on Agroverse QR codes sheet"
+    },
+    {
+      "type": "planted",
+      "at": "2026-09-08",
+      "by": "Gary Teh",
+      "notes": "Tree planted in the field"
     }
   ],
-  "owner_email_hash": null,
-  "owner_email_present": false,
-  "sheet_row": 2009,
-  "sheet_url": "https://docs.google.com/spreadsheets/d/1GE7PUq-UT6x2rBN-Q2ksogbWpgyuh2SaxJyG_uEK6PU/edit#gid=472328231&range=A2009",
+  "owner_email_hash": "3ae2058b60c1b284",
+  "owner_email_present": true,
+  "sheet_row": 2008,
+  "sheet_url": "https://docs.google.com/spreadsheets/d/1GE7PUq-UT6x2rBN-Q2ksogbWpgyuh2SaxJyG_uEK6PU/edit#gid=472328231&range=A2008",
   "current_landing_page": "https://agroverse.shop/shipments/agl4",
   "qr_image_url": "https://raw.githubusercontent.com/TrueSightDAO/lineage-assets/main/pngs/2024_20261027_36.png",
   "scan_target": "https://truesight.me/qr/?id=2024_20261027_36",
   "edgar_resolve_url": "https://edgar.truesight.me/agroverse/qr-code-check?qr_code=2024_20261027_36",
-  "_seeded_at": "2026-11-17T02:26:20Z",
+  "_seeded_at": "2026-12-12T20:02:40Z",
   "_source": "seed_from_sheet.py"
 }
