@@ -23,6 +23,7 @@
     "linked_tree": "Edgar_20260903083555_019",
     "linked_at": "2026-09-24T19:13:17.929Z"
   },
+  "tree_guardian_name": "Gaia Lu",
   "events": [
     {
       "type": "minted",
@@ -50,6 +51,6 @@
   "qr_image_url": "https://raw.githubusercontent.com/TrueSightDAO/lineage-assets/main/pngs/2023SA_81PB_20260412_1.png",
   "scan_target": "https://truesight.me/qr/?id=2023SA_81PB_20260412_1",
   "edgar_resolve_url": "https://edgar.truesight.me/agroverse/qr-code-check?qr_code=2023SA_81PB_20260412_1",
-  "_seeded_at": "2026-10-28T11:35:44Z",
+  "_seeded_at": "2026-12-12T20:08:41Z",
   "_source": "seed_from_sheet.py"
 }

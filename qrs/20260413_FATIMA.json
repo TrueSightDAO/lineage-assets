@@ -21,6 +21,7 @@
     "seedling_photo_url": "",
     "location_text": "https://github.com/TrueSightDAO/tokenomics/tree/main/python_scripts/agroverse_qr_code_generator/package_qr_codes/compiled_La_do_Sitio_20260413_FATIMA.png"
   },
+  "tree_guardian_name": "",
   "events": [
     {
       "type": "minted",
@@ -42,6 +43,6 @@
   "qr_image_url": "https://raw.githubusercontent.com/TrueSightDAO/lineage-assets/main/pngs/20260413_FATIMA.png",
   "scan_target": "https://truesight.me/qr/?id=20260413_FATIMA",
   "edgar_resolve_url": "https://edgar.truesight.me/agroverse/qr-code-check?qr_code=20260413_FATIMA",
-  "_seeded_at": "2026-09-25T18:36:28Z",
+  "_seeded_at": "2026-12-12T20:08:41Z",
   "_source": "seed_from_sheet.py"
 }

@@ -21,6 +21,7 @@
     "seedling_photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20260822_130000_FOUNDERHAUS_GROUP.jpg",
     "location_text": "https://github.com/TrueSightDAO/lineage-assets/blob/main/pngs/2024OSCAR_CT_20260820_34.png"
   },
+  "tree_guardian_name": "",
   "events": [
     {
       "type": "minted",
@@ -37,6 +38,6 @@
   "qr_image_url": "https://raw.githubusercontent.com/TrueSightDAO/lineage-assets/main/pngs/2024OSCAR_CT_20260820_34.png",
   "scan_target": "https://truesight.me/qr/?id=2024OSCAR_CT_20260820_34",
   "edgar_resolve_url": "https://edgar.truesight.me/agroverse/qr-code-check?qr_code=2024OSCAR_CT_20260820_34",
-  "_seeded_at": "2026-10-25T05:59:52Z",
+  "_seeded_at": "2026-12-12T20:08:41Z",
   "_source": "seed_from_sheet.py"
 }

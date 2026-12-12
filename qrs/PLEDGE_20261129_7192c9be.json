@@ -21,6 +21,7 @@
     "seedling_photo_url": "",
     "location_text": "https://github.com/TrueSightDAO/qr_codes/blob/main/PLEDGE_20261129_7192c9be.png"
   },
+  "tree_guardian_name": "",
   "events": [
     {
       "type": "minted",
@@ -42,6 +43,6 @@
   "qr_image_url": "https://raw.githubusercontent.com/TrueSightDAO/lineage-assets/main/pngs/PLEDGE_20261129_7192c9be.png",
   "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261129_7192c9be",
   "edgar_resolve_url": "https://edgar.truesight.me/agroverse/qr-code-check?qr_code=PLEDGE_20261129_7192c9be",
-  "_seeded_at": "2026-12-12T20:02:40Z",
+  "_seeded_at": "2026-12-12T20:08:41Z",
   "_source": "seed_from_sheet.py"
 }

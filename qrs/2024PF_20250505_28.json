@@ -23,6 +23,7 @@
     "linked_tree": "Edgar_20260903083528_005",
     "linked_at": "2026-09-24T19:40:52.169Z"
   },
+  "tree_guardian_name": "Kirsten Ritschel",
   "events": [
     {
       "type": "minted",
@@ -45,6 +46,6 @@
   "qr_image_url": "https://raw.githubusercontent.com/TrueSightDAO/lineage-assets/main/pngs/2024PF_20250505_28.png",
   "scan_target": "https://truesight.me/qr/?id=2024PF_20250505_28",
   "edgar_resolve_url": "https://edgar.truesight.me/agroverse/qr-code-check?qr_code=2024PF_20250505_28",
-  "_seeded_at": "2026-10-24T14:51:03Z",
+  "_seeded_at": "2026-12-12T20:08:41Z",
   "_source": "seed_from_sheet.py"
 }

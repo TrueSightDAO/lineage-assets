@@ -21,6 +21,7 @@
     "seedling_photo_url": "",
     "location_text": "https://github.com/TrueSightDAO/tokenomics/tree/main/python_scripts/agroverse_qr_code_generator/package_qr_codes/compiled_Sacred_Earth_Farms_20250829_SEF_113.png"
   },
+  "tree_guardian_name": "",
   "events": [
     {
       "type": "minted",
@@ -37,6 +38,6 @@
   "qr_image_url": "https://raw.githubusercontent.com/TrueSightDAO/lineage-assets/main/pngs/20250829_SEF_113.png",
   "scan_target": "https://truesight.me/qr/?id=20250829_SEF_113",
   "edgar_resolve_url": "https://edgar.truesight.me/agroverse/qr-code-check?qr_code=20250829_SEF_113",
-  "_seeded_at": "2026-09-25T18:00:26Z",
+  "_seeded_at": "2026-12-12T20:08:41Z",
   "_source": "seed_from_sheet.py"
 }
