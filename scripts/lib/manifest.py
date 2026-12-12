@@ -69,9 +69,14 @@ COL = {
     "price":            19,
     "manager":          20,
     "ledger_name":      21,
-    # NOTE: indexes 22-35 are deliberately absent. 22-27 are tracking/date
-    # columns the manifest does not carry; 28-34 (Linked Plot ID, Tree Guardian
-    # Name, Tree ID, Tree Planted Plot*, Buyer Name) are pending their own
+    # KAN-251: col AD (index 29) = "Tree Guardian Name". Emitted as the
+    # top-level tree_guardian_name for tree assets only -- build_trees_index
+    # .tree_facts() reads that exact key to populate the My Trees cache, so
+    # without this the cache's guardian_name is permanently "".
+    "tree_guardian_name": 29,
+    # NOTE: indexes 22-28 and 30-35 are deliberately absent. 22-27 are
+    # tracking/date columns the manifest does not carry; 28 (Linked Plot ID)
+    # and 30-34 (Tree ID, Tree Planted Plot*, Buyer Name) are pending their own
     # emission PR; 35 (Tree Guardian Email) is NEVER published -- see
     # NEVER_PUBLISHED_COLUMNS above.
 }
@@ -233,6 +238,11 @@ def build_manifest(
         "status":               status,
         "current_holder":       current_holder,
         "lineage":              lineage,
+        # KAN-251: tree-only, top-level (where tree_facts() reads it). Scoped to
+        # asset_type == "tree" so the ~1.5k cacao_bag manifests do not churn.
+        # The guardian EMAIL (col AJ) is a different column, never published.
+        **({"tree_guardian_name": cell(row, "tree_guardian_name")}
+           if asset_type == "tree" else {}),
         "events":               build_events(row, asset_type),
         # Peppered blind index (HMAC-SHA256(pepper, normalized email)). Same
         # email -> same token, so the app can match "my bags" without the email
