@@ -81,6 +81,11 @@ def main() -> None:
         help="skip build_index.py (seed manifests only)",
     )
     ap.add_argument(
+        "--no-trees",
+        action="store_true",
+        help="skip build_trees_index.py (do not rebuild the My Trees cache)",
+    )
+    ap.add_argument(
         "--push",
         action="store_true",
         help="commit + push when the tree is dirty (default: report only)",
@@ -107,6 +112,26 @@ def main() -> None:
     _run([sys.executable, "scripts/seed_from_sheet.py", "--execute"], repo, env=env)
     if not args.no_index:
         _run([sys.executable, "scripts/build_index.py"], repo, env=env)
+
+    # 2b. rebuild the per-buyer My Trees cache from the manifests just written.
+    #
+    # WHY THIS IS HERE: trees/ is a DERIVED artefact -- build_trees_index.py
+    # reads qrs/<id>.json. It used to be built by hand, so it silently rotted:
+    # on 2026-12-12 trees/ held 37 tree entries and 0 guardian names while the
+    # fresh qrs/ held 95 and 22. A manual step is a step that stops happening.
+    # It must run AFTER the seed, or it publishes the previous run's names.
+    # It needs no secret: it groups by the already-published owner_email_hash.
+    if not args.no_trees:
+        _run(
+            [
+                sys.executable,
+                "scripts/build_trees_index.py",
+                "--qrs-dir", "qrs",
+                "--out-dir", "trees",
+            ],
+            repo,
+            env=env,
+        )
 
     # 3. commit only if something actually moved
     status = subprocess.run(
