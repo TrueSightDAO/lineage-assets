@@ -1,6 +1,6 @@
 {
   "schema_version": "v0",
-  "generated_at": "2026-12-11T04:51:25Z",
+  "generated_at": "2026-12-12T21:22:20Z",
   "owner_email_hash": "0a8a4f084e0fe8cd",
   "tree_count": 4,
   "trees": [
@@ -30,7 +30,7 @@
       "seedling_photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20260902_bomsucesso_tree06.jpg",
       "planting_video_url": "",
       "certificate_url": "",
-      "guardian_name": "",
+      "guardian_name": "Elizabeth Wong",
       "linked_tree": "Edgar_20260903083540_011",
       "scan_target": "https://truesight.me/qr/?id=2024OSR_81PB_20260412_4"
     },
@@ -45,7 +45,7 @@
       "seedling_photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20260902_bomsucesso_tree01.jpg",
       "planting_video_url": "",
       "certificate_url": "",
-      "guardian_name": "",
+      "guardian_name": "Aria Lu",
       "linked_tree": "Edgar_20260903083411_001",
       "scan_target": "https://truesight.me/qr/?id=2024OSR_81PB_20260412_3"
     },
@@ -60,7 +60,7 @@
       "seedling_photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20260902_bomsucesso_tree10.jpg",
       "planting_video_url": "",
       "certificate_url": "",
-      "guardian_name": "",
+      "guardian_name": "Gaia Lu",
       "linked_tree": "Edgar_20260903083555_019",
       "scan_target": "https://truesight.me/qr/?id=2023SA_81PB_20260412_1"
     }

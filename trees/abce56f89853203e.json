@@ -1,0 +1,38 @@
+{
+  "schema_version": "v0",
+  "generated_at": "2026-12-12T21:22:20Z",
+  "owner_email_hash": "abce56f89853203e",
+  "tree_count": 2,
+  "trees": [
+    {
+      "qr_id": "2025_20261025_40",
+      "farm": "Jesus do Deus",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "ASSIGNED_TO_TREE",
+      "planted_at": "2026-09-08",
+      "minted_at": "2026-10-25",
+      "seedling_photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20260908011043_148.jpg",
+      "planting_video_url": "",
+      "certificate_url": "",
+      "guardian_name": "Cheetara Stanley",
+      "linked_tree": "Edgar_20260908011043_147",
+      "scan_target": "https://truesight.me/qr/?id=2025_20261025_40"
+    },
+    {
+      "qr_id": "2024_20261027_31",
+      "farm": "Oscar's Farm",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "ASSIGNED_TO_TREE",
+      "planted_at": "2026-09-08",
+      "minted_at": "2026-10-27",
+      "seedling_photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20260908011123_164.jpg",
+      "planting_video_url": "",
+      "certificate_url": "",
+      "guardian_name": "Josh Scott",
+      "linked_tree": "Edgar_20260908011123_163",
+      "scan_target": "https://truesight.me/qr/?id=2024_20261027_31"
+    }
+  ]
+}
