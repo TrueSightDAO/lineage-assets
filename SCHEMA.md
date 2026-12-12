@@ -63,6 +63,40 @@ without the email ever being stored or published:
 - Trade-off: equal tokens publicly link one owner's bags to *each other* (not
   to their identity) -- inherent to a blind index, accepted deliberately.
 
+### The guardian email is NEVER published
+
+The sheet's `Tree Guardian Email` column (currently **`AJ`**, added 2026-12-12
+under KAN-251) is a **real address supplied by the buyer**, and it is the only
+raw email this system ever holds. It follows a deliberately different rule from
+`owner_email_hash`:
+
+- **Sheet only.** It lives in the `Agroverse QR codes` tab and nowhere else.
+  It is never copied into `qrs/<qr_id>.json`, never into `trees/`, never into
+  a cert PDF path, never into an event payload that gets committed.
+- Unlike the *owner* email -- which is published as a blind index so buyers can
+  find their own assets -- the guardian email has **no published form at all**.
+  There is no token, no hash, no partial. The guardian's consent covers *one
+  certificate email*, not a public artefact.
+- **Enforced, not documented.** `scripts/lib/manifest.py` carries an explicit
+  `NEVER_PUBLISHED_COLUMNS` list, and index `35` is deliberately **absent** from
+  the `COL` map so `cell(row, ...)` cannot reach it. A test
+  (`tests/test_guardian_email_never_published.py`) fails the build if the value
+  appears anywhere in a built manifest, if anyone maps it into `COL`, or if any
+  published file contains an `@`.
+- Certificate PDFs are routinely named with the buyer's address, so **URL and
+  filename fields are scanned too**, not just the obvious email fields.
+
+If a future change wants the guardian's name published (the *name*, not the
+address, is already published as `tree_guardian_name` from column `AD`) that is a
+different field with a different risk profile -- do not relax this rule to
+achieve it.
+
+> On this tab note three similarly-named columns that are **different fields**:
+> `AC` `Linked Plot ID`, `AF` `Tree Planted Plot ID`, `AG` `Tree Planted Plot
+> Name`. Resolve columns by header label, never by position -- `seed_from_sheet.py`
+> validates the live header against `EXPECTED_HEADERS` and **fails closed** on
+> any drift.
+
 ## Asset-type extensions
 
 ### `cacao_bag` (v0 — shipping today)

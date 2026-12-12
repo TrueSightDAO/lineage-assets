@@ -31,6 +31,21 @@ SCHEMA_VERSION = "v0"
 SHEET_ID = "1GE7PUq-UT6x2rBN-Q2ksogbWpgyuh2SaxJyG_uEK6PU"
 QR_TAB_GID = "472328231"  # tab: "Agroverse QR codes"
 
+# Columns the header contract TRACKS (so layout drift is caught) but which must
+# NEVER be emitted into a published manifest.
+#
+# `Tree Guardian Email` (col AJ, index 35) is the optional guardian contact
+# address the buyer supplies so their guardian can receive a certificate. It is
+# the ONLY raw email column that may ever legitimately reach this code path
+# (`Owner Email`, col L, is reduced to a peppered blind index). It is stored in
+# the ledger sheet and nowhere else: `qrs/*.json` and `trees/*.json` are
+# public GitHub artifacts.
+#
+# Tracking-but-not-emitting is deliberate. Do not "fix" the asymmetry by adding
+# it to COL below -- tests/test_guardian_email_never_published.py fails if you
+# do. See SCHEMA.md "PII" section and KAN-251.
+NEVER_PUBLISHED_COLUMNS: tuple[str, ...] = ("Tree Guardian Email",)
+
 COL = {
     "qr_id":             0,
     "landing_page":      1,
@@ -54,6 +69,11 @@ COL = {
     "price":            19,
     "manager":          20,
     "ledger_name":      21,
+    # NOTE: indexes 22-35 are deliberately absent. 22-27 are tracking/date
+    # columns the manifest does not carry; 28-34 (Linked Plot ID, Tree Guardian
+    # Name, Tree ID, Tree Planted Plot*, Buyer Name) are pending their own
+    # emission PR; 35 (Tree Guardian Email) is NEVER published -- see
+    # NEVER_PUBLISHED_COLUMNS above.
 }
 
 def cell(row: list, key: str) -> str:

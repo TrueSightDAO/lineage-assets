@@ -97,6 +97,20 @@ EXPECTED_HEADERS: dict[int, str] = {
     25: "Stripe Session ID",
     26: "Sold Date",
     27: "Tree Planted Notification Sent Date",
+    # --- Added KAN-251. The tab grew from 28 to 36 columns and the contract
+    # was never extended, so EVERY sync run failed the drift gate ("UNEXPECTED
+    # column ..."), leaving the cache frozen. The contract is the drift alarm:
+    # it must track every live column or it alarms permanently and gets
+    # silenced. Tracking a column here means "the layout is known", NOT "this
+    # column is published" -- see NEVER_PUBLISHED_COLUMNS in lib/manifest.py.
+    28: "Linked Plot ID",
+    29: "Tree Guardian Name",
+    30: "Tree ID",
+    31: "Tree Planted Plot ID",
+    32: "Tree Planted Plot Name",
+    33: "Tree Planted Farm Name",
+    34: "Buyer Name",
+    35: "Tree Guardian Email",  # sheet-only. NEVER published. See manifest.py
 }
 
 
