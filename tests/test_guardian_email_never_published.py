@@ -112,3 +112,41 @@ def test_owner_email_still_reduces_to_a_blind_index():
     blob = json.dumps(manifest)
     assert "buyer@example.com" not in blob
     assert "owner_email_hash" in manifest
+
+
+def _tree_row(planted="2026-01-21", guardian="Gary Teh"):
+    """Minimal TREE-shaped sheet row. Index 13 (tree_planted_at) makes
+    infer_asset_type() return 'tree'; index 29 = col AD (guardian name);
+    index 35 = col AJ (guardian EMAIL -- must never be published)."""
+    row = [""] * 36
+    row[0] = "TEST_QR"
+    row[3] = "SOLD"
+    row[4] = "FARM"
+    row[13] = planted
+    row[29] = guardian
+    row[35] = "SECRET@example.com"
+    return row
+
+
+def test_tree_assets_emit_guardian_name_from_col_ad():
+    """build_trees_index.tree_facts() reads manifest['tree_guardian_name'],
+    so the builder MUST emit col AD for tree assets or the My Trees cache
+    guardian_name is permanently empty."""
+    man = build_manifest(_tree_row(), sheet_row=2)
+    assert man["asset_type"] == "tree"
+    assert man["tree_guardian_name"] == "Gary Teh"
+
+
+def test_non_tree_assets_do_not_carry_guardian_name():
+    """Scoped to trees so the ~1.5k cacao_bag manifests don't churn."""
+    man = build_manifest(_tree_row(planted=""), sheet_row=3)
+    assert man["asset_type"] == "cacao_bag"
+    assert "tree_guardian_name" not in man
+
+
+def test_guardian_email_never_published_even_when_present():
+    """Col AJ is populated on the same row as AD; only AD may escape."""
+    for planted in ("2026-01-21", ""):
+        blob = json.dumps(build_manifest(_tree_row(planted=planted), sheet_row=2))
+        assert "SECRET@example.com" not in blob
+        assert "@" not in blob
