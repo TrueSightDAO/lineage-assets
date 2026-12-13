@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-12T21:36:27Z",
+  "generated_at": "2026-12-13T07:29:53Z",
   "source": "build_index.py",
   "qr_count": 2070,
   "by_status": {
-    "SOLD": 702,
-    "MINTED": 1214,
-    "ASSIGNED_TO_TREE": 25,
+    "SOLD": 704,
+    "MINTED": 1210,
+    "ASSIGNED_TO_TREE": 27,
     "INVALIDATED": 4,
     "EXPENSED": 4,
     "VOID": 1,
@@ -14,8 +14,8 @@
     "GIFT": 3
   },
   "by_asset_type": {
-    "tree": 598,
-    "cacao_bag": 1472
+    "tree": 600,
+    "cacao_bag": 1470
   },
   "qrs": [
     {
@@ -3471,8 +3471,8 @@
     },
     {
       "qr_id": "2024_20261027_12",
-      "asset_type": "cacao_bag",
-      "status": "MINTED",
+      "asset_type": "tree",
+      "status": "ASSIGNED_TO_TREE",
       "farm": "Oscar's Farm",
       "country": "Brazil",
       "harvest_year": "2024",
@@ -4066,8 +4066,8 @@
     },
     {
       "qr_id": "2025_20261025_19",
-      "asset_type": "cacao_bag",
-      "status": "MINTED",
+      "asset_type": "tree",
+      "status": "ASSIGNED_TO_TREE",
       "farm": "Jesus do Deus",
       "country": "Brazil",
       "harvest_year": "2025",
@@ -32916,15 +32916,15 @@
     {
       "qr_id": "2024OSCAR_20250826_NIBS_12",
       "asset_type": "cacao_bag",
-      "status": "MINTED",
+      "status": "SOLD",
       "farm": "Oscar Farm",
       "country": "Brazil",
       "harvest_year": "2024",
-      "product": "8 Ounce Package Kraft Pouch - Ilheus, Brazil 2024",
+      "product": "8 Ounce Package Kraft Pouch  CP340992735BR",
       "product_image": "https://static.wixstatic.com/media/0e2cde_d2ec9b7e92c547019e90739efe3e8d96~mv2.jpeg/v1/fill/w_1000,h_1000,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/0e2cde_d2ec9b7e92c547019e90739efe3e8d96~mv2.jpeg",
       "price": "25",
-      "owner_email_present": false,
-      "owner_email_hash": "",
+      "owner_email_present": true,
+      "owner_email_hash": "dd8be0e80d51dad8",
       "sheet_url": "https://docs.google.com/spreadsheets/d/1GE7PUq-UT6x2rBN-Q2ksogbWpgyuh2SaxJyG_uEK6PU/edit#gid=472328231&range=A392",
       "minted_at": "2025-06-24",
       "current_holder": null,
@@ -33103,15 +33103,15 @@
     {
       "qr_id": "2024OSCAR_20250826_NIBS_11",
       "asset_type": "cacao_bag",
-      "status": "MINTED",
+      "status": "SOLD",
       "farm": "Oscar Farm",
       "country": "Brazil",
       "harvest_year": "2024",
-      "product": "8 Ounce Package Kraft Pouch - Ilheus, Brazil 2024",
+      "product": "8 Ounce Package Kraft Pouch  CP340992735BR",
       "product_image": "https://static.wixstatic.com/media/0e2cde_d2ec9b7e92c547019e90739efe3e8d96~mv2.jpeg/v1/fill/w_1000,h_1000,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/0e2cde_d2ec9b7e92c547019e90739efe3e8d96~mv2.jpeg",
       "price": "25",
-      "owner_email_present": false,
-      "owner_email_hash": "",
+      "owner_email_present": true,
+      "owner_email_hash": "dd8be0e80d51dad8",
       "sheet_url": "https://docs.google.com/spreadsheets/d/1GE7PUq-UT6x2rBN-Q2ksogbWpgyuh2SaxJyG_uEK6PU/edit#gid=472328231&range=A391",
       "minted_at": "2025-06-24",
       "current_holder": null,
