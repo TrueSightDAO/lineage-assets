@@ -1,8 +1,15 @@
 {
   "status": "success",
-  "count": 0,
-  "generated_at": "2026-12-12T20:50:39Z",
+  "count": 1,
+  "generated_at": "2026-12-13T16:38:47Z",
   "source": "gary-mac truesight_media_courier",
   "daemon_running": true,
-  "items": []
+  "items": [
+    {
+      "filename": "costume_night_boondockers_2026.zip",
+      "size_bytes": 420919296,
+      "status": "queued",
+      "added_at": "2026-12-13T16:37:44Z"
+    }
+  ]
 }
