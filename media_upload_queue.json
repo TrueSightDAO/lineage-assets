@@ -1,16 +1,15 @@
 {
   "status": "success",
   "count": 1,
-  "generated_at": "2026-12-13T16:43:52Z",
+  "generated_at": "2026-12-14T01:40:45Z",
   "source": "gary-mac truesight_media_courier",
   "daemon_running": true,
   "items": [
     {
-      "filename": "costume_night_boondockers_2026.zip",
-      "size_bytes": 420919296,
-      "status": "uploading",
-      "sha256": "a7ea733df35a4fc084f1b75030f58a1e5c8d9604cd5abdcedaa514592665fde3",
-      "added_at": "2026-12-13T16:37:44Z"
+      "filename": "boondocker_2026_cacao_preparation_chat.zip",
+      "size_bytes": 243576277,
+      "status": "queued",
+      "added_at": "2026-12-14T01:37:21Z"
     }
   ]
 }
