@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "count": 535,
+  "count": 538,
   "items": [
     {
       "telegram_message_id": "Edgar_20260903083551_017",
@@ -8560,6 +8560,54 @@
       "submission_source": "https://cfr.truesight.me/",
       "program": "crf-anapu",
       "request_txid": "XYBKPs0RbJdlKFSa0yampoQTOBWoeosbEIq0qArfSMIXmFkab+Y8M+d5vdLmD4CqT8x2/4D4Xme3L4fWvR7JYvlwPyIR8e1QWsOuAr7/txKapNe5kfi4aqnDEpgyQxmEHP0wSX+RB/FEDxiiQAhtpxdtDN6ufkpAWDebJAGTLC9n8pmy4XOPviRR0QvK6QdFn62+QSx0o/W9mwXP9UZf+8dTV9NOx6XVcygx2A2QRhajju2T4k0jo0FzPRUQB8qUJ4FfJ3Un3duQ1uPXX4DLzH3/ByMh5jY2Ns+saUKmBKnvy6kAioEkOpEkxsTFTwTH0WYgDs18D1USLg8vfT/EQw==",
+      "recipient_pk_hash": "pk-qkejKJJW3IAD"
+    },
+    {
+      "telegram_message_id": "Edgar_20261214101910_003",
+      "submitted_name": "",
+      "planting_date": "2026-12-14",
+      "photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20261023084245_MIIBIjANBgkqhkiG9w0B.jpg",
+      "photo_hash": "3d391d557b3bf666",
+      "latitude": "-3.522422",
+      "longitude": "-51.575752",
+      "coord_source": "burnin",
+      "species": "Cacao - Forestero",
+      "status": "NEW",
+      "submission_source": "https://cfr.truesight.me/",
+      "program": "crf-anapu",
+      "request_txid": "B2c9k1bVY1w2VNJYpW7Rxi5+5PoMLrG3pAQRV1VVFhGEetUE8MJH/4t61m8mtAFoowB680aBbs+Dr1t86+z6NL0l2Tf7DrlExq1FxZ0ewAad8sOlqpaca2r3WqIw7F41V1+pm3/js/rCaK2PO8+eQ4RYH1VHZdGTbRM5fhCnt2G64dpdTEhQzNGIM3OiBY0Nen+ER7kRpOncKJtp9pR/541+4iy0TsbuQtX/poKaopZCwIlaBFUoAIF4hnZ++KRPDVRYsh1E0EC/bBBroqZiDilSaFbMBQjJSb4YRkXpvViQGXo+0oYal6Fn2DLC809G91Bp7l7F7hczwYLVK/1nLQ==",
+      "recipient_pk_hash": "pk-qkejKJJW3IAD"
+    },
+    {
+      "telegram_message_id": "Edgar_20261214101922_007",
+      "submitted_name": "",
+      "planting_date": "2026-12-14",
+      "photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20261023084253_MIIBIjANBgkqhkiG9w0B.jpg",
+      "photo_hash": "93120aa8285862e5",
+      "latitude": "-3.522422",
+      "longitude": "-51.575752",
+      "coord_source": "burnin",
+      "species": "Cacao - Forestero",
+      "status": "NEW",
+      "submission_source": "https://cfr.truesight.me/",
+      "program": "crf-anapu",
+      "request_txid": "VB/OFwE27IZS7xg8YjMeYjj+/mQgTqv4CppNGYXk6MJmBS/NHyMShLrJ6zCS6INOn0JsFv0OINr0beNYkM/ryDSfi8DkZG7tBCD4tzo3u3TlBB1L110o1MelsNXbq9u+z+5Ju4OBKIraQNG/HiMR0FAStbKlwsaV2H5msGofZQhV3t85Z32htEeJEJA3NO76QIKl9ql6MANSEkH0CfkwQuH/6L0pRv1tpT7I67IepXD8gG+XSDtTCkUhVGCO1C6OEnnHgtOFy1yxugOoNJuOEQk7v8qtIqdptOyLxvu/Yox1SXn7ZdmtkEoocyPifCBZyDIRB6JlsSzQ8TfeQggvhQ==",
+      "recipient_pk_hash": "pk-qkejKJJW3IAD"
+    },
+    {
+      "telegram_message_id": "Edgar_20261214101929_009",
+      "submitted_name": "",
+      "planting_date": "2026-12-14",
+      "photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20261023084303_MIIBIjANBgkqhkiG9w0B.jpg",
+      "photo_hash": "1c9c9872b2f0e366",
+      "latitude": "-3.522422",
+      "longitude": "-51.575752",
+      "coord_source": "burnin",
+      "species": "Cacao - Forestero",
+      "status": "NEW",
+      "submission_source": "https://cfr.truesight.me/",
+      "program": "crf-anapu",
+      "request_txid": "lCuxlwj0w5KgUc5U6o/O1rJNX1mZy10Y3knSXYrhs8ZyIgmhMorDdkTfl9TbABZpFn0o+QWBmHtSWO/sRpR9u2O4XIPf1z7lMMoup0o3fRmYb78j34m7P+QzJcElJV4r8Z6HVakqTmqkKmRp0Y9oR2oZLFJejyFWhUpPqVu60wXpwzHh2jbu0X7YLXgMSgXHiINTxe0l1iydxRkBaoht1cuNonCTbPCK+s2cmnTdPaRhwG78Fscba7N77FVxgDfdZRMokqj4sHxW3oqiQYAym5LspVyg7/i1jASoGfiYDlYNwRccoPL1udmt/Gx0LmhQKZzcbIwBwu7BHidN9Hz+Iw==",
       "recipient_pk_hash": "pk-qkejKJJW3IAD"
     }
   ]
