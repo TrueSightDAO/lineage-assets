@@ -1,16 +1,8 @@
 {
   "status": "success",
-  "count": 1,
-  "generated_at": "2026-12-14T01:55:56Z",
+  "count": 0,
+  "generated_at": "2026-12-14T02:31:04Z",
   "source": "gary-mac truesight_media_courier",
   "daemon_running": true,
-  "items": [
-    {
-      "filename": "boondockers_bash_2026_opening_night.zip",
-      "size_bytes": 1021162573,
-      "status": "uploading",
-      "sha256": "661c43d876823febd66115742d3b38bf9133349d54ce54ceb7691779a5cf6231",
-      "added_at": "2026-12-14T01:51:25Z"
-    }
-  ]
+  "items": []
 }
