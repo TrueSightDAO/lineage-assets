@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-14T10:39:44Z",
+  "generated_at": "2026-12-15T07:55:41Z",
   "source": "build_index.py",
   "qr_count": 2070,
   "by_status": {
-    "SOLD": 703,
-    "MINTED": 1210,
-    "ASSIGNED_TO_TREE": 28,
+    "SOLD": 705,
+    "MINTED": 1207,
+    "ASSIGNED_TO_TREE": 29,
     "INVALIDATED": 4,
     "EXPENSED": 4,
     "VOID": 1,
@@ -14,8 +14,8 @@
     "GIFT": 3
   },
   "by_asset_type": {
-    "tree": 601,
-    "cacao_bag": 1469
+    "tree": 602,
+    "cacao_bag": 1468
   },
   "qrs": [
     {
@@ -3149,15 +3149,15 @@
     {
       "qr_id": "2024_20261027_3",
       "asset_type": "cacao_bag",
-      "status": "MINTED",
+      "status": "SOLD",
       "farm": "Oscar's Farm",
       "country": "Brazil",
       "harvest_year": "2024",
       "product": "Agroverse 81% Cacao Chocolate Bar 50g | Oscar Cacao Nibs | Kirsten 20261027 | San Francisco - MAIN",
       "product_image": "",
       "price": "10",
-      "owner_email_present": false,
-      "owner_email_hash": "",
+      "owner_email_present": true,
+      "owner_email_hash": "a8373fb42938f961",
       "sheet_url": "https://docs.google.com/spreadsheets/d/1GE7PUq-UT6x2rBN-Q2ksogbWpgyuh2SaxJyG_uEK6PU/edit#gid=472328231&range=A1975",
       "minted_at": "2026-10-27",
       "current_holder": null,
@@ -4135,15 +4135,15 @@
     {
       "qr_id": "2025_20261025_13",
       "asset_type": "cacao_bag",
-      "status": "MINTED",
+      "status": "SOLD",
       "farm": "Jesus do Deus",
       "country": "Brazil",
       "harvest_year": "2025",
       "product": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261025 | San Francisco - AGL13",
       "product_image": "https://agroverse.shop/assets/images/products/81-dark-chocolate-bar-50g-packaging.jpg",
       "price": "10",
-      "owner_email_present": false,
-      "owner_email_hash": "",
+      "owner_email_present": true,
+      "owner_email_hash": "a8373fb42938f961",
       "sheet_url": "https://docs.google.com/spreadsheets/d/1GE7PUq-UT6x2rBN-Q2ksogbWpgyuh2SaxJyG_uEK6PU/edit#gid=472328231&range=A1836",
       "minted_at": "2026-10-25",
       "current_holder": null,
@@ -20335,8 +20335,8 @@
     },
     {
       "qr_id": "2024PAULO_20251011",
-      "asset_type": "cacao_bag",
-      "status": "MINTED",
+      "asset_type": "tree",
+      "status": "ASSIGNED_TO_TREE",
       "farm": "La do Sitio",
       "country": "Brazil",
       "harvest_year": "2024",
