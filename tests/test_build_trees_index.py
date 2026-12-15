@@ -204,3 +204,142 @@ def test_trees_sorted_newest_planted_first():
     )
     ids = [t["qr_id"] for t in aggs["0a8a4f084e0fe8cd"]["trees"]]
     assert ids == ["new", "old"]
+
+
+# --- Stage 1 (KAN-276): purchased-but-unlinked QR codes ----------------------
+#
+# A bag is NOT a tree. The pending block exists so the buyer can SEE the bar
+# they bought and name a guardian -- never so the bag is published as a tree.
+
+
+def bag(**over):
+    m = {
+        "qr_id": "2024_20261027_3",
+        "asset_type": "cacao_bag",
+        "status": "SOLD",
+        "minted_at": "2026-10-27",
+        "owner_email_hash": "0a8a4f084e0fe8cd",
+        "owner_email_present": True,
+        "scan_target": "https://truesight.me/qr/?id=2024_20261027_3",
+        "lineage": {
+            "farm": "Oscar's Farm",
+            "state": "Bahia",
+            "country": "Brazil",
+            "price": "10",
+            "product_image": "",
+        },
+        "events": [
+            {"type": "minted", "at": "2026-10-27"},
+            {"type": "sold", "by": "Gary Teh"},
+        ],
+    }
+    m.update(over)
+    return m
+
+
+def test_purchased_bag_reaches_the_owners_pending_block():
+    aggs, _ = b.build_aggregates([bag()])
+    payload = aggs["0a8a4f084e0fe8cd"]
+    assert payload["pending_count"] == 1
+    assert [p["qr_id"] for p in payload["pending"]] == ["2024_20261027_3"]
+    assert payload["pending"][0]["status"] == "SOLD"
+    assert payload["pending"][0]["farm"] == "Oscar's Farm"
+
+
+def test_pending_bag_is_never_published_as_a_tree():
+    """The whole point of a separate block: no bag in trees[], ever."""
+    aggs, meta = b.build_aggregates([bag()])
+    assert aggs["0a8a4f084e0fe8cd"]["trees"] == []
+    assert aggs["0a8a4f084e0fe8cd"]["tree_count"] == 0
+    assert meta["tree_count"] == 0
+    assert meta["skipped_not_tree"] == 1
+
+
+def test_owner_with_only_pending_still_gets_a_file(tmp_path):
+    """A buyer who has never had a tree linked must still get a payload."""
+    aggs, meta = b.build_aggregates([bag()])
+    written = b.write_outputs(tmp_path, aggs, meta)
+    assert (tmp_path / "0a8a4f084e0fe8cd.json").exists()
+    assert written
+
+
+def test_pending_without_a_token_is_skipped_not_bucketed():
+    _, meta = b.build_aggregates(
+        [bag(owner_email_hash=""), bag(qr_id="x", owner_email_hash=None)]
+    )
+    assert meta["skipped_pending_no_owner_token"] == 2
+
+
+def test_pending_token_is_never_invented_from_owner_email():
+    aggs, _ = b.build_aggregates(
+        [bag(owner_email_hash="", owner_email="gary@truesight.me")]
+    )
+    assert aggs == {}
+
+
+def test_pending_uses_the_allowlist_not_the_denylist():
+    facts, _ = b.pending_facts(bag(secret_internal_note="do not publish"))
+    assert set(facts) == set(b.PENDING_FIELDS)
+    assert "secret_internal_note" not in facts
+
+
+def test_pending_aggregates_no_coordinates_and_no_price():
+    """Keyed to a person: the exposure profile differs from a per-QR record."""
+    m = bag(
+        lineage={
+            **bag()["lineage"],
+            "latitude": "-3.094528",
+            "longitude": "-52.095314",
+        }
+    )
+    facts, _ = b.pending_facts(m)
+    assert "latitude" not in facts and "longitude" not in facts
+    assert "price" not in facts
+    assert "-3.094528" not in json.dumps(facts)
+
+
+def test_pending_withholds_an_at_sign_and_records_it():
+    """A certificate/scan URL can carry an address -- withhold, don't mangle."""
+    m = bag(scan_target="https://edgar.example/qr?email=gary@truesight.me")
+    aggs, _ = b.build_aggregates([m])
+    payload = aggs["0a8a4f084e0fe8cd"]
+    assert payload["pending"][0]["scan_target"] == ""
+    assert payload["withheld_fields"] == ["scan_target"]
+
+
+def test_no_serialised_file_contains_an_at_sign_with_pending_present(tmp_path):
+    """THE invariant, extended: the whole file, pending block included."""
+    manifests = [
+        bag(scan_target="https://x/y/gary@truesight.me.pdf"),
+        bag(qr_id="t2"),
+        tree(),
+    ]
+    aggs, meta = b.build_aggregates(manifests)
+    written = b.write_outputs(tmp_path, aggs, meta)
+    assert written
+    for path in written:
+        text = path.read_text(encoding="utf-8")
+        assert "@" not in text, f"address leaked into {path.name}"
+
+
+def test_pending_is_sorted_newest_purchased_first():
+    aggs, _ = b.build_aggregates(
+        [
+            bag(qr_id="old", events=[{"type": "sold", "at": "2026-01-01"}]),
+            bag(qr_id="new", events=[{"type": "sold", "at": "2026-12-14"}]),
+        ]
+    )
+    ids = [p["qr_id"] for p in aggs["0a8a4f084e0fe8cd"]["pending"]]
+    assert ids == ["new", "old"]
+
+
+def test_pending_purchased_at_is_blank_when_the_manifest_has_no_sold_date():
+    """build_events() stamps a sold event without an `at` -- an honest empty."""
+    facts, _ = b.pending_facts(bag())
+    assert facts["purchased_at"] == ""
+
+
+def test_meta_reports_pending_count():
+    _, meta = b.build_aggregates([bag(), tree()])
+    assert meta["pending_count"] == 1
+    assert meta["tree_count"] == 1
