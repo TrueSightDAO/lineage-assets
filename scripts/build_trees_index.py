@@ -123,6 +123,63 @@ def tree_facts(manifest: dict[str, Any]) -> tuple[dict[str, str], list[str]]:
     return out, withheld
 
 
+# ---------------------------------------------------------------------------
+# Stage 1 (KAN-276): purchased-but-unlinked QR codes -> the buyer's `pending`
+# ---------------------------------------------------------------------------
+#: Public facts permitted in an owner's `pending` aggregate. Same allowlist
+#: discipline as TREE_FIELDS: a new manifest field is invisible here until it
+#: is deliberately added.
+#:
+#: Deliberately ABSENT: latitude/longitude (an aggregate keyed to a *person*
+#: has a different exposure profile than a per-QR public record), price, and
+#: any buyer or guardian name.
+PENDING_FIELDS: tuple[str, ...] = (
+    "qr_id",
+    "farm",
+    "state",
+    "country",
+    "status",
+    "purchased_at",
+    "scan_target",
+)
+
+
+def _sold_at(manifest: dict[str, Any]) -> str:
+    """Date the QR was sold, if the manifest records one.
+
+    ``build_events()`` stamps a ``sold`` event without an ``at`` today, so this
+    is commonly ``""`` -- an honest empty, never a guess at a purchase date.
+    """
+    for event in manifest.get("events") or []:
+        if isinstance(event, dict) and str(event.get("type", "")).lower() == "sold":
+            at = event.get("at")
+            if at:
+                return str(at)
+    return ""
+
+
+def pending_facts(manifest: dict[str, Any]) -> tuple[dict[str, str], list[str]]:
+    """Project one purchased-but-unlinked QR onto the public allowlist."""
+    lineage = manifest.get("lineage") or {}
+    flat: dict[str, Any] = {
+        "qr_id": manifest.get("qr_id", ""),
+        "farm": lineage.get("farm", ""),
+        "state": lineage.get("state", ""),
+        "country": lineage.get("country", ""),
+        "status": manifest.get("status", ""),
+        "purchased_at": _sold_at(manifest),
+        "scan_target": manifest.get("scan_target", ""),
+    }
+    out: dict[str, str] = {}
+    withheld: list[str] = []
+    for field in PENDING_FIELDS:
+        safe, was_withheld = scrub(flat.get(field))
+        out[field] = safe
+        if was_withheld:
+            withheld.append(field)
+    return out, withheld
+
+
 def build_aggregates(
     manifests: Iterable[dict[str, Any]],
     generated_at: str | None = None,
@@ -134,15 +191,31 @@ def build_aggregates(
     """
     stamp = generated_at or datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     buckets: dict[str, list[dict[str, str]]] = {}
+    pending_buckets: dict[str, list[dict[str, str]]] = {}
     withheld_by_token: dict[str, list[str]] = {}
     skipped_no_token = 0
     skipped_not_tree = 0
+    skipped_pending_no_token = 0
 
     for manifest in manifests:
+        token = manifest.get("owner_email_hash")
         if manifest.get("asset_type") != "tree":
             skipped_not_tree += 1
+            # KAN-276: a purchased-but-never-linked QR is invisible to its
+            # buyer, so nothing ever asks them to name a guardian -- and the
+            # naming is what would trigger a link. It is NOT a tree and must
+            # never be published as one; it goes in a separate `pending` list.
+            if not is_token(token):
+                skipped_pending_no_token += 1
+                continue
+            facts, withheld = pending_facts(manifest)
+            pending_buckets.setdefault(token, []).append(facts)
+            if withheld:
+                merged = withheld_by_token.setdefault(token, [])
+                for field in withheld:
+                    if field not in merged:
+                        merged.append(field)
             continue
-        token = manifest.get("owner_email_hash")
         if not is_token(token):
             skipped_no_token += 1
             continue
@@ -155,9 +228,15 @@ def build_aggregates(
                     merged.append(field)
 
     aggregates: dict[str, dict[str, Any]] = {}
-    for token, trees in buckets.items():
+    for token in sorted(set(buckets) | set(pending_buckets)):
+        trees = buckets.get(token, [])
         trees.sort(
             key=lambda t: (t.get("planted_at") or "", t.get("qr_id") or ""),
+            reverse=True,
+        )
+        pending = pending_buckets.get(token, [])
+        pending.sort(
+            key=lambda p: (p.get("purchased_at") or "", p.get("qr_id") or ""),
             reverse=True,
         )
         payload: dict[str, Any] = {
@@ -166,6 +245,8 @@ def build_aggregates(
             "owner_email_hash": token,
             "tree_count": len(trees),
             "trees": trees,
+            "pending_count": len(pending),
+            "pending": pending,
         }
         if withheld_by_token.get(token):
             payload["withheld_fields"] = sorted(withheld_by_token[token])
@@ -177,8 +258,10 @@ def build_aggregates(
         "source": "build_trees_index.py",
         "owner_count": len(aggregates),
         "tree_count": sum(a["tree_count"] for a in aggregates.values()),
+        "pending_count": sum(a["pending_count"] for a in aggregates.values()),
         "skipped_no_owner_token": skipped_no_token,
         "skipped_not_tree": skipped_not_tree,
+        "skipped_pending_no_owner_token": skipped_pending_no_token,
     }
     return aggregates, meta
 
