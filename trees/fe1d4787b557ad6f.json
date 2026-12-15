@@ -1,6 +1,6 @@
 {
   "schema_version": "v0",
-  "generated_at": "2026-12-15T07:55:41Z",
+  "generated_at": "2026-12-15T16:04:57Z",
   "owner_email_hash": "fe1d4787b557ad6f",
   "tree_count": 1,
   "trees": [
@@ -18,6 +18,279 @@
       "guardian_name": "Mulan Teh",
       "linked_tree": "Edgar_20260903083523_003",
       "scan_target": "https://truesight.me/qr/?id=2024OSCAR_CB_20260620_1"
+    }
+  ],
+  "pending_count": 30,
+  "pending": [
+    {
+      "qr_id": "2025_20261025_2",
+      "farm": "Jesus do Deus",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2025_20261025_2"
+    },
+    {
+      "qr_id": "2025_20261025_1",
+      "farm": "Jesus do Deus",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2025_20261025_1"
+    },
+    {
+      "qr_id": "2024_20261027_2",
+      "farm": "Oscar's Farm",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024_20261027_2"
+    },
+    {
+      "qr_id": "2024_20261027_1",
+      "farm": "Oscar's Farm",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024_20261027_1"
+    },
+    {
+      "qr_id": "2024_20260710_39",
+      "farm": "Fazenda São Jorge",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024_20260710_39"
+    },
+    {
+      "qr_id": "2024_20260710_38",
+      "farm": "Fazenda São Jorge",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024_20260710_38"
+    },
+    {
+      "qr_id": "2024_20260710_37",
+      "farm": "Fazenda São Jorge",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024_20260710_37"
+    },
+    {
+      "qr_id": "2024_20260710_26",
+      "farm": "Fazenda São Jorge",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024_20260710_26"
+    },
+    {
+      "qr_id": "2024_20260710_25",
+      "farm": "Fazenda São Jorge",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024_20260710_25"
+    },
+    {
+      "qr_id": "2024_20260710_21",
+      "farm": "Fazenda São Jorge",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024_20260710_21"
+    },
+    {
+      "qr_id": "2024_20260710_20",
+      "farm": "Fazenda São Jorge",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024_20260710_20"
+    },
+    {
+      "qr_id": "2024_20260710_19",
+      "farm": "Fazenda São Jorge",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024_20260710_19"
+    },
+    {
+      "qr_id": "2024_20260710_18",
+      "farm": "Fazenda São Jorge",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024_20260710_18"
+    },
+    {
+      "qr_id": "2024_20260710_17",
+      "farm": "Fazenda São Jorge",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024_20260710_17"
+    },
+    {
+      "qr_id": "2024_20260710_16",
+      "farm": "Fazenda São Jorge",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024_20260710_16"
+    },
+    {
+      "qr_id": "2024_20260710_14",
+      "farm": "Fazenda São Jorge",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024_20260710_14"
+    },
+    {
+      "qr_id": "2024_20260710_13",
+      "farm": "Fazenda São Jorge",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024_20260710_13"
+    },
+    {
+      "qr_id": "2024_20260710_12",
+      "farm": "Fazenda São Jorge",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024_20260710_12"
+    },
+    {
+      "qr_id": "2024OSCAR_CC_20260620_3",
+      "farm": "Oscar's Farm",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024OSCAR_CC_20260620_3"
+    },
+    {
+      "qr_id": "2024OSCAR_CB_20260620_9",
+      "farm": "Oscar's Farm",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024OSCAR_CB_20260620_9"
+    },
+    {
+      "qr_id": "2024OSCAR_CB_20260620_8",
+      "farm": "Oscar's Farm",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024OSCAR_CB_20260620_8"
+    },
+    {
+      "qr_id": "2024OSCAR_CB_20260620_7",
+      "farm": "Oscar's Farm",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024OSCAR_CB_20260620_7"
+    },
+    {
+      "qr_id": "2024OSCAR_CB_20260620_6",
+      "farm": "Oscar's Farm",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024OSCAR_CB_20260620_6"
+    },
+    {
+      "qr_id": "2024OSCAR_CB_20260620_5",
+      "farm": "Oscar's Farm",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024OSCAR_CB_20260620_5"
+    },
+    {
+      "qr_id": "2024OSCAR_CB_20260620_4",
+      "farm": "Oscar's Farm",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024OSCAR_CB_20260620_4"
+    },
+    {
+      "qr_id": "2024OSCAR_CB_20260620_14",
+      "farm": "Oscar's Farm",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024OSCAR_CB_20260620_14"
+    },
+    {
+      "qr_id": "2024OSCAR_CB_20260620_13",
+      "farm": "Oscar's Farm",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024OSCAR_CB_20260620_13"
+    },
+    {
+      "qr_id": "2024OSCAR_CB_20260620_12",
+      "farm": "Oscar's Farm",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024OSCAR_CB_20260620_12"
+    },
+    {
+      "qr_id": "2024OSCAR_CB_20260620_11",
+      "farm": "Oscar's Farm",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024OSCAR_CB_20260620_11"
+    },
+    {
+      "qr_id": "2024OSCAR_CB_20260620_10",
+      "farm": "Oscar's Farm",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024OSCAR_CB_20260620_10"
     }
   ]
 }

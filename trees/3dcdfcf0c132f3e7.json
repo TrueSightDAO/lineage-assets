@@ -1,6 +1,6 @@
 {
   "schema_version": "v0",
-  "generated_at": "2026-12-15T07:55:41Z",
+  "generated_at": "2026-12-15T16:04:57Z",
   "owner_email_hash": "3dcdfcf0c132f3e7",
   "tree_count": 1,
   "trees": [
@@ -18,6 +18,360 @@
       "guardian_name": "David Campbell",
       "linked_tree": "Edgar_20260908005833_045",
       "scan_target": "https://truesight.me/qr/?id=2024SA_20251227_35"
+    }
+  ],
+  "pending_count": 39,
+  "pending": [
+    {
+      "qr_id": "2024SA_20251227_42",
+      "farm": "Santa Ana Fazenda",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024SA_20251227_42"
+    },
+    {
+      "qr_id": "2024SA_20251227_40",
+      "farm": "Santa Ana Fazenda",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024SA_20251227_40"
+    },
+    {
+      "qr_id": "2024SA_20251227_39",
+      "farm": "Santa Ana Fazenda",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024SA_20251227_39"
+    },
+    {
+      "qr_id": "2024SA_20251227_38",
+      "farm": "Santa Ana Fazenda",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024SA_20251227_38"
+    },
+    {
+      "qr_id": "2024SA_20251227_37",
+      "farm": "Santa Ana Fazenda",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024SA_20251227_37"
+    },
+    {
+      "qr_id": "2024SA_20251227_36",
+      "farm": "Santa Ana Fazenda",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024SA_20251227_36"
+    },
+    {
+      "qr_id": "2024OSCAR_20260330_9",
+      "farm": "Oscar Farm",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024OSCAR_20260330_9"
+    },
+    {
+      "qr_id": "2024OSCAR_20260330_8",
+      "farm": "Oscar Farm",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024OSCAR_20260330_8"
+    },
+    {
+      "qr_id": "2024OSCAR_20260330_7",
+      "farm": "Oscar Farm",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024OSCAR_20260330_7"
+    },
+    {
+      "qr_id": "2024OSCAR_20260330_6",
+      "farm": "Oscar Farm",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024OSCAR_20260330_6"
+    },
+    {
+      "qr_id": "2024OSCAR_20260330_5",
+      "farm": "Oscar Farm",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024OSCAR_20260330_5"
+    },
+    {
+      "qr_id": "2024OSCAR_20260330_4",
+      "farm": "Oscar Farm",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024OSCAR_20260330_4"
+    },
+    {
+      "qr_id": "2024OSCAR_20260330_36",
+      "farm": "Oscar Farm",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024OSCAR_20260330_36"
+    },
+    {
+      "qr_id": "2024OSCAR_20260330_35",
+      "farm": "Oscar Farm",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024OSCAR_20260330_35"
+    },
+    {
+      "qr_id": "2024OSCAR_20260330_34",
+      "farm": "Oscar Farm",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024OSCAR_20260330_34"
+    },
+    {
+      "qr_id": "2024OSCAR_20260330_30",
+      "farm": "Oscar Farm",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024OSCAR_20260330_30"
+    },
+    {
+      "qr_id": "2024OSCAR_20260330_3",
+      "farm": "Oscar Farm",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024OSCAR_20260330_3"
+    },
+    {
+      "qr_id": "2024OSCAR_20260330_22",
+      "farm": "Oscar Farm",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024OSCAR_20260330_22"
+    },
+    {
+      "qr_id": "2024OSCAR_20260330_21",
+      "farm": "Oscar Farm",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024OSCAR_20260330_21"
+    },
+    {
+      "qr_id": "2024OSCAR_20260330_20",
+      "farm": "Oscar Farm",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024OSCAR_20260330_20"
+    },
+    {
+      "qr_id": "2024OSCAR_20260330_2",
+      "farm": "Oscar Farm",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024OSCAR_20260330_2"
+    },
+    {
+      "qr_id": "2024OSCAR_20260330_19",
+      "farm": "Oscar Farm",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024OSCAR_20260330_19"
+    },
+    {
+      "qr_id": "2024OSCAR_20260330_17",
+      "farm": "Oscar Farm",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024OSCAR_20260330_17"
+    },
+    {
+      "qr_id": "2024OSCAR_20260330_15",
+      "farm": "Oscar Farm",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024OSCAR_20260330_15"
+    },
+    {
+      "qr_id": "2024OSCAR_20260330_14",
+      "farm": "Oscar Farm",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024OSCAR_20260330_14"
+    },
+    {
+      "qr_id": "2024OSCAR_20260330_13",
+      "farm": "Oscar Farm",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024OSCAR_20260330_13"
+    },
+    {
+      "qr_id": "2024OSCAR_20260330_12",
+      "farm": "Oscar Farm",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024OSCAR_20260330_12"
+    },
+    {
+      "qr_id": "2024OSCAR_20260330_11",
+      "farm": "Oscar Farm",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024OSCAR_20260330_11"
+    },
+    {
+      "qr_id": "2024OSCAR_20260330_10",
+      "farm": "Oscar Farm",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024OSCAR_20260330_10"
+    },
+    {
+      "qr_id": "2024OSCAR_20260330_1",
+      "farm": "Oscar Farm",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024OSCAR_20260330_1"
+    },
+    {
+      "qr_id": "2024OSCAR_20260121_31",
+      "farm": "Oscar Farm",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024OSCAR_20260121_31"
+    },
+    {
+      "qr_id": "2024OSCAR_20260121_30",
+      "farm": "Oscar Farm",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024OSCAR_20260121_30"
+    },
+    {
+      "qr_id": "2024OSCAR_20260121_29",
+      "farm": "Oscar Farm",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024OSCAR_20260121_29"
+    },
+    {
+      "qr_id": "2024OSCAR_20260121_28",
+      "farm": "Oscar Farm",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024OSCAR_20260121_28"
+    },
+    {
+      "qr_id": "2024OSCAR_20260121_27",
+      "farm": "Oscar Farm",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024OSCAR_20260121_27"
+    },
+    {
+      "qr_id": "2024OSCAR_20260121_26",
+      "farm": "Oscar Farm",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024OSCAR_20260121_26"
+    },
+    {
+      "qr_id": "2024OSCAR_20260121_25",
+      "farm": "Oscar Farm",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024OSCAR_20260121_25"
+    },
+    {
+      "qr_id": "2024OSCAR_20260121_24",
+      "farm": "Oscar Farm",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024OSCAR_20260121_24"
+    },
+    {
+      "qr_id": "2024OSCAR_20260121_22",
+      "farm": "Oscar Farm",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024OSCAR_20260121_22"
     }
   ]
 }

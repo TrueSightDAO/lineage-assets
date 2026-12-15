@@ -1,6 +1,6 @@
 {
   "schema_version": "v0",
-  "generated_at": "2026-12-15T07:55:41Z",
+  "generated_at": "2026-12-15T16:04:57Z",
   "owner_email_hash": "4582fe2241eec217",
   "tree_count": 1,
   "trees": [
@@ -18,6 +18,18 @@
       "guardian_name": "Victor Pineda",
       "linked_tree": "Edgar_20260908011432_245",
       "scan_target": "https://truesight.me/qr/?id=2024PAULO_20250804_20"
+    }
+  ],
+  "pending_count": 1,
+  "pending": [
+    {
+      "qr_id": "2025CAPELAVELHA_20250809_23",
+      "farm": "Capela Velha",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2025CAPELAVELHA_20250809_23"
     }
   ]
 }

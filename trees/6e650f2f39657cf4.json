@@ -1,0 +1,19 @@
+{
+  "schema_version": "v0",
+  "generated_at": "2026-12-15T16:04:57Z",
+  "owner_email_hash": "6e650f2f39657cf4",
+  "tree_count": 0,
+  "trees": [],
+  "pending_count": 1,
+  "pending": [
+    {
+      "qr_id": "2024PAULO_20250804_9",
+      "farm": "La do Sitio",
+      "state": "Para",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024PAULO_20250804_9"
+    }
+  ]
+}

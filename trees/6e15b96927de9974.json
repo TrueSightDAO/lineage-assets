@@ -1,0 +1,19 @@
+{
+  "schema_version": "v0",
+  "generated_at": "2026-12-15T16:04:57Z",
+  "owner_email_hash": "6e15b96927de9974",
+  "tree_count": 0,
+  "trees": [],
+  "pending_count": 1,
+  "pending": [
+    {
+      "qr_id": "NOLA_CC_20260317_10",
+      "farm": "La do Sitio",
+      "state": "Para",
+      "country": "Brazil",
+      "status": "SAMPLE",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=NOLA_CC_20260317_10"
+    }
+  ]
+}

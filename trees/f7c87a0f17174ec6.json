@@ -1,0 +1,19 @@
+{
+  "schema_version": "v0",
+  "generated_at": "2026-12-15T16:04:57Z",
+  "owner_email_hash": "f7c87a0f17174ec6",
+  "tree_count": 0,
+  "trees": [],
+  "pending_count": 1,
+  "pending": [
+    {
+      "qr_id": "SFTF_FR_20260612_2",
+      "farm": "SF Tech Fest",
+      "state": "CA",
+      "country": "USA",
+      "status": "SAMPLE",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=SFTF_FR_20260612_2"
+    }
+  ]
+}

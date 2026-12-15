@@ -1,0 +1,28 @@
+{
+  "schema_version": "v0",
+  "generated_at": "2026-12-15T16:04:57Z",
+  "owner_email_hash": "bf96a8f9af166748",
+  "tree_count": 0,
+  "trees": [],
+  "pending_count": 2,
+  "pending": [
+    {
+      "qr_id": "2024OSCAR_20260330_37",
+      "farm": "Oscar Farm",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024OSCAR_20260330_37"
+    },
+    {
+      "qr_id": "2024OSCAR_20250711_NIBS_15",
+      "farm": "Oscar Farm",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024OSCAR_20250711_NIBS_15"
+    }
+  ]
+}

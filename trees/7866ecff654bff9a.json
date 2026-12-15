@@ -1,0 +1,55 @@
+{
+  "schema_version": "v0",
+  "generated_at": "2026-12-15T16:04:57Z",
+  "owner_email_hash": "7866ecff654bff9a",
+  "tree_count": 0,
+  "trees": [],
+  "pending_count": 5,
+  "pending": [
+    {
+      "qr_id": "2024OSR_81PB_20260412_2",
+      "farm": "Oscar Farm",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024OSR_81PB_20260412_2"
+    },
+    {
+      "qr_id": "2024OSR_81PB_20260412_1",
+      "farm": "Oscar Farm",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024OSR_81PB_20260412_1"
+    },
+    {
+      "qr_id": "2024OSCAR_20260330_38",
+      "farm": "Oscar Farm",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024OSCAR_20260330_38"
+    },
+    {
+      "qr_id": "2023SA_81PB_20260412_3",
+      "farm": "Santa Ana Fazenda",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2023SA_81PB_20260412_3"
+    },
+    {
+      "qr_id": "2023SA_81PB_20260412_2",
+      "farm": "Santa Ana Fazenda",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2023SA_81PB_20260412_2"
+    }
+  ]
+}
