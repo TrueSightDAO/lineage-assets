@@ -24,7 +24,7 @@
     },
     {
       "type": "sold",
-      "by": "Gary Teh",
+      "by": "AGL13",
       "notes": "Per Agroverse QR codes sheet status"
     }
   ],
@@ -36,6 +36,6 @@
   "qr_image_url": "https://raw.githubusercontent.com/TrueSightDAO/lineage-assets/main/pngs/2025_20261025_11.png",
   "scan_target": "https://truesight.me/qr/?id=2025_20261025_11",
   "edgar_resolve_url": "https://edgar.truesight.me/agroverse/qr-code-check?qr_code=2025_20261025_11",
-  "_seeded_at": "2026-12-12T20:02:40Z",
+  "_seeded_at": "2026-12-16T22:36:25Z",
   "_source": "seed_from_sheet.py"
 }
