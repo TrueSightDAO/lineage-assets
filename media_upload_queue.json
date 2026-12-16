@@ -1,8 +1,15 @@
 {
   "status": "success",
-  "count": 0,
-  "generated_at": "2026-12-14T02:31:04Z",
+  "count": 1,
+  "generated_at": "2026-12-16T16:51:04Z",
   "source": "gary-mac truesight_media_courier",
   "daemon_running": true,
-  "items": []
+  "items": [
+    {
+      "filename": "jammie_and_thedreamers_20261215.zip",
+      "size_bytes": 1908970588,
+      "status": "uploading",
+      "added_at": "2026-12-16T16:49:17Z"
+    }
+  ]
 }
