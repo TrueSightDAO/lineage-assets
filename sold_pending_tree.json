@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "count": 536,
+  "count": 541,
   "items": [
     {
       "qr_code": "2024_20261207_5",
@@ -185,6 +185,20 @@
       "minted_at": "2026-10-27"
     },
     {
+      "qr_code": "2024_20261027_11",
+      "status": "SOLD",
+      "farm": "Oscar's Farm",
+      "country": "Brazil",
+      "harvest_year": "2024",
+      "product": "Agroverse 81% Cacao Chocolate Bar 50g | Oscar Cacao Nibs | Kirsten 20261027 | San Francisco - MAIN",
+      "product_image": "",
+      "price": "10",
+      "owner_email_present": true,
+      "owner_email_hash": "0a8a4f084e0fe8cd",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/1GE7PUq-UT6x2rBN-Q2ksogbWpgyuh2SaxJyG_uEK6PU/edit#gid=472328231&range=A1983",
+      "minted_at": "2026-10-27"
+    },
+    {
       "qr_code": "2024_20261027_1",
       "status": "SOLD",
       "farm": "Oscar's Farm",
@@ -269,6 +283,20 @@
       "minted_at": "2026-10-25"
     },
     {
+      "qr_code": "2025_20261025_21",
+      "status": "SOLD",
+      "farm": "Jesus do Deus",
+      "country": "Brazil",
+      "harvest_year": "2025",
+      "product": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261025 | San Francisco - AGL13",
+      "product_image": "https://agroverse.shop/assets/images/products/81-dark-chocolate-bar-50g-packaging.jpg",
+      "price": "10",
+      "owner_email_present": true,
+      "owner_email_hash": "0a8a4f084e0fe8cd",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/1GE7PUq-UT6x2rBN-Q2ksogbWpgyuh2SaxJyG_uEK6PU/edit#gid=472328231&range=A1841",
+      "minted_at": "2026-10-25"
+    },
+    {
       "qr_code": "2025_20261025_2",
       "status": "SOLD",
       "farm": "Jesus do Deus",
@@ -280,6 +308,48 @@
       "owner_email_present": true,
       "owner_email_hash": "fe1d4787b557ad6f",
       "sheet_url": "https://docs.google.com/spreadsheets/d/1GE7PUq-UT6x2rBN-Q2ksogbWpgyuh2SaxJyG_uEK6PU/edit#gid=472328231&range=A1825",
+      "minted_at": "2026-10-25"
+    },
+    {
+      "qr_code": "2025_20261025_17",
+      "status": "SOLD",
+      "farm": "Jesus do Deus",
+      "country": "Brazil",
+      "harvest_year": "2025",
+      "product": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261025 | San Francisco - AGL13",
+      "product_image": "https://agroverse.shop/assets/images/products/81-dark-chocolate-bar-50g-packaging.jpg",
+      "price": "10",
+      "owner_email_present": true,
+      "owner_email_hash": "0a8a4f084e0fe8cd",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/1GE7PUq-UT6x2rBN-Q2ksogbWpgyuh2SaxJyG_uEK6PU/edit#gid=472328231&range=A1839",
+      "minted_at": "2026-10-25"
+    },
+    {
+      "qr_code": "2025_20261025_15",
+      "status": "SOLD",
+      "farm": "Jesus do Deus",
+      "country": "Brazil",
+      "harvest_year": "2025",
+      "product": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261025 | San Francisco - AGL13",
+      "product_image": "https://agroverse.shop/assets/images/products/81-dark-chocolate-bar-50g-packaging.jpg",
+      "price": "10",
+      "owner_email_present": true,
+      "owner_email_hash": "0a8a4f084e0fe8cd",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/1GE7PUq-UT6x2rBN-Q2ksogbWpgyuh2SaxJyG_uEK6PU/edit#gid=472328231&range=A1838",
+      "minted_at": "2026-10-25"
+    },
+    {
+      "qr_code": "2025_20261025_14",
+      "status": "SOLD",
+      "farm": "Jesus do Deus",
+      "country": "Brazil",
+      "harvest_year": "2025",
+      "product": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261025 | San Francisco - AGL13",
+      "product_image": "https://agroverse.shop/assets/images/products/81-dark-chocolate-bar-50g-packaging.jpg",
+      "price": "10",
+      "owner_email_present": true,
+      "owner_email_hash": "0a8a4f084e0fe8cd",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/1GE7PUq-UT6x2rBN-Q2ksogbWpgyuh2SaxJyG_uEK6PU/edit#gid=472328231&range=A1837",
       "minted_at": "2026-10-25"
     },
     {
