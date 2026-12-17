@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "count": 610,
+  "count": 614,
   "items": [
     {
       "telegram_message_id": "Edgar_20260908010213_057",
@@ -9761,6 +9761,70 @@
       "program": "crf-anapu",
       "request_txid": "UUxA0hjq4nqqX34fOufntDzZa+xDix76exIfxLrd4l0FfgJgmGoUsQd0FPGY8W/bsKZm1BseYFEb+cIFwVn8drrJbwHXs98OMJa2Nq1YPIVjFfAtW3DaKyU/l8fDM+0DqTQXgLT9O+feq5IQQ9zcgOd2KAtny3xQp5esWvGmjtzXwWnGbHxmz84ZpsR598y35Wn9+rdnT2YX1D3x0ExxMrx7k3wiBsT9hJNUBam0kYEdTnRPJgimM4DnnK4gJlAP36zfhOaXv2HXQUyAvLYgh4PcM9S+VjSs0QJFX4/55g/sonOvS6e9P4OHHTG+f6F8nEThH3OiyQONue8iWo4JTg==",
       "recipient_pk_hash": "pk-qkejKJJW3IAD"
+    },
+    {
+      "telegram_message_id": "Edgar_20261217045250_075",
+      "submitted_name": "Unknown",
+      "planting_date": "2026-12-17",
+      "photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20261217045250_MIIBIjANBgkqhkiG9w0B.jpg",
+      "photo_hash": "5f3b4bcb95cd67ae",
+      "latitude": "-3.522742",
+      "longitude": "-51.575320",
+      "coord_source": "burnin",
+      "species": "Cacao - Criolla",
+      "status": "NEW",
+      "submission_source": "http://127.0.0.1:8099/",
+      "program": "",
+      "request_txid": "DAYwTllbd1FtPWzvjcU7TZFoRowHfrEAxBhtGJrV0/oCKrchm3jKMarN2jzPmXpc9aHrKfAQN79ulKzFK+qwHkMajnA+UWKs2fmuMzawx5drgxrko3icK7b02D8nzAPy9zC2o/08rjjm/XEI/8sP94AeOh3EckKai/8rjJBFJE8wSzsQQ8hkopTdWlsgWSHZhq42g0dhQD5Y9aJL8ZPb2QZzzuhWU0A7Vo6KsKkjYiA/FroNzzTyX7bIFDV2wo5jtHPeS7k1Lno5eq9mNdRFvn5jl4I3/fwEqPsADFAzYFmUBGKoGSsgqSTffLWuovmkISWT1Fk/i425oFHDv8P9OA==",
+      "recipient_pk_hash": ""
+    },
+    {
+      "telegram_message_id": "Edgar_20261217045307_077",
+      "submitted_name": "Unknown",
+      "planting_date": "2026-12-17",
+      "photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20261217045306_MIIBIjANBgkqhkiG9w0B.jpg",
+      "photo_hash": "91d3cc704c4d2633",
+      "latitude": "-3.522919",
+      "longitude": "-51.574970",
+      "coord_source": "submitted",
+      "species": "Cacao - Criolla",
+      "status": "NEW",
+      "submission_source": "http://127.0.0.1:8099/",
+      "program": "",
+      "request_txid": "Ej47N+VHOYDWPG80HJmbonlCtNGUpxTxUm203HXd+qIwfLbpUqh+AxehCDa5cp40PqAUXkXpTGCijMRZrKxpwAwcyAp56NKHCZgORNsBlxRaJiFh4RictLuasAKqacHa2feN0RKRD6zddHmoWyzmWYaMcBM/FgHw3o6aiGxhCiEIFAuD/YvnwBr0vriGzcEF9bEcvONYS2a/DTG6i71D1GSWhlxUdTXzC9qHIP92PS172cpKXBBk8fn5xUtZ0OdViKqSVyTRS7y8+QCGiwE6DK708xwGj0rLCfeMw2udcVPiQ6t0MqQ82NnM7KB3KKcesyva9+dR5ten1Uyb7ZbHcA==",
+      "recipient_pk_hash": ""
+    },
+    {
+      "telegram_message_id": "Edgar_20261217045324_079",
+      "submitted_name": "Unknown",
+      "planting_date": "2026-12-17",
+      "photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20261217045323_MIIBIjANBgkqhkiG9w0B.jpg",
+      "photo_hash": "3b938c3625a0724a",
+      "latitude": "-3.522716",
+      "longitude": "-51.574659",
+      "coord_source": "burnin",
+      "species": "Cacao - Criolla",
+      "status": "NEW",
+      "submission_source": "http://127.0.0.1:8099/",
+      "program": "",
+      "request_txid": "HonVbjoaa7A7srbrZAaswpJlYcAmZaqqJrqba6RDCqM9ZwlVK1cUBqJziuSq3m6FjZUd1U++GIsUjQkAO8ZiDFzwBNCWWuilEQ5F85livV9kxBnIjEFKlFLe/SWnFF1q0xfoWfTyYpqexVSUAkOE8TET1Inu7hmJNOFh2z+Ic698BsQEgSgQv7UUZX5vSq4VXNRKf3bh8sehBrl9QCvXtQK+AJJ52/Vn9W5Vnzp5+jWXhzLFUuayJBeDkmCGBjeeUoIqzmDfRGcOWxFioBVaw4jTew7+knRuCqbmMiAtvnFs/Goj8pOPkHFBsINjgtidKytYLUpOM69hHvHNGh702Q==",
+      "recipient_pk_hash": ""
+    },
+    {
+      "telegram_message_id": "Edgar_20261217045341_081",
+      "submitted_name": "Unknown",
+      "planting_date": "2026-12-17",
+      "photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20261217045340_MIIBIjANBgkqhkiG9w0B.jpg",
+      "photo_hash": "91d3cc704c4d2633",
+      "latitude": "",
+      "longitude": "",
+      "coord_source": "",
+      "species": "Cacao - Criolla",
+      "status": "NEW",
+      "submission_source": "http://127.0.0.1:8099/",
+      "program": "",
+      "request_txid": "vpljZnfCzAi4g5U8KHnzjLsOb8cecznH1NCjZmZQwWWIrEhr1W3vDQhl58RZE4YIL2RTQTF3zGpwToW8KLwRUA9UaVrd+M/u5c+UkLFXjnfnPJSWufa2rXssvWVUrJC5UaD7MmvFThXK9HTFuPMw1q6Bv8e03P1aa2jtW/KKre+/jGSOMHluP1Yp0qNpmge7C03NcnHatEXWXSCKQ92ZmnoKaMHkZJyZselewHIgduQ+yNk6qKyWVQVGd+JGBZZ42yiTNgF/MjKRs0a+EzsEJrVwxZ+oUbTGU9OUn4PhVgVvGdr118uuCK8jClZmBOI/0xkKCIxPhakdvogJ3B1mkQ==",
+      "recipient_pk_hash": ""
     }
   ]
 }
