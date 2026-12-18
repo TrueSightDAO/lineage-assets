@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-18T16:44:48Z",
+  "generated_at": "2026-12-18T21:05:14Z",
   "source": "build_index.py",
   "qr_count": 2073,
   "by_status": {
-    "SOLD": 709,
-    "MINTED": 1196,
+    "SOLD": 710,
+    "MINTED": 1195,
     "ASSIGNED_TO_TREE": 39,
     "INVALIDATED": 4,
     "EXPENSED": 4,
@@ -19826,7 +19826,7 @@
     {
       "qr_id": "2024PAULO_20251034",
       "asset_type": "cacao_bag",
-      "status": "MINTED",
+      "status": "SOLD",
       "farm": "La do Sitio",
       "country": "Brazil",
       "harvest_year": "2024",
