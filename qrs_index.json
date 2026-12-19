@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T21:59:36Z",
+  "generated_at": "2026-12-19T22:38:13Z",
   "source": "build_index.py",
   "qr_count": 2074,
   "by_status": {
@@ -26,8 +26,8 @@
       "country": "Brazil",
       "harvest_year": "2025",
       "product": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261025 | San Francisco - AGL13",
-      "product_image": "",
-      "price": "25",
+      "product_image": "https://agroverse.shop/assets/images/products/81-dark-chocolate-bar-50g-packaging.jpg",
+      "price": "10",
       "owner_email_present": false,
       "owner_email_hash": "",
       "sheet_url": "https://docs.google.com/spreadsheets/d/1GE7PUq-UT6x2rBN-Q2ksogbWpgyuh2SaxJyG_uEK6PU/edit#gid=472328231&range=A2074",
