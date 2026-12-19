@@ -1,6 +1,6 @@
 {
   "schema_version": "v0",
-  "generated_at": "2026-12-19T15:51:21Z",
+  "generated_at": "2026-12-19T19:46:15Z",
   "owner_email_hash": "0a8a4f084e0fe8cd",
   "tree_count": 12,
   "trees": [
@@ -185,7 +185,7 @@
       "scan_target": "https://truesight.me/qr/?id=2023SA_81PB_20260412_1"
     }
   ],
-  "pending_count": 114,
+  "pending_count": 115,
   "pending": [
     {
       "qr_id": "2025_20261216_2",
@@ -537,6 +537,15 @@
       "status": "SOLD",
       "purchased_at": "",
       "scan_target": "https://truesight.me/qr/?id=2024_20260710_11"
+    },
+    {
+      "qr_id": "2024PAULO_20251028",
+      "farm": "La do Sitio",
+      "state": "Para",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024PAULO_20251028"
     },
     {
       "qr_id": "2024OSR_81PB_20260412_9",
