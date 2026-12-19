@@ -1,12 +1,12 @@
 {
   "schema_version": "v0",
-  "generated_at": "2026-12-19T00:22:43Z",
+  "generated_at": "2026-12-19T05:41:23Z",
   "source": "build_trees_index.py",
-  "owner_count": 81,
-  "tree_count": 103,
-  "pending_count": 267,
-  "skipped_no_owner_token": 509,
-  "skipped_not_tree": 1461,
-  "skipped_pending_no_owner_token": 1194,
+  "owner_count": 82,
+  "tree_count": 106,
+  "pending_count": 297,
+  "skipped_no_owner_token": 510,
+  "skipped_not_tree": 1457,
+  "skipped_pending_no_owner_token": 1160,
   "unparseable_manifests": 0
 }
