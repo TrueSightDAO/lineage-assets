@@ -1,39 +1,7 @@
 {
   "status": "success",
-  "count": 611,
+  "count": 609,
   "items": [
-    {
-      "telegram_message_id": "Edgar_20260908010213_057",
-      "submitted_name": "Sophia Truesight",
-      "planting_date": "2026-09-08",
-      "photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20260908010213_058.jpg",
-      "photo_hash": "aed8d93233124052",
-      "latitude": "-3.390436",
-      "longitude": "-51.851939",
-      "coord_source": "submitted",
-      "species": "Cacau - Hybrid",
-      "status": "NEW",
-      "submission_source": "autopilot-sophia",
-      "program": "",
-      "request_txid": "iC47GgkRoA7pq246SQ/mZxiQP18InSWGwg/NokFijIAujcohYpaNSLqr9ILbA6TxoeiIks1wV1qDAyi4TOICHpA2/rpkgey2Yp56LhMW4sZujdPLF6Kt5GQycj/XJTqE0jWeayTcCZ8381IWnbxyW/ePWdRsm8EMnfimzuGNURaK6K4l5zcfUvpmy0vTm1jEbWoILyC1E8bDdVF+chdrCNpWMN1Km2u/7QGBVlO/MydgVxpUVlzBMJ4exHMXQ27J1gSYW8wOZz0xJDJAHXCBVzav1jX+08gU/zjPtms/bf2z6KkfJ6CvNy+GbcjDhbX+AWBn4tw0Q4iUWqru6XaXyA==",
-      "recipient_pk_hash": ""
-    },
-    {
-      "telegram_message_id": "Edgar_20260908010220_059",
-      "submitted_name": "Sophia Truesight",
-      "planting_date": "2026-09-08",
-      "photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20260908010220_060.jpg",
-      "photo_hash": "48acad723a358dd1",
-      "latitude": "-3.390461",
-      "longitude": "-51.851967",
-      "coord_source": "submitted",
-      "species": "Cacau - Hybrid",
-      "status": "NEW",
-      "submission_source": "autopilot-sophia",
-      "program": "",
-      "request_txid": "Jp/kDTlIwXuA+VI1cGXXfZiVB7ijbwC6wqXwe/8xlVWH2K+12qh4CjsYuGjuW/5EkUTjMNRlT1xvolJLU6MoPp298/b+9sR5jeICGTqK2OoUZMSbJYv2lzq9inzM4sY4wqdeQ1fmPmI5cQsuUG9weMIVgODCD0lAHG3mC6lvTbOsIaLA5JSu54h9KY9wFF9/eoFVFu/hoC+5UmOfFxM09IsAtTe5oEh8LcJxDDGbq5dadeewmKspKpO++XGt/OxlwFXkihOPmZr8/uvKd+D4fhc8k8SERu546paKjMUTOWq5/+tnxib6EtqSnDHU0XIQ1RPdE+VC0MoBwSZBinae9g==",
-      "recipient_pk_hash": ""
-    },
     {
       "telegram_message_id": "Edgar_20260908010224_061",
       "submitted_name": "Sophia Truesight",
