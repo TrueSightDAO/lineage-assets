@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "count": 605,
+  "count": 603,
   "items": [
     {
       "telegram_message_id": "Edgar_20260908010229_063",
@@ -112,22 +112,6 @@
       "submission_source": "autopilot-sophia",
       "program": "",
       "request_txid": "nkdntjszG502ws4jcuk/DB3Nv5+UGdw5D3vkJiEj2Bl85QLAy/4+E2Tr4GXlyyw1OV68PYOABxCFQNYN9urto7cI25vRRVjtU3ya+js7dGhn40uibrmy9eKowsm98Hz9pPUw77sf3Gq07sVdlJK1y8T9uLgBPKFITbBPA634VTc9OzUh1GLQKDKKEgdluToCw5P/K9BAWOUEyzpQA70AK+8sJLIU0a3QiobaXVNDoTOHDB6ackL0etWgd/TyrBsIeS9Sbzc7FRqj/Iyvu05wYd03JCFSwfC/frnemoLwsVScB0g6lbApXt0jSW1fnDf2EPXggZ+gg08fsvuZBzZ7VQ==",
-      "recipient_pk_hash": ""
-    },
-    {
-      "telegram_message_id": "Edgar_20260908010301_077",
-      "submitted_name": "Sophia Truesight",
-      "planting_date": "2026-09-08",
-      "photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20260908010301_078.jpg",
-      "photo_hash": "c0c82cb9696d6534",
-      "latitude": "-3.388214",
-      "longitude": "-51.852478",
-      "coord_source": "submitted",
-      "species": "Cacau - Hybrid",
-      "status": "NEW",
-      "submission_source": "autopilot-sophia",
-      "program": "",
-      "request_txid": "iDvCAr9wjUKVQqKzdQj2KXiXSELt0D87xpqp4iuKtXQgDcwE7GQzw74IaP0OZd5QxPWJPVnuliSN27Zi9SaZvvJWMJaWNPbQKF3gxv4xmNnJVj6jjDUmua+wBmuQW6byi9penpDdbQjbvWbGaO2EVsyfGpfN1XT7s3RlL0JQTnLMR1lOE4M47SBmvqes3tTXuqg73CPdLFqt182HpF1iIc6hlgluhPDyv8XIlZdv8SstA8FUxZ3/28351ejYXPZv2aHpgB86M05UGyaxzspihiv7Q9P8GUBtt2DQfixiVB4rYQO7lfXMdGwfcqMxoLp9YgNyxH+kddvvL1SeUIcyWg==",
       "recipient_pk_hash": ""
     },
     {
@@ -400,22 +384,6 @@
       "submission_source": "autopilot-sophia",
       "program": "",
       "request_txid": "gwqtjOpbRyJCU3PUMfd5uHBh8JYCqog5oXhobKxk9X6RT8uMVmrbXPFw5/f3QztVAtIzfRVotOGWKmUoDZF861QixJIvVOYmSDJU9eWFDXP/x+CV/DSCi3P1OZyI6YtYixWtaVXUjxzuYVuFoZGgp6cABqt9kPQxTlxnT92kgYaV83KRXYgqIyx3ttPk9AJaHLg7dpCGIttMndQzaV0MXCmAIjxjdsgC/FrXNRJ20aPDFmB/0x9tTSRtE+QPSxYtlB1JgOpu7pYmddW30HnAk4Szi4Nl31vbp9Pq0ewsuYGtEbHdOBLMqJDJ6sPLuhEQQ50EEINKMFC9riTo/JLTSA==",
-      "recipient_pk_hash": ""
-    },
-    {
-      "telegram_message_id": "Edgar_20260908011102_155",
-      "submitted_name": "Sophia Truesight",
-      "planting_date": "2026-09-08",
-      "photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20260908011102_156.jpg",
-      "photo_hash": "e9d11c0b029a060b",
-      "latitude": "-3.389847",
-      "longitude": "-51.850972",
-      "coord_source": "submitted",
-      "species": "Cacau - Hybrid",
-      "status": "NEW",
-      "submission_source": "autopilot-sophia",
-      "program": "",
-      "request_txid": "WDDahjUqQYt5afddKw9O+kHKopa/8rPDSKSUFDF2VfJQecb2jeItUz9rOkhUp5uk3jg98ZuxJ8JOAVsc7IRVyBVu+7fiHLTJc/t9aKrRYvGw1JXLktO4kEN4xPh/hPuxqQuyiC+puvVnyx7glpZwDY0kEGl7hh8lSSrTIduOeQsQK3RkD9O0VRBzZmDj77jCcRbjchHRepOEzos2OtgSmioQ519PxGRtHREmJA3jzW8Oxy0qI3Is85SL4hiP/zDfGoaSFTdR7fZFWIo55jTZKnrAbG/OqDFQW/+R+BhyFCkUxUeWbQ+5+64ZgKkf1Yj3jhGg0geAqzqmNy7FvN+ETg==",
       "recipient_pk_hash": ""
     },
     {
