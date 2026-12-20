@@ -2,3 +2,8 @@
 # The autopilot box installs these globally; CI installs them here.
 gspread>=6.0
 Pillow>=10.0
+# QR label renderer (scripts/qr_generator/batch_compiler.py) + the workflow's
+# post-render report step. Missing qrcode made generate-qr-pngs.yml fail on
+# every run since it was added (ModuleNotFoundError: No module named 'qrcode').
+qrcode>=7.4
+numpy>=1.24
