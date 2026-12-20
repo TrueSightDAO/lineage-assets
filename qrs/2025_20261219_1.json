@@ -23,7 +23,7 @@
     "linked_tree": "Edgar_20260908011133_167",
     "linked_at": "2026-12-20T20:37:00.245Z"
   },
-  "tree_guardian_name": "Shannon Cheetara Stanley",
+  "tree_guardian_name": "Savannah Chadwick",
   "events": [
     {
       "type": "minted",
@@ -46,6 +46,6 @@
   "qr_image_url": "https://raw.githubusercontent.com/TrueSightDAO/lineage-assets/main/pngs/2025_20261219_1.png",
   "scan_target": "https://truesight.me/qr/?id=2025_20261219_1",
   "edgar_resolve_url": "https://edgar.truesight.me/agroverse/qr-code-check?qr_code=2025_20261219_1",
-  "_seeded_at": "2026-12-20T20:54:33Z",
+  "_seeded_at": "2026-12-20T21:07:14Z",
   "_source": "seed_from_sheet.py"
 }
