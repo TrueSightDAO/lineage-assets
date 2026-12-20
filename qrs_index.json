@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-20T18:47:38Z",
+  "generated_at": "2026-12-20T19:33:13Z",
   "source": "build_index.py",
   "qr_count": 2074,
   "by_status": {
     "MINTED": 1161,
-    "SOLD": 737,
-    "ASSIGNED_TO_TREE": 47,
+    "SOLD": 736,
+    "ASSIGNED_TO_TREE": 48,
     "INVALIDATED": 4,
     "EXPENSED": 4,
     "VOID": 1,
@@ -14,8 +14,8 @@
     "GIFT": 3
   },
   "by_asset_type": {
-    "cacao_bag": 1454,
-    "tree": 620
+    "cacao_bag": 1453,
+    "tree": 621
   },
   "qrs": [
     {
@@ -3437,16 +3437,16 @@
     },
     {
       "qr_id": "2024_20261027_16",
-      "asset_type": "cacao_bag",
-      "status": "SOLD",
+      "asset_type": "tree",
+      "status": "ASSIGNED_TO_TREE",
       "farm": "Oscar's Farm",
       "country": "Brazil",
       "harvest_year": "2024",
       "product": "Agroverse 81% Cacao Chocolate Bar 50g | Oscar Cacao Nibs | Kirsten 20261027 | San Francisco - MAIN",
       "product_image": "",
       "price": "10",
-      "owner_email_present": true,
-      "owner_email_hash": "0a8a4f084e0fe8cd",
+      "owner_email_present": false,
+      "owner_email_hash": "",
       "sheet_url": "https://docs.google.com/spreadsheets/d/1GE7PUq-UT6x2rBN-Q2ksogbWpgyuh2SaxJyG_uEK6PU/edit#gid=472328231&range=A1988",
       "minted_at": "2026-10-27",
       "current_holder": null,
