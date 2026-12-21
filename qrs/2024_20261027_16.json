@@ -1,10 +1,10 @@
 {
   "qr_id": "2024_20261027_16",
-  "asset_type": "tree",
+  "asset_type": "cacao_bag",
   "schema_version": "v0",
   "minted_at": "2026-10-27",
   "minted_by": "Gary Teh",
-  "status": "ASSIGNED_TO_TREE",
+  "status": "SOLD",
   "current_holder": null,
   "lineage": {
     "farm": "Oscar's Farm",
@@ -13,17 +13,8 @@
     "harvest_year": "2024",
     "sku": "Agroverse 81% Cacao Chocolate Bar 50g | Oscar Cacao Nibs | Kirsten 20261027 | San Francisco - MAIN",
     "product_image": "",
-    "price": "10",
-    "planted_at": "2026-09-08",
-    "latitude": "-3.3898278",
-    "longitude": "-51.8509667",
-    "planting_video_url": "",
-    "seedling_photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20260908011024_140.jpg",
-    "location_text": "",
-    "linked_tree": "Edgar_20260908011024_139",
-    "linked_at": "2026-12-20T19:30:41.309Z"
+    "price": "10"
   },
-  "tree_guardian_name": "Kites Over Quartzite",
   "events": [
     {
       "type": "minted",
@@ -51,6 +42,6 @@
   "qr_image_url": "https://raw.githubusercontent.com/TrueSightDAO/lineage-assets/main/pngs/2024_20261027_16.png",
   "scan_target": "https://truesight.me/qr/?id=2024_20261027_16",
   "edgar_resolve_url": "https://edgar.truesight.me/agroverse/qr-code-check?qr_code=2024_20261027_16",
-  "_seeded_at": "2026-12-20T19:33:13Z",
+  "_seeded_at": "2026-12-21T02:32:04Z",
   "_source": "seed_from_sheet.py"
 }
