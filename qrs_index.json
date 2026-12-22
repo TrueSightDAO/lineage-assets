@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-22T17:48:13Z",
+  "generated_at": "2026-12-22T20:41:52Z",
   "source": "build_index.py",
   "qr_count": 2074,
   "by_status": {
-    "ASSIGNED_TO_TREE": 50,
-    "SOLD": 741,
-    "MINTED": 1153,
+    "ASSIGNED_TO_TREE": 52,
+    "SOLD": 740,
+    "MINTED": 1152,
     "INVALIDATED": 4,
     "EXPENSED": 5,
     "VOID": 1,
@@ -14,8 +14,8 @@
     "GIFT": 3
   },
   "by_asset_type": {
-    "tree": 623,
-    "cacao_bag": 1451
+    "tree": 625,
+    "cacao_bag": 1449
   },
   "qrs": [
     {
@@ -3352,8 +3352,8 @@
     },
     {
       "qr_id": "2024_20261027_20",
-      "asset_type": "cacao_bag",
-      "status": "SOLD",
+      "asset_type": "tree",
+      "status": "ASSIGNED_TO_TREE",
       "farm": "Oscar's Farm",
       "country": "Brazil",
       "harvest_year": "2024",
@@ -20012,16 +20012,16 @@
     },
     {
       "qr_id": "2024PAULO_20251024",
-      "asset_type": "cacao_bag",
-      "status": "MINTED",
+      "asset_type": "tree",
+      "status": "ASSIGNED_TO_TREE",
       "farm": "La do Sitio",
       "country": "Brazil",
       "harvest_year": "2024",
       "product": "Ceremonial Cacao Kraft Pouch - 20250219006 | Cacao Mass | 200 grams | Paulo 2024 | Santos 018-2025 016-2025 || Ilheus - AGL8 + 047-3175-3223 - San Francisco",
       "product_image": "https://static.wixstatic.com/media/0e2cde_43e4787aafc14e8b95fe84b826eecf7b~mv2.jpg/v1/fill/w_900,h_900,al_c,q_85,enc_avif,quality_auto/0e2cde_43e4787aafc14e8b95fe84b826eecf7b~mv2.jpg",
       "price": "25",
-      "owner_email_present": false,
-      "owner_email_hash": "",
+      "owner_email_present": true,
+      "owner_email_hash": "0a8a4f084e0fe8cd",
       "sheet_url": "https://docs.google.com/spreadsheets/d/1GE7PUq-UT6x2rBN-Q2ksogbWpgyuh2SaxJyG_uEK6PU/edit#gid=472328231&range=A803",
       "minted_at": "2025-10-01",
       "current_holder": null,
