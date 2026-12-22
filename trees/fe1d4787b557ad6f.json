@@ -1,6 +1,6 @@
 {
   "schema_version": "v0",
-  "generated_at": "2026-12-21T17:51:21Z",
+  "generated_at": "2026-12-22T00:25:22Z",
   "owner_email_hash": "fe1d4787b557ad6f",
   "tree_count": 1,
   "trees": [
@@ -20,7 +20,7 @@
       "scan_target": "https://truesight.me/qr/?id=2024OSCAR_CB_20260620_1"
     }
   ],
-  "pending_count": 30,
+  "pending_count": 36,
   "pending": [
     {
       "qr_id": "2025_20261025_2",
@@ -39,6 +39,60 @@
       "status": "SOLD",
       "purchased_at": "",
       "scan_target": "https://truesight.me/qr/?id=2025_20261025_1"
+    },
+    {
+      "qr_id": "2024_20261027_38",
+      "farm": "Oscar's Farm",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024_20261027_38"
+    },
+    {
+      "qr_id": "2024_20261027_37",
+      "farm": "Oscar's Farm",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024_20261027_37"
+    },
+    {
+      "qr_id": "2024_20261027_35",
+      "farm": "Oscar's Farm",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024_20261027_35"
+    },
+    {
+      "qr_id": "2024_20261027_34",
+      "farm": "Oscar's Farm",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024_20261027_34"
+    },
+    {
+      "qr_id": "2024_20261027_30",
+      "farm": "Oscar's Farm",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024_20261027_30"
+    },
+    {
+      "qr_id": "2024_20261027_27",
+      "farm": "Oscar's Farm",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "SOLD",
+      "purchased_at": "",
+      "scan_target": "https://truesight.me/qr/?id=2024_20261027_27"
     },
     {
       "qr_id": "2024_20261027_2",
