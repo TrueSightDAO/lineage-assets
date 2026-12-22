@@ -23,7 +23,7 @@
     "linked_tree": "Edgar_20260903083551_017",
     "linked_at": "2026-12-14T22:45:01.322Z"
   },
-  "tree_guardian_name": "",
+  "tree_guardian_name": "Merry Messer Cook",
   "events": [
     {
       "type": "minted",
@@ -46,6 +46,6 @@
   "qr_image_url": "https://raw.githubusercontent.com/TrueSightDAO/lineage-assets/main/pngs/2024PAULO_20251011.png",
   "scan_target": "https://truesight.me/qr/?id=2024PAULO_20251011",
   "edgar_resolve_url": "https://edgar.truesight.me/agroverse/qr-code-check?qr_code=2024PAULO_20251011",
-  "_seeded_at": "2026-12-15T07:55:41Z",
+  "_seeded_at": "2026-12-22T01:03:58Z",
   "_source": "seed_from_sheet.py"
 }
