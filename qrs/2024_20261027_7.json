@@ -23,7 +23,7 @@
     "linked_tree": "Edgar_20260908011112_159",
     "linked_at": "2026-12-16T22:34:34.888Z"
   },
-  "tree_guardian_name": "",
+  "tree_guardian_name": "Gary Parent",
   "events": [
     {
       "type": "minted",
@@ -46,6 +46,6 @@
   "qr_image_url": "https://raw.githubusercontent.com/TrueSightDAO/lineage-assets/main/pngs/2024_20261027_7.png",
   "scan_target": "https://truesight.me/qr/?id=2024_20261027_7",
   "edgar_resolve_url": "https://edgar.truesight.me/agroverse/qr-code-check?qr_code=2024_20261027_7",
-  "_seeded_at": "2026-12-16T22:36:25Z",
+  "_seeded_at": "2026-12-22T01:00:52Z",
   "_source": "seed_from_sheet.py"
 }
