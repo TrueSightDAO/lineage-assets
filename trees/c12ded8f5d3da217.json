@@ -1,6 +1,6 @@
 {
   "schema_version": "v0",
-  "generated_at": "2026-12-23T01:16:57Z",
+  "generated_at": "2026-12-23T04:11:12Z",
   "owner_email_hash": "c12ded8f5d3da217",
   "tree_count": 6,
   "trees": [
@@ -17,7 +17,9 @@
       "certificate_url": "",
       "guardian_name": "Will Chen",
       "linked_tree": "Edgar_20260910213126_383",
-      "scan_target": "https://truesight.me/qr/?id=2024OSCAR_20260121_1"
+      "scan_target": "https://truesight.me/qr/?id=2024OSCAR_20260121_1",
+      "planting_farm": "Site Cristo Rei",
+      "planting_region": "Pacaja, Para"
     },
     {
       "qr_id": "PLEDGE_20260430_d384b1ae",
@@ -32,7 +34,9 @@
       "certificate_url": "",
       "guardian_name": "",
       "linked_tree": "",
-      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20260430_d384b1ae"
+      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20260430_d384b1ae",
+      "planting_farm": "",
+      "planting_region": ""
     },
     {
       "qr_id": "PLEDGE_20260430_621c84ef",
@@ -47,7 +51,9 @@
       "certificate_url": "",
       "guardian_name": "",
       "linked_tree": "",
-      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20260430_621c84ef"
+      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20260430_621c84ef",
+      "planting_farm": "",
+      "planting_region": ""
     },
     {
       "qr_id": "PLEDGE_20260430_2510d807",
@@ -62,7 +68,9 @@
       "certificate_url": "",
       "guardian_name": "",
       "linked_tree": "",
-      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20260430_2510d807"
+      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20260430_2510d807",
+      "planting_farm": "",
+      "planting_region": ""
     },
     {
       "qr_id": "PLEDGE_20260430_1645f553",
@@ -77,7 +85,9 @@
       "certificate_url": "",
       "guardian_name": "",
       "linked_tree": "",
-      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20260430_1645f553"
+      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20260430_1645f553",
+      "planting_farm": "",
+      "planting_region": ""
     },
     {
       "qr_id": "PLEDGE_20260430_0abc72e8",
@@ -92,7 +102,9 @@
       "certificate_url": "",
       "guardian_name": "",
       "linked_tree": "",
-      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20260430_0abc72e8"
+      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20260430_0abc72e8",
+      "planting_farm": "",
+      "planting_region": ""
     }
   ],
   "pending_count": 6,

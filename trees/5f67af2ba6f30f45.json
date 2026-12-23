@@ -1,6 +1,6 @@
 {
   "schema_version": "v0",
-  "generated_at": "2026-12-23T01:16:57Z",
+  "generated_at": "2026-12-23T04:11:12Z",
   "owner_email_hash": "5f67af2ba6f30f45",
   "tree_count": 1,
   "trees": [
@@ -17,7 +17,9 @@
       "certificate_url": "",
       "guardian_name": "",
       "linked_tree": "",
-      "scan_target": "https://truesight.me/qr/?id=2024OSCAR_CT_20260820_41"
+      "scan_target": "https://truesight.me/qr/?id=2024OSCAR_CT_20260820_41",
+      "planting_farm": "",
+      "planting_region": ""
     }
   ],
   "pending_count": 0,

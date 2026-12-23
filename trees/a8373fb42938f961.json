@@ -1,6 +1,6 @@
 {
   "schema_version": "v0",
-  "generated_at": "2026-12-23T01:16:57Z",
+  "generated_at": "2026-12-23T04:11:12Z",
   "owner_email_hash": "a8373fb42938f961",
   "tree_count": 4,
   "trees": [
@@ -17,7 +17,9 @@
       "certificate_url": "",
       "guardian_name": "Anthony Amenta",
       "linked_tree": "Edgar_20260908011034_143",
-      "scan_target": "https://truesight.me/qr/?id=2025_20261025_13"
+      "scan_target": "https://truesight.me/qr/?id=2025_20261025_13",
+      "planting_farm": "Paulo La do Sitio",
+      "planting_region": "Medio Xingu, Para"
     },
     {
       "qr_id": "2024_20261027_3",
@@ -32,7 +34,9 @@
       "certificate_url": "",
       "guardian_name": "D'Artanyan Damoiseaux",
       "linked_tree": "Edgar_20260908011052_151",
-      "scan_target": "https://truesight.me/qr/?id=2024_20261027_3"
+      "scan_target": "https://truesight.me/qr/?id=2024_20261027_3",
+      "planting_farm": "Paulo La do Sitio",
+      "planting_region": "Medio Xingu, Para"
     },
     {
       "qr_id": "TEST_AGL4_20260822_3",
@@ -47,7 +51,9 @@
       "certificate_url": "",
       "guardian_name": "",
       "linked_tree": "TEST-20260822-3",
-      "scan_target": "https://truesight.me/qr/?id=TEST_AGL4_20260822_3"
+      "scan_target": "https://truesight.me/qr/?id=TEST_AGL4_20260822_3",
+      "planting_farm": "",
+      "planting_region": ""
     },
     {
       "qr_id": "TEST_AGL4_20260822_2",
@@ -62,7 +68,9 @@
       "certificate_url": "",
       "guardian_name": "",
       "linked_tree": "TEST-20260822-2",
-      "scan_target": "https://truesight.me/qr/?id=TEST_AGL4_20260822_2"
+      "scan_target": "https://truesight.me/qr/?id=TEST_AGL4_20260822_2",
+      "planting_farm": "",
+      "planting_region": ""
     }
   ],
   "pending_count": 1,

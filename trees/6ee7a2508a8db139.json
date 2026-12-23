@@ -1,6 +1,6 @@
 {
   "schema_version": "v0",
-  "generated_at": "2026-12-23T01:16:57Z",
+  "generated_at": "2026-12-23T04:11:12Z",
   "owner_email_hash": "6ee7a2508a8db139",
   "tree_count": 46,
   "trees": [
@@ -17,7 +17,9 @@
       "certificate_url": "",
       "guardian_name": "",
       "linked_tree": "",
-      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_eb23da51"
+      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_eb23da51",
+      "planting_farm": "",
+      "planting_region": ""
     },
     {
       "qr_id": "PLEDGE_20261210_daf932ae",
@@ -32,7 +34,9 @@
       "certificate_url": "",
       "guardian_name": "",
       "linked_tree": "",
-      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_daf932ae"
+      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_daf932ae",
+      "planting_farm": "",
+      "planting_region": ""
     },
     {
       "qr_id": "PLEDGE_20261210_ceb74ed4",
@@ -47,7 +51,9 @@
       "certificate_url": "",
       "guardian_name": "",
       "linked_tree": "",
-      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_ceb74ed4"
+      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_ceb74ed4",
+      "planting_farm": "",
+      "planting_region": ""
     },
     {
       "qr_id": "PLEDGE_20261210_c47f14a3",
@@ -62,7 +68,9 @@
       "certificate_url": "",
       "guardian_name": "",
       "linked_tree": "",
-      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_c47f14a3"
+      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_c47f14a3",
+      "planting_farm": "",
+      "planting_region": ""
     },
     {
       "qr_id": "PLEDGE_20261210_ba0240b4",
@@ -77,7 +85,9 @@
       "certificate_url": "",
       "guardian_name": "",
       "linked_tree": "",
-      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_ba0240b4"
+      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_ba0240b4",
+      "planting_farm": "",
+      "planting_region": ""
     },
     {
       "qr_id": "PLEDGE_20261210_ae0de15e",
@@ -92,7 +102,9 @@
       "certificate_url": "",
       "guardian_name": "",
       "linked_tree": "",
-      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_ae0de15e"
+      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_ae0de15e",
+      "planting_farm": "",
+      "planting_region": ""
     },
     {
       "qr_id": "PLEDGE_20261210_aa50627a",
@@ -107,7 +119,9 @@
       "certificate_url": "",
       "guardian_name": "",
       "linked_tree": "",
-      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_aa50627a"
+      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_aa50627a",
+      "planting_farm": "",
+      "planting_region": ""
     },
     {
       "qr_id": "PLEDGE_20261210_a2db99e6",
@@ -122,7 +136,9 @@
       "certificate_url": "",
       "guardian_name": "",
       "linked_tree": "",
-      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_a2db99e6"
+      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_a2db99e6",
+      "planting_farm": "",
+      "planting_region": ""
     },
     {
       "qr_id": "PLEDGE_20261210_a1ea8739",
@@ -137,7 +153,9 @@
       "certificate_url": "",
       "guardian_name": "",
       "linked_tree": "",
-      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_a1ea8739"
+      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_a1ea8739",
+      "planting_farm": "",
+      "planting_region": ""
     },
     {
       "qr_id": "PLEDGE_20261210_a1c7abec",
@@ -152,7 +170,9 @@
       "certificate_url": "",
       "guardian_name": "",
       "linked_tree": "",
-      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_a1c7abec"
+      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_a1c7abec",
+      "planting_farm": "",
+      "planting_region": ""
     },
     {
       "qr_id": "PLEDGE_20261210_8d3b45cb",
@@ -167,7 +187,9 @@
       "certificate_url": "",
       "guardian_name": "",
       "linked_tree": "",
-      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_8d3b45cb"
+      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_8d3b45cb",
+      "planting_farm": "",
+      "planting_region": ""
     },
     {
       "qr_id": "PLEDGE_20261210_89ce5d16",
@@ -182,7 +204,9 @@
       "certificate_url": "",
       "guardian_name": "",
       "linked_tree": "",
-      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_89ce5d16"
+      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_89ce5d16",
+      "planting_farm": "",
+      "planting_region": ""
     },
     {
       "qr_id": "PLEDGE_20261210_846aff9d",
@@ -197,7 +221,9 @@
       "certificate_url": "",
       "guardian_name": "",
       "linked_tree": "",
-      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_846aff9d"
+      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_846aff9d",
+      "planting_farm": "",
+      "planting_region": ""
     },
     {
       "qr_id": "PLEDGE_20261210_8389863d",
@@ -212,7 +238,9 @@
       "certificate_url": "",
       "guardian_name": "",
       "linked_tree": "",
-      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_8389863d"
+      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_8389863d",
+      "planting_farm": "",
+      "planting_region": ""
     },
     {
       "qr_id": "PLEDGE_20261210_82b6a3de",
@@ -227,7 +255,9 @@
       "certificate_url": "",
       "guardian_name": "",
       "linked_tree": "",
-      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_82b6a3de"
+      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_82b6a3de",
+      "planting_farm": "",
+      "planting_region": ""
     },
     {
       "qr_id": "PLEDGE_20261210_81ae81ae",
@@ -242,7 +272,9 @@
       "certificate_url": "",
       "guardian_name": "",
       "linked_tree": "",
-      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_81ae81ae"
+      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_81ae81ae",
+      "planting_farm": "",
+      "planting_region": ""
     },
     {
       "qr_id": "PLEDGE_20261210_7f2f1a21",
@@ -257,7 +289,9 @@
       "certificate_url": "",
       "guardian_name": "",
       "linked_tree": "",
-      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_7f2f1a21"
+      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_7f2f1a21",
+      "planting_farm": "",
+      "planting_region": ""
     },
     {
       "qr_id": "PLEDGE_20261210_7d98efce",
@@ -272,7 +306,9 @@
       "certificate_url": "",
       "guardian_name": "",
       "linked_tree": "",
-      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_7d98efce"
+      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_7d98efce",
+      "planting_farm": "",
+      "planting_region": ""
     },
     {
       "qr_id": "PLEDGE_20261210_7ae6cf37",
@@ -287,7 +323,9 @@
       "certificate_url": "",
       "guardian_name": "",
       "linked_tree": "",
-      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_7ae6cf37"
+      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_7ae6cf37",
+      "planting_farm": "",
+      "planting_region": ""
     },
     {
       "qr_id": "PLEDGE_20261210_75153dd9",
@@ -302,7 +340,9 @@
       "certificate_url": "",
       "guardian_name": "",
       "linked_tree": "",
-      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_75153dd9"
+      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_75153dd9",
+      "planting_farm": "",
+      "planting_region": ""
     },
     {
       "qr_id": "PLEDGE_20261210_730f2390",
@@ -317,7 +357,9 @@
       "certificate_url": "",
       "guardian_name": "",
       "linked_tree": "",
-      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_730f2390"
+      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_730f2390",
+      "planting_farm": "",
+      "planting_region": ""
     },
     {
       "qr_id": "PLEDGE_20261210_6ee43cb9",
@@ -332,7 +374,9 @@
       "certificate_url": "",
       "guardian_name": "",
       "linked_tree": "",
-      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_6ee43cb9"
+      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_6ee43cb9",
+      "planting_farm": "",
+      "planting_region": ""
     },
     {
       "qr_id": "PLEDGE_20261210_6e71f492",
@@ -347,7 +391,9 @@
       "certificate_url": "",
       "guardian_name": "",
       "linked_tree": "",
-      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_6e71f492"
+      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_6e71f492",
+      "planting_farm": "",
+      "planting_region": ""
     },
     {
       "qr_id": "PLEDGE_20261210_5e33a400",
@@ -362,7 +408,9 @@
       "certificate_url": "",
       "guardian_name": "",
       "linked_tree": "",
-      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_5e33a400"
+      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_5e33a400",
+      "planting_farm": "",
+      "planting_region": ""
     },
     {
       "qr_id": "PLEDGE_20261210_5c330a42",
@@ -377,7 +425,9 @@
       "certificate_url": "",
       "guardian_name": "",
       "linked_tree": "",
-      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_5c330a42"
+      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_5c330a42",
+      "planting_farm": "",
+      "planting_region": ""
     },
     {
       "qr_id": "PLEDGE_20261210_4f24efd7",
@@ -392,7 +442,9 @@
       "certificate_url": "",
       "guardian_name": "",
       "linked_tree": "",
-      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_4f24efd7"
+      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_4f24efd7",
+      "planting_farm": "",
+      "planting_region": ""
     },
     {
       "qr_id": "PLEDGE_20261210_4dd7d4c4",
@@ -407,7 +459,9 @@
       "certificate_url": "",
       "guardian_name": "",
       "linked_tree": "",
-      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_4dd7d4c4"
+      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_4dd7d4c4",
+      "planting_farm": "",
+      "planting_region": ""
     },
     {
       "qr_id": "PLEDGE_20261210_4910bb85",
@@ -422,7 +476,9 @@
       "certificate_url": "",
       "guardian_name": "",
       "linked_tree": "",
-      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_4910bb85"
+      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_4910bb85",
+      "planting_farm": "",
+      "planting_region": ""
     },
     {
       "qr_id": "PLEDGE_20261210_47451083",
@@ -437,7 +493,9 @@
       "certificate_url": "",
       "guardian_name": "",
       "linked_tree": "",
-      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_47451083"
+      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_47451083",
+      "planting_farm": "",
+      "planting_region": ""
     },
     {
       "qr_id": "PLEDGE_20261210_3af33662",
@@ -452,7 +510,9 @@
       "certificate_url": "",
       "guardian_name": "",
       "linked_tree": "",
-      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_3af33662"
+      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_3af33662",
+      "planting_farm": "",
+      "planting_region": ""
     },
     {
       "qr_id": "PLEDGE_20261210_3ab40d0a",
@@ -467,7 +527,9 @@
       "certificate_url": "",
       "guardian_name": "",
       "linked_tree": "",
-      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_3ab40d0a"
+      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_3ab40d0a",
+      "planting_farm": "",
+      "planting_region": ""
     },
     {
       "qr_id": "PLEDGE_20261210_38a34a05",
@@ -482,7 +544,9 @@
       "certificate_url": "",
       "guardian_name": "",
       "linked_tree": "",
-      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_38a34a05"
+      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_38a34a05",
+      "planting_farm": "",
+      "planting_region": ""
     },
     {
       "qr_id": "PLEDGE_20261210_33fb8824",
@@ -497,7 +561,9 @@
       "certificate_url": "",
       "guardian_name": "",
       "linked_tree": "",
-      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_33fb8824"
+      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_33fb8824",
+      "planting_farm": "",
+      "planting_region": ""
     },
     {
       "qr_id": "PLEDGE_20261210_2ea3b428",
@@ -512,7 +578,9 @@
       "certificate_url": "",
       "guardian_name": "",
       "linked_tree": "",
-      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_2ea3b428"
+      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_2ea3b428",
+      "planting_farm": "",
+      "planting_region": ""
     },
     {
       "qr_id": "PLEDGE_20261210_2b6e1a74",
@@ -527,7 +595,9 @@
       "certificate_url": "",
       "guardian_name": "",
       "linked_tree": "",
-      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_2b6e1a74"
+      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_2b6e1a74",
+      "planting_farm": "",
+      "planting_region": ""
     },
     {
       "qr_id": "PLEDGE_20261210_2880d7fd",
@@ -542,7 +612,9 @@
       "certificate_url": "",
       "guardian_name": "",
       "linked_tree": "",
-      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_2880d7fd"
+      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_2880d7fd",
+      "planting_farm": "",
+      "planting_region": ""
     },
     {
       "qr_id": "PLEDGE_20261210_279d4177",
@@ -557,7 +629,9 @@
       "certificate_url": "",
       "guardian_name": "",
       "linked_tree": "",
-      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_279d4177"
+      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_279d4177",
+      "planting_farm": "",
+      "planting_region": ""
     },
     {
       "qr_id": "PLEDGE_20261210_233c51df",
@@ -572,7 +646,9 @@
       "certificate_url": "",
       "guardian_name": "",
       "linked_tree": "",
-      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_233c51df"
+      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_233c51df",
+      "planting_farm": "",
+      "planting_region": ""
     },
     {
       "qr_id": "PLEDGE_20261210_1f5643c1",
@@ -587,7 +663,9 @@
       "certificate_url": "",
       "guardian_name": "",
       "linked_tree": "",
-      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_1f5643c1"
+      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_1f5643c1",
+      "planting_farm": "",
+      "planting_region": ""
     },
     {
       "qr_id": "PLEDGE_20261210_1a0b24ab",
@@ -602,7 +680,9 @@
       "certificate_url": "",
       "guardian_name": "",
       "linked_tree": "",
-      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_1a0b24ab"
+      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_1a0b24ab",
+      "planting_farm": "",
+      "planting_region": ""
     },
     {
       "qr_id": "PLEDGE_20261210_19ce3d01",
@@ -617,7 +697,9 @@
       "certificate_url": "",
       "guardian_name": "",
       "linked_tree": "",
-      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_19ce3d01"
+      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_19ce3d01",
+      "planting_farm": "",
+      "planting_region": ""
     },
     {
       "qr_id": "PLEDGE_20261210_15f24167",
@@ -632,7 +714,9 @@
       "certificate_url": "",
       "guardian_name": "",
       "linked_tree": "",
-      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_15f24167"
+      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_15f24167",
+      "planting_farm": "",
+      "planting_region": ""
     },
     {
       "qr_id": "PLEDGE_20261210_113ad9a1",
@@ -647,7 +731,9 @@
       "certificate_url": "",
       "guardian_name": "",
       "linked_tree": "",
-      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_113ad9a1"
+      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_113ad9a1",
+      "planting_farm": "",
+      "planting_region": ""
     },
     {
       "qr_id": "PLEDGE_20261210_106a9f24",
@@ -662,7 +748,9 @@
       "certificate_url": "",
       "guardian_name": "",
       "linked_tree": "",
-      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_106a9f24"
+      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_106a9f24",
+      "planting_farm": "",
+      "planting_region": ""
     },
     {
       "qr_id": "PLEDGE_20261210_07463c93",
@@ -677,7 +765,9 @@
       "certificate_url": "",
       "guardian_name": "",
       "linked_tree": "",
-      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_07463c93"
+      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_07463c93",
+      "planting_farm": "",
+      "planting_region": ""
     },
     {
       "qr_id": "PLEDGE_20261210_02ef1a60",
@@ -692,7 +782,9 @@
       "certificate_url": "",
       "guardian_name": "",
       "linked_tree": "",
-      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_02ef1a60"
+      "scan_target": "https://truesight.me/qr/?id=PLEDGE_20261210_02ef1a60",
+      "planting_farm": "",
+      "planting_region": ""
     }
   ],
   "pending_count": 0,

@@ -21,7 +21,12 @@
     "seedling_photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20260908010949_128.jpg",
     "location_text": "https://github.com/TrueSightDAO/tokenomics/tree/main/python_scripts/agroverse_qr_code_generator/package_qr_codes/compiled_La_do_Sitio_2024PAULO_20251028.png",
     "linked_tree": "Edgar_20260908010949_127",
-    "linked_at": "2026-12-19T23:45:08.053Z"
+    "linked_at": "2026-12-19T23:45:08.053Z",
+    "planting_site": {
+      "plot_id": "V-06-29-reforestation_20260907_plot_1",
+      "farm": "Paulo La do Sitio",
+      "region": "Medio Xingu, Para"
+    }
   },
   "tree_guardian_name": "Melody Story",
   "events": [
@@ -51,6 +56,6 @@
   "qr_image_url": "https://raw.githubusercontent.com/TrueSightDAO/lineage-assets/main/pngs/2024PAULO_20251028.png",
   "scan_target": "https://truesight.me/qr/?id=2024PAULO_20251028",
   "edgar_resolve_url": "https://edgar.truesight.me/agroverse/qr-code-check?qr_code=2024PAULO_20251028",
-  "_seeded_at": "2026-12-20T00:17:04Z",
+  "_seeded_at": "2026-12-23T04:11:12Z",
   "_source": "seed_from_sheet.py"
 }

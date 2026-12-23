@@ -21,7 +21,12 @@
     "seedling_photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20260908011034_144.jpg",
     "location_text": "https://github.com/TrueSightDAO/lineage-assets/blob/main/pngs/2025_20261025_13.png",
     "linked_tree": "Edgar_20260908011034_143",
-    "linked_at": "2026-12-19T04:58:39.582Z"
+    "linked_at": "2026-12-19T04:58:39.582Z",
+    "planting_site": {
+      "plot_id": "V-06-29-reforestation_20260907_plot_1",
+      "farm": "Paulo La do Sitio",
+      "region": "Medio Xingu, Para"
+    }
   },
   "tree_guardian_name": "Anthony Amenta",
   "events": [
@@ -51,6 +56,6 @@
   "qr_image_url": "https://raw.githubusercontent.com/TrueSightDAO/lineage-assets/main/pngs/2025_20261025_13.png",
   "scan_target": "https://truesight.me/qr/?id=2025_20261025_13",
   "edgar_resolve_url": "https://edgar.truesight.me/agroverse/qr-code-check?qr_code=2025_20261025_13",
-  "_seeded_at": "2026-12-19T05:41:23Z",
+  "_seeded_at": "2026-12-23T04:11:12Z",
   "_source": "seed_from_sheet.py"
 }

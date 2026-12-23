@@ -1,6 +1,6 @@
 {
   "schema_version": "v0",
-  "generated_at": "2026-12-23T01:16:57Z",
+  "generated_at": "2026-12-23T04:11:12Z",
   "owner_email_hash": "fe1d4787b557ad6f",
   "tree_count": 1,
   "trees": [
@@ -17,7 +17,9 @@
       "certificate_url": "",
       "guardian_name": "Mulan Teh",
       "linked_tree": "Edgar_20260903083523_003",
-      "scan_target": "https://truesight.me/qr/?id=2024OSCAR_CB_20260620_1"
+      "scan_target": "https://truesight.me/qr/?id=2024OSCAR_CB_20260620_1",
+      "planting_farm": "Fazenda Bom Sucesso",
+      "planting_region": "Altamira, Para"
     }
   ],
   "pending_count": 36,
