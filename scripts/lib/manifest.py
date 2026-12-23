@@ -199,6 +199,7 @@ def build_manifest(
     source: str = "seed_from_sheet.py",
     tree_links: dict | None = None,
     sheet_row: int | None = None,
+    planting_sites=None,
 ) -> dict | None:
     qr_id = cell(row, "qr_id")
     if not qr_id:
@@ -228,6 +229,15 @@ def build_manifest(
             lineage["linked_tree"] = entry["tree_id"]
         if entry.get("linked_at"):
             lineage["linked_at"] = entry["linked_at"]
+
+    # Where the TREE was planted, which is usually not where the bag's cacao
+    # was grown (lineage.farm/state). See lib/planting_site.py.
+    if asset_type == "tree" and planting_sites is not None:
+        site = planting_sites.resolve(
+            qr_id, lineage.get("latitude"), lineage.get("longitude")
+        )
+        if site:
+            lineage["planting_site"] = site
 
     return {
         "qr_id":                qr_id,

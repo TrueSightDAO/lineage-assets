@@ -34,6 +34,7 @@ if str(_HERE) not in sys.path:
     sys.path.insert(0, str(_HERE))
 
 from lib.manifest import build_manifest, write_manifest  # noqa: E402
+from lib.planting_site import PlantingSites  # noqa: E402
 
 SHEET_ID = "1GE7PUq-UT6x2rBN-Q2ksogbWpgyuh2SaxJyG_uEK6PU"
 QR_TAB = "Agroverse QR codes"
@@ -255,6 +256,16 @@ def main() -> None:
     else:
         print("[info] --no-sunmint-links: skipping tree-link join")
 
+    planting_sites = None
+    try:
+        planting_sites = PlantingSites.fetch()
+        print(
+            f"[info] planting sites: {len(planting_sites.plots)} plot(s), "
+            f"{len(planting_sites.qr_plot)} QR->plot link(s) from SunMint"
+        )
+    except Exception as exc:  # network blip must not block the seed
+        print(f"[warn] SunMint planting-site lookup unavailable ({exc}); skipping")
+
     if args.limit:
         qr_rows = qr_rows[: args.limit]
         print(f"[info] limited to first {len(qr_rows)} rows")
@@ -266,6 +277,7 @@ def main() -> None:
             source="seed_from_sheet.py",
             tree_links=tree_links,
             sheet_row=DATA_START_ROW + offset,
+            planting_sites=planting_sites,
         )
         if manifest is None:
             skipped += 1

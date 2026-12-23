@@ -71,6 +71,10 @@ TREE_FIELDS: tuple[str, ...] = (
     "guardian_name",
     "linked_tree",
     "scan_target",
+    # Where the tree was planted (farm + region, never coordinates). Distinct
+    # from farm/state above, which are where the bag's cacao was grown.
+    "planting_farm",
+    "planting_region",
 )
 
 _TOKEN_RE = re.compile(rf"^[0-9a-f]{{{TOKEN_HEX_LEN}}}$")
@@ -112,6 +116,8 @@ def tree_facts(manifest: dict[str, Any]) -> tuple[dict[str, str], list[str]]:
         "farm": lineage.get("farm", ""),
         "state": lineage.get("state", ""),
         "country": lineage.get("country", ""),
+        "planting_farm": (lineage.get("planting_site") or {}).get("farm", ""),
+        "planting_region": (lineage.get("planting_site") or {}).get("region", ""),
     }
     out: dict[str, str] = {}
     withheld: list[str] = []
