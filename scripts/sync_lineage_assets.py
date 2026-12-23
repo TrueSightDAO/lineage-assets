@@ -133,6 +133,11 @@ def main() -> None:
             env=env,
         )
 
+    # 2c. rebuild the shared map's adopted-tree layer (map/adopted.geojson).
+    # Derived from qrs/ like trees/, so it runs after the seed. No secret.
+    if not args.no_trees:
+        _run([sys.executable, "scripts/build_adopted_map.py"], repo, env=env)
+
     # 3. commit only if something actually moved
     status = subprocess.run(
         ["git", "status", "--porcelain"],
