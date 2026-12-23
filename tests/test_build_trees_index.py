@@ -343,3 +343,30 @@ def test_meta_reports_pending_count():
     _, meta = b.build_aggregates([bag(), tree()])
     assert meta["pending_count"] == 1
     assert meta["tree_count"] == 1
+
+
+# ---------------------------------------------------------------------------
+# Stale owner files are pruned (a QR's owner changed, 2026-12-23)
+# ---------------------------------------------------------------------------
+def test_write_outputs_prunes_stale_owner_files(tmp_path):
+    stale = tmp_path / ("a" * 16 + ".json")
+    stale.write_text("{}")
+    keep_other = tmp_path / "README.json"      # not a token: never touched
+    keep_other.write_text("{}")
+    aggs = {"b" * 16: {"trees": [], "pending": []}}
+    meta = {}
+    b.write_outputs(tmp_path, aggs, meta)
+    assert not stale.exists()
+    assert keep_other.exists()
+    assert (tmp_path / ("b" * 16 + ".json")).exists()
+    assert (tmp_path / "_meta.json").exists()
+    assert meta["pruned_stale_owner_files"] == 1
+
+
+def test_write_outputs_never_prunes_on_an_empty_run(tmp_path):
+    existing = tmp_path / ("c" * 16 + ".json")
+    existing.write_text("{}")
+    meta = {}
+    b.write_outputs(tmp_path, {}, meta)
+    assert existing.exists()
+    assert meta["pruned_stale_owner_files"] == 0

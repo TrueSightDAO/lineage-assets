@@ -284,6 +284,18 @@ def write_outputs(
             json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
         )
         written.append(path)
+    # Remove owner files nobody owns any more. When a QR changes owner its
+    # token moves, and the old file used to stay behind, frozen and wrong
+    # (Kirsten's, 2026-12-23). Only well-formed token files are touched, and
+    # never on a run that produced no owners at all (a broken seed would
+    # otherwise wipe everyone's cache).
+    pruned = 0
+    if aggregates:
+        for path in sorted(out_dir.glob("*.json")):
+            if is_token(path.stem) and path.stem not in aggregates:
+                path.unlink()
+                pruned += 1
+    meta["pruned_stale_owner_files"] = pruned
     meta_path = out_dir / "_meta.json"
     meta_path.write_text(
         json.dumps(meta, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
