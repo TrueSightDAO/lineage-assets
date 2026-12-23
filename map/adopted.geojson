@@ -1,0 +1,1014 @@
+{
+ "type": "FeatureCollection",
+ "schema_version": "v0",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -52.095314,
+     -3.094528
+    ]
+   },
+   "properties": {
+    "qr_id": "2023SA_81PB_20260412_1",
+    "guardian": "Gaia L.",
+    "planting_farm": "Fazenda Bom Sucesso",
+    "planting_region": "Altamira, Para",
+    "planted_at": "2026-09-03",
+    "scan_target": "https://truesight.me/qr/?id=2023SA_81PB_20260412_1"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -51.851886,
+     -3.389983
+    ]
+   },
+   "properties": {
+    "qr_id": "2024OSCAR_20250711_NIBS_19",
+    "guardian": "Nora H.",
+    "planting_farm": "Paulo La do Sitio",
+    "planting_region": "Medio Xingu, Para",
+    "planted_at": "2026-09-08",
+    "scan_target": "https://truesight.me/qr/?id=2024OSCAR_20250711_NIBS_19"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -51.850947,
+     -3.389683
+    ]
+   },
+   "properties": {
+    "qr_id": "2024OSCAR_20250711_NIBS_2",
+    "guardian": "Vlatko G.",
+    "planting_farm": "Paulo La do Sitio",
+    "planting_region": "Medio Xingu, Para",
+    "planted_at": "2026-09-08",
+    "scan_target": "https://truesight.me/qr/?id=2024OSCAR_20250711_NIBS_2"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -51.852464,
+     -3.389975
+    ]
+   },
+   "properties": {
+    "qr_id": "2024OSCAR_20250826_NIBS_19",
+    "guardian": "Douglas T.",
+    "planting_farm": "Paulo La do Sitio",
+    "planting_region": "Medio Xingu, Para",
+    "planted_at": "2026-09-08",
+    "scan_target": "https://truesight.me/qr/?id=2024OSCAR_20250826_NIBS_19"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -51.850856,
+     -3.389806
+    ]
+   },
+   "properties": {
+    "qr_id": "2024OSCAR_20250826_NIBS_31",
+    "guardian": "Melody S.",
+    "planting_farm": "Paulo La do Sitio",
+    "planting_region": "Medio Xingu, Para",
+    "planted_at": "2026-09-08",
+    "scan_target": "https://truesight.me/qr/?id=2024OSCAR_20250826_NIBS_31"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -51.57497,
+     -3.522919
+    ]
+   },
+   "properties": {
+    "qr_id": "2024OSCAR_20251011_2",
+    "guardian": "Green C.",
+    "planting_farm": "Sítio Catarinense",
+    "planting_region": "Anapu, Pará",
+    "planted_at": "2026-09-24",
+    "scan_target": "https://truesight.me/qr/?id=2024OSCAR_20251011_2"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -51.852506,
+     -3.389986
+    ]
+   },
+   "properties": {
+    "qr_id": "2024OSCAR_20251020_11",
+    "guardian": "Bec J.",
+    "planting_farm": "Paulo La do Sitio",
+    "planting_region": "Medio Xingu, Para",
+    "planted_at": "2026-09-08",
+    "scan_target": "https://truesight.me/qr/?id=2024OSCAR_20251020_11"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -51.851433,
+     -3.387972
+    ]
+   },
+   "properties": {
+    "qr_id": "2024OSCAR_20251124_13",
+    "guardian": "Jae",
+    "planting_farm": "Paulo La do Sitio",
+    "planting_region": "Medio Xingu, Para",
+    "planted_at": "2026-09-08",
+    "scan_target": "https://truesight.me/qr/?id=2024OSCAR_20251124_13"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -51.103175,
+     -3.557314
+    ]
+   },
+   "properties": {
+    "qr_id": "2024OSCAR_20260121_1",
+    "guardian": "Will C.",
+    "planting_farm": "Site Cristo Rei",
+    "planting_region": "Pacaja, Para",
+    "planted_at": "2026-09-10",
+    "scan_target": "https://truesight.me/qr/?id=2024OSCAR_20260121_1"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -52.095119,
+     -3.094461
+    ]
+   },
+   "properties": {
+    "qr_id": "2024OSCAR_CB_20260620_1",
+    "guardian": "Mulan T.",
+    "planting_farm": "Fazenda Bom Sucesso",
+    "planting_region": "Altamira, Para",
+    "planted_at": "2026-09-03",
+    "scan_target": "https://truesight.me/qr/?id=2024OSCAR_CB_20260620_1"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -52.095225,
+     -3.094431
+    ]
+   },
+   "properties": {
+    "qr_id": "2024OSR_81PB_20260412_3",
+    "guardian": "Aria L.",
+    "planting_farm": "Fazenda Bom Sucesso",
+    "planting_region": "Altamira, Para",
+    "planted_at": "2026-09-03",
+    "scan_target": "https://truesight.me/qr/?id=2024OSR_81PB_20260412_3"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -52.095136,
+     -3.094183
+    ]
+   },
+   "properties": {
+    "qr_id": "2024OSR_81PB_20260412_4",
+    "guardian": "Elizabeth W.",
+    "planting_farm": "Fazenda Bom Sucesso",
+    "planting_region": "Altamira, Para",
+    "planted_at": "2026-09-03",
+    "scan_target": "https://truesight.me/qr/?id=2024OSR_81PB_20260412_4"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -52.094964,
+     -3.094581
+    ]
+   },
+   "properties": {
+    "qr_id": "2024OSR_81PB_20260412_5",
+    "guardian": "",
+    "planting_farm": "Fazenda Bom Sucesso",
+    "planting_region": "Altamira, Para",
+    "planted_at": "2026-09-03",
+    "scan_target": "https://truesight.me/qr/?id=2024OSR_81PB_20260412_5"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -51.852786,
+     -3.389728
+    ]
+   },
+   "properties": {
+    "qr_id": "2024PAULO_20250804_20",
+    "guardian": "Victor P.",
+    "planting_farm": "Paulo La do Sitio",
+    "planting_region": "Medio Xingu, Para",
+    "planted_at": "2026-09-08",
+    "scan_target": "https://truesight.me/qr/?id=2024PAULO_20250804_20"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -51.850992,
+     -3.389906
+    ]
+   },
+   "properties": {
+    "qr_id": "2024PAULO_20251001",
+    "guardian": "Jim H.",
+    "planting_farm": "Paulo La do Sitio",
+    "planting_region": "Medio Xingu, Para",
+    "planted_at": "2026-09-08",
+    "scan_target": "https://truesight.me/qr/?id=2024PAULO_20251001"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -51.850997,
+     -3.389906
+    ]
+   },
+   "properties": {
+    "qr_id": "2024PAULO_20251002",
+    "guardian": "Angela E.",
+    "planting_farm": "Paulo La do Sitio",
+    "planting_region": "Medio Xingu, Para",
+    "planted_at": "2026-09-08",
+    "scan_target": "https://truesight.me/qr/?id=2024PAULO_20251002"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -51.104233,
+     -3.557103
+    ]
+   },
+   "properties": {
+    "qr_id": "2024PAULO_20251007",
+    "guardian": "John A.",
+    "planting_farm": "Site Cristo Rei",
+    "planting_region": "Pacaja, Para",
+    "planted_at": "2026-09-10",
+    "scan_target": "https://truesight.me/qr/?id=2024PAULO_20251007"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -52.095142,
+     -3.094178
+    ]
+   },
+   "properties": {
+    "qr_id": "2024PAULO_20251008",
+    "guardian": "Maryrose O.",
+    "planting_farm": "Fazenda Bom Sucesso",
+    "planting_region": "Altamira, Para",
+    "planted_at": "2026-09-03",
+    "scan_target": "https://truesight.me/qr/?id=2024PAULO_20251008"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -52.096053,
+     -3.094333
+    ]
+   },
+   "properties": {
+    "qr_id": "2024PAULO_20251011",
+    "guardian": "Merry C.",
+    "planting_farm": "Fazenda Bom Sucesso",
+    "planting_region": "Altamira, Para",
+    "planted_at": "2026-09-03",
+    "scan_target": "https://truesight.me/qr/?id=2024PAULO_20251011"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -51.852519,
+     -3.389714
+    ]
+   },
+   "properties": {
+    "qr_id": "2024PAULO_20251012",
+    "guardian": "Cynde W.",
+    "planting_farm": "Paulo La do Sitio",
+    "planting_region": "Medio Xingu, Para",
+    "planted_at": "2026-09-08",
+    "scan_target": "https://truesight.me/qr/?id=2024PAULO_20251012"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -51.851967,
+     -3.390461
+    ]
+   },
+   "properties": {
+    "qr_id": "2024PAULO_20251019",
+    "guardian": "Donna R.",
+    "planting_farm": "Paulo La do Sitio",
+    "planting_region": "Medio Xingu, Para",
+    "planted_at": "2026-09-08",
+    "scan_target": "https://truesight.me/qr/?id=2024PAULO_20251019"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -51.851019,
+     -3.389892
+    ]
+   },
+   "properties": {
+    "qr_id": "2024PAULO_20251024",
+    "guardian": "Deborah P.",
+    "planting_farm": "Paulo La do Sitio",
+    "planting_region": "Medio Xingu, Para",
+    "planted_at": "2026-09-08",
+    "scan_target": "https://truesight.me/qr/?id=2024PAULO_20251024"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -51.850886,
+     -3.389781
+    ]
+   },
+   "properties": {
+    "qr_id": "2024PAULO_20251028",
+    "guardian": "Melody S.",
+    "planting_farm": "Paulo La do Sitio",
+    "planting_region": "Medio Xingu, Para",
+    "planted_at": "2026-09-08",
+    "scan_target": "https://truesight.me/qr/?id=2024PAULO_20251028"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -51.850983,
+     -3.389797
+    ]
+   },
+   "properties": {
+    "qr_id": "2024PAULO_20251030",
+    "guardian": "Janette B.",
+    "planting_farm": "Paulo La do Sitio",
+    "planting_region": "Medio Xingu, Para",
+    "planted_at": "2026-09-08",
+    "scan_target": "https://truesight.me/qr/?id=2024PAULO_20251030"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -52.094983,
+     -3.094217
+    ]
+   },
+   "properties": {
+    "qr_id": "2024PAULO_20251031",
+    "guardian": "William B.",
+    "planting_farm": "Fazenda Bom Sucesso",
+    "planting_region": "Altamira, Para",
+    "planted_at": "2026-09-03",
+    "scan_target": "https://truesight.me/qr/?id=2024PAULO_20251031"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -51.851939,
+     -3.390436
+    ]
+   },
+   "properties": {
+    "qr_id": "2024PAULO_20251034",
+    "guardian": "Trina B.",
+    "planting_farm": "Paulo La do Sitio",
+    "planting_region": "Medio Xingu, Para",
+    "planted_at": "2026-09-08",
+    "scan_target": "https://truesight.me/qr/?id=2024PAULO_20251034"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -52.094956,
+     -3.094517
+    ]
+   },
+   "properties": {
+    "qr_id": "2024PF_20250505_28",
+    "guardian": "Kiki's C.",
+    "planting_farm": "Fazenda Bom Sucesso",
+    "planting_region": "Altamira, Para",
+    "planted_at": "2026-09-03",
+    "scan_target": "https://truesight.me/qr/?id=2024PF_20250505_28"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -52.095222,
+     -3.09445
+    ]
+   },
+   "properties": {
+    "qr_id": "2024SA_20251227_33",
+    "guardian": "Ken N.",
+    "planting_farm": "Fazenda Bom Sucesso",
+    "planting_region": "Altamira, Para",
+    "planted_at": "2026-09-03",
+    "scan_target": "https://truesight.me/qr/?id=2024SA_20251227_33"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -51.851753,
+     -3.388228
+    ]
+   },
+   "properties": {
+    "qr_id": "2024SA_20251227_35",
+    "guardian": "David C.",
+    "planting_farm": "Paulo La do Sitio",
+    "planting_region": "Medio Xingu, Para",
+    "planted_at": "2026-09-08",
+    "scan_target": "https://truesight.me/qr/?id=2024SA_20251227_35"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -51.85105,
+     -3.389883
+    ]
+   },
+   "properties": {
+    "qr_id": "2024_20261027_10",
+    "guardian": "Gary T.",
+    "planting_farm": "Paulo La do Sitio",
+    "planting_region": "Medio Xingu, Para",
+    "planted_at": "2026-09-08",
+    "scan_target": "https://truesight.me/qr/?id=2024_20261027_10"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -51.850986,
+     -3.389839
+    ]
+   },
+   "properties": {
+    "qr_id": "2024_20261027_11",
+    "guardian": "LeRoy A.",
+    "planting_farm": "Paulo La do Sitio",
+    "planting_region": "Medio Xingu, Para",
+    "planted_at": "2026-09-08",
+    "scan_target": "https://truesight.me/qr/?id=2024_20261027_11"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -51.850861,
+     -3.389881
+    ]
+   },
+   "properties": {
+    "qr_id": "2024_20261027_12",
+    "guardian": "Candi H.",
+    "planting_farm": "Paulo La do Sitio",
+    "planting_region": "Medio Xingu, Para",
+    "planted_at": "2026-09-08",
+    "scan_target": "https://truesight.me/qr/?id=2024_20261027_12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -51.851089,
+     -3.389872
+    ]
+   },
+   "properties": {
+    "qr_id": "2024_20261027_20",
+    "guardian": "Deborah P.",
+    "planting_farm": "Paulo La do Sitio",
+    "planting_region": "Medio Xingu, Para",
+    "planted_at": "2026-09-08",
+    "scan_target": "https://truesight.me/qr/?id=2024_20261027_20"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -51.850967,
+     -3.389828
+    ]
+   },
+   "properties": {
+    "qr_id": "2024_20261027_22",
+    "guardian": "Kites Q.",
+    "planting_farm": "Paulo La do Sitio",
+    "planting_region": "Medio Xingu, Para",
+    "planted_at": "2026-09-08",
+    "scan_target": "https://truesight.me/qr/?id=2024_20261027_22"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -51.850906,
+     -3.389844
+    ]
+   },
+   "properties": {
+    "qr_id": "2024_20261027_3",
+    "guardian": "D'Artanyan D.",
+    "planting_farm": "Paulo La do Sitio",
+    "planting_region": "Medio Xingu, Para",
+    "planted_at": "2026-09-08",
+    "scan_target": "https://truesight.me/qr/?id=2024_20261027_3"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -51.850856,
+     -3.389847
+    ]
+   },
+   "properties": {
+    "qr_id": "2024_20261027_31",
+    "guardian": "Josh S.",
+    "planting_farm": "Paulo La do Sitio",
+    "planting_region": "Medio Xingu, Para",
+    "planted_at": "2026-09-08",
+    "scan_target": "https://truesight.me/qr/?id=2024_20261027_31"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -51.851078,
+     -3.389867
+    ]
+   },
+   "properties": {
+    "qr_id": "2024_20261027_36",
+    "guardian": "Tonya O.",
+    "planting_farm": "Paulo La do Sitio",
+    "planting_region": "Medio Xingu, Para",
+    "planted_at": "2026-09-08",
+    "scan_target": "https://truesight.me/qr/?id=2024_20261027_36"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -51.850972,
+     -3.389847
+    ]
+   },
+   "properties": {
+    "qr_id": "2024_20261027_39",
+    "guardian": "Tribe B.",
+    "planting_farm": "Paulo La do Sitio",
+    "planting_region": "Medio Xingu, Para",
+    "planted_at": "2026-09-08",
+    "scan_target": "https://truesight.me/qr/?id=2024_20261027_39"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -51.851003,
+     -3.389844
+    ]
+   },
+   "properties": {
+    "qr_id": "2024_20261027_4",
+    "guardian": "David F.",
+    "planting_farm": "Paulo La do Sitio",
+    "planting_region": "Medio Xingu, Para",
+    "planted_at": "2026-09-08",
+    "scan_target": "https://truesight.me/qr/?id=2024_20261027_4"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -51.85105,
+     -3.389828
+    ]
+   },
+   "properties": {
+    "qr_id": "2024_20261027_5",
+    "guardian": "Jody P.",
+    "planting_farm": "Paulo La do Sitio",
+    "planting_region": "Medio Xingu, Para",
+    "planted_at": "2026-09-08",
+    "scan_target": "https://truesight.me/qr/?id=2024_20261027_5"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -51.851078,
+     -3.389822
+    ]
+   },
+   "properties": {
+    "qr_id": "2024_20261027_6",
+    "guardian": "Amy G.",
+    "planting_farm": "Paulo La do Sitio",
+    "planting_region": "Medio Xingu, Para",
+    "planted_at": "2026-09-08",
+    "scan_target": "https://truesight.me/qr/?id=2024_20261027_6"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -51.851025,
+     -3.389858
+    ]
+   },
+   "properties": {
+    "qr_id": "2024_20261027_7",
+    "guardian": "Gary P.",
+    "planting_farm": "Paulo La do Sitio",
+    "planting_region": "Medio Xingu, Para",
+    "planted_at": "2026-09-08",
+    "scan_target": "https://truesight.me/qr/?id=2024_20261027_7"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -51.851003,
+     -3.389819
+    ]
+   },
+   "properties": {
+    "qr_id": "2024_20261027_8",
+    "guardian": "David F.",
+    "planting_farm": "Paulo La do Sitio",
+    "planting_region": "Medio Xingu, Para",
+    "planted_at": "2026-09-08",
+    "scan_target": "https://truesight.me/qr/?id=2024_20261027_8"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -51.851058,
+     -3.389881
+    ]
+   },
+   "properties": {
+    "qr_id": "2024_20261027_9",
+    "guardian": "Jamie H.",
+    "planting_farm": "Paulo La do Sitio",
+    "planting_region": "Medio Xingu, Para",
+    "planted_at": "2026-09-08",
+    "scan_target": "https://truesight.me/qr/?id=2024_20261027_9"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -51.850875,
+     -3.389806
+    ]
+   },
+   "properties": {
+    "qr_id": "2025_20261025_13",
+    "guardian": "Anthony A.",
+    "planting_farm": "Paulo La do Sitio",
+    "planting_region": "Medio Xingu, Para",
+    "planted_at": "2026-09-08",
+    "scan_target": "https://truesight.me/qr/?id=2025_20261025_13"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -51.850872,
+     -3.389839
+    ]
+   },
+   "properties": {
+    "qr_id": "2025_20261025_19",
+    "guardian": "Jamie H.",
+    "planting_farm": "Paulo La do Sitio",
+    "planting_region": "Medio Xingu, Para",
+    "planted_at": "2026-09-08",
+    "scan_target": "https://truesight.me/qr/?id=2025_20261025_19"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -51.850978,
+     -3.389817
+    ]
+   },
+   "properties": {
+    "qr_id": "2025_20261025_3",
+    "guardian": "Yeung K.",
+    "planting_farm": "Paulo La do Sitio",
+    "planting_region": "Medio Xingu, Para",
+    "planted_at": "2026-09-08",
+    "scan_target": "https://truesight.me/qr/?id=2025_20261025_3"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -51.852478,
+     -3.388214
+    ]
+   },
+   "properties": {
+    "qr_id": "2025_20261025_34",
+    "guardian": "Brian P.",
+    "planting_farm": "Paulo La do Sitio",
+    "planting_region": "Medio Xingu, Para",
+    "planted_at": "2026-09-08",
+    "scan_target": "https://truesight.me/qr/?id=2025_20261025_34"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -51.85085,
+     -3.389842
+    ]
+   },
+   "properties": {
+    "qr_id": "2025_20261025_40",
+    "guardian": "Cheetara S.",
+    "planting_farm": "Paulo La do Sitio",
+    "planting_region": "Medio Xingu, Para",
+    "planted_at": "2026-09-08",
+    "scan_target": "https://truesight.me/qr/?id=2025_20261025_40"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -51.851014,
+     -3.389833
+    ]
+   },
+   "properties": {
+    "qr_id": "2025_20261025_43",
+    "guardian": "David F.",
+    "planting_farm": "Paulo La do Sitio",
+    "planting_region": "Medio Xingu, Para",
+    "planted_at": "2026-09-08",
+    "scan_target": "https://truesight.me/qr/?id=2025_20261025_43"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -51.850914,
+     -3.389872
+    ]
+   },
+   "properties": {
+    "qr_id": "2025_20261219_1",
+    "guardian": "Savannah C.",
+    "planting_farm": "Paulo La do Sitio",
+    "planting_region": "Medio Xingu, Para",
+    "planted_at": "2026-09-08",
+    "scan_target": "https://truesight.me/qr/?id=2025_20261219_1"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -44.0,
+     -13.0
+    ]
+   },
+   "properties": {
+    "qr_id": "20260821_E2ETEST_SEF_1",
+    "guardian": "",
+    "planting_farm": "",
+    "planting_region": "",
+    "planted_at": "2026-08-21",
+    "scan_target": "https://truesight.me/qr/?id=20260821_E2ETEST_SEF_1"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.2,
+     44.5
+    ]
+   },
+   "properties": {
+    "qr_id": "2026TEST_20260822_1",
+    "guardian": "",
+    "planting_farm": "",
+    "planting_region": "",
+    "planted_at": "2026-08-22",
+    "scan_target": "https://truesight.me/qr/?id=2026TEST_20260822_1"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -48.49907,
+     -27.44301
+    ]
+   },
+   "properties": {
+    "qr_id": "FOUNDERHAUS_BOUGAINVILLEA_20260821_1",
+    "guardian": "",
+    "planting_farm": "",
+    "planting_region": "",
+    "planted_at": "2026-08-21",
+    "scan_target": "https://truesight.me/qr/?id=FOUNDERHAUS_BOUGAINVILLEA_20260821_1"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.3,
+     44.6
+    ]
+   },
+   "properties": {
+    "qr_id": "TEST_AGL4_20260822_2",
+    "guardian": "",
+    "planting_farm": "",
+    "planting_region": "",
+    "planted_at": "2026-08-22",
+    "scan_target": "https://truesight.me/qr/?id=TEST_AGL4_20260822_2"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.3,
+     44.6
+    ]
+   },
+   "properties": {
+    "qr_id": "TEST_AGL4_20260822_3",
+    "guardian": "",
+    "planting_farm": "",
+    "planting_region": "",
+    "planted_at": "2026-08-22",
+    "scan_target": "https://truesight.me/qr/?id=TEST_AGL4_20260822_3"
+   }
+  }
+ ]
+}
