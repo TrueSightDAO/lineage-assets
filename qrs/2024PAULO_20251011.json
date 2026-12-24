@@ -21,12 +21,7 @@
     "seedling_photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20260902_bomsucesso_tree09.jpg",
     "location_text": "https://github.com/TrueSightDAO/tokenomics/tree/main/python_scripts/agroverse_qr_code_generator/package_qr_codes/compiled_La_do_Sitio_2024PAULO_20251011.png",
     "linked_tree": "Edgar_20260903083551_017",
-    "linked_at": "2026-12-14T22:45:01.322Z",
-    "planting_site": {
-      "plot_id": "PL-002",
-      "farm": "Fazenda Bom Sucesso",
-      "region": "Altamira, Para"
-    }
+    "linked_at": "2026-12-14T22:45:01.322Z"
   },
   "tree_guardian_name": "Merry Messer Cook",
   "events": [
@@ -51,6 +46,6 @@
   "qr_image_url": "https://raw.githubusercontent.com/TrueSightDAO/lineage-assets/main/pngs/2024PAULO_20251011.png",
   "scan_target": "https://truesight.me/qr/?id=2024PAULO_20251011",
   "edgar_resolve_url": "https://edgar.truesight.me/agroverse/qr-code-check?qr_code=2024PAULO_20251011",
-  "_seeded_at": "2026-12-23T04:11:12Z",
+  "_seeded_at": "2026-12-24T21:28:22Z",
   "_source": "seed_from_sheet.py"
 }

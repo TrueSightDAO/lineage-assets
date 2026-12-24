@@ -21,12 +21,7 @@
     "seedling_photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20260908010207_056.jpg",
     "location_text": "https://github.com/TrueSightDAO/tokenomics/tree/main/python_scripts/agroverse_qr_code_generator/package_qr_codes/compiled_Oscar_Farm_2024OSCAR_20250711_NIBS_19.png",
     "linked_tree": "Edgar_20260908010207_055",
-    "linked_at": "2026-09-25T21:39:41.694Z",
-    "planting_site": {
-      "plot_id": "V-06-29",
-      "farm": "Paulo La do Sitio",
-      "region": "Medio Xingu, Para"
-    }
+    "linked_at": "2026-09-25T21:39:41.694Z"
   },
   "tree_guardian_name": "Nora Haron",
   "events": [
@@ -56,6 +51,6 @@
   "qr_image_url": "https://raw.githubusercontent.com/TrueSightDAO/lineage-assets/main/pngs/2024OSCAR_20250711_NIBS_19.png",
   "scan_target": "https://truesight.me/qr/?id=2024OSCAR_20250711_NIBS_19",
   "edgar_resolve_url": "https://edgar.truesight.me/agroverse/qr-code-check?qr_code=2024OSCAR_20250711_NIBS_19",
-  "_seeded_at": "2026-12-23T04:11:12Z",
+  "_seeded_at": "2026-12-24T21:28:22Z",
   "_source": "seed_from_sheet.py"
 }

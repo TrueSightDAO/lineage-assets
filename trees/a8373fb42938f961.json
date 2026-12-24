@@ -1,6 +1,6 @@
 {
   "schema_version": "v0",
-  "generated_at": "2026-12-24T16:23:58Z",
+  "generated_at": "2026-12-24T21:28:22Z",
   "owner_email_hash": "a8373fb42938f961",
   "tree_count": 4,
   "trees": [
@@ -18,8 +18,8 @@
       "guardian_name": "Anthony Amenta",
       "linked_tree": "Edgar_20260908011034_143",
       "scan_target": "https://truesight.me/qr/?id=2025_20261025_13",
-      "planting_farm": "Paulo La do Sitio",
-      "planting_region": "Medio Xingu, Para"
+      "planting_farm": "",
+      "planting_region": ""
     },
     {
       "qr_id": "2024_20261027_3",
@@ -35,8 +35,8 @@
       "guardian_name": "D'Artanyan Damoiseaux",
       "linked_tree": "Edgar_20260908011052_151",
       "scan_target": "https://truesight.me/qr/?id=2024_20261027_3",
-      "planting_farm": "Paulo La do Sitio",
-      "planting_region": "Medio Xingu, Para"
+      "planting_farm": "",
+      "planting_region": ""
     },
     {
       "qr_id": "TEST_AGL4_20260822_3",

@@ -1,6 +1,6 @@
 {
   "schema_version": "v0",
-  "generated_at": "2026-12-24T16:23:58Z",
+  "generated_at": "2026-12-24T21:28:22Z",
   "owner_email_hash": "5a3e711ff1c2b043",
   "tree_count": 1,
   "trees": [
@@ -18,8 +18,8 @@
       "guardian_name": "Donna Rizzo",
       "linked_tree": "Edgar_20260908010220_059",
       "scan_target": "https://truesight.me/qr/?id=2024PAULO_20251019",
-      "planting_farm": "Paulo La do Sitio",
-      "planting_region": "Medio Xingu, Para"
+      "planting_farm": "",
+      "planting_region": ""
     }
   ],
   "pending_count": 0,
