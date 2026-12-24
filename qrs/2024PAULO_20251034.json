@@ -21,7 +21,12 @@
     "seedling_photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20260908010213_058.jpg",
     "location_text": "https://github.com/TrueSightDAO/tokenomics/tree/main/python_scripts/agroverse_qr_code_generator/package_qr_codes/compiled_La_do_Sitio_2024PAULO_20251034.png",
     "linked_tree": "Edgar_20260908010213_057",
-    "linked_at": "2026-12-19T01:15:27.711Z"
+    "linked_at": "2026-12-19T01:15:27.711Z",
+    "planting_site": {
+      "plot_id": "V-06-29",
+      "farm": "Paulo La do Sitio",
+      "region": "Medio Xingu, Para"
+    }
   },
   "tree_guardian_name": "Trina Blankenship",
   "events": [
@@ -51,6 +56,6 @@
   "qr_image_url": "https://raw.githubusercontent.com/TrueSightDAO/lineage-assets/main/pngs/2024PAULO_20251034.png",
   "scan_target": "https://truesight.me/qr/?id=2024PAULO_20251034",
   "edgar_resolve_url": "https://edgar.truesight.me/agroverse/qr-code-check?qr_code=2024PAULO_20251034",
-  "_seeded_at": "2026-12-24T21:28:22Z",
+  "_seeded_at": "2026-12-24T22:05:00Z",
   "_source": "seed_from_sheet.py"
 }

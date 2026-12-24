@@ -1,6 +1,6 @@
 {
   "schema_version": "v0",
-  "generated_at": "2026-12-24T21:28:22Z",
+  "generated_at": "2026-12-24T22:05:00Z",
   "owner_email_hash": "bf171c45dcf15a56",
   "tree_count": 1,
   "trees": [
@@ -18,8 +18,8 @@
       "guardian_name": "Ken Nim",
       "linked_tree": "Edgar_20260903083536_009",
       "scan_target": "https://truesight.me/qr/?id=2024SA_20251227_33",
-      "planting_farm": "",
-      "planting_region": ""
+      "planting_farm": "Fazenda Bom Sucesso",
+      "planting_region": "Altamira, Para"
     }
   ],
   "pending_count": 0,

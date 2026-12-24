@@ -21,7 +21,12 @@
     "seedling_photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20260908011128_166.jpg",
     "location_text": "",
     "linked_tree": "Edgar_20260908011128_165",
-    "linked_at": "2026-12-13T06:33:27.604Z"
+    "linked_at": "2026-12-13T06:33:27.604Z",
+    "planting_site": {
+      "plot_id": "V-06-29-reforestation_20260907_plot_1",
+      "farm": "Paulo La do Sitio",
+      "region": "Medio Xingu, Para"
+    }
   },
   "tree_guardian_name": "Candi Hart",
   "events": [
@@ -46,6 +51,6 @@
   "qr_image_url": "https://raw.githubusercontent.com/TrueSightDAO/lineage-assets/main/pngs/2024_20261027_12.png",
   "scan_target": "https://truesight.me/qr/?id=2024_20261027_12",
   "edgar_resolve_url": "https://edgar.truesight.me/agroverse/qr-code-check?qr_code=2024_20261027_12",
-  "_seeded_at": "2026-12-24T21:28:22Z",
+  "_seeded_at": "2026-12-24T22:05:00Z",
   "_source": "seed_from_sheet.py"
 }

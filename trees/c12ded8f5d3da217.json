@@ -1,6 +1,6 @@
 {
   "schema_version": "v0",
-  "generated_at": "2026-12-24T21:28:22Z",
+  "generated_at": "2026-12-24T22:05:00Z",
   "owner_email_hash": "c12ded8f5d3da217",
   "tree_count": 6,
   "trees": [
@@ -18,8 +18,8 @@
       "guardian_name": "Will Chen",
       "linked_tree": "Edgar_20260910213126_383",
       "scan_target": "https://truesight.me/qr/?id=2024OSCAR_20260121_1",
-      "planting_farm": "",
-      "planting_region": ""
+      "planting_farm": "Site Cristo Rei",
+      "planting_region": "Pacaja, Para"
     },
     {
       "qr_id": "PLEDGE_20260430_d384b1ae",
