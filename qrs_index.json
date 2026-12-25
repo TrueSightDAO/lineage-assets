@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-25T18:06:04Z",
+  "generated_at": "2026-12-25T18:12:13Z",
   "source": "build_index.py",
   "qr_count": 2074,
   "by_status": {
-    "ASSIGNED_TO_TREE": 55,
-    "SOLD": 737,
+    "ASSIGNED_TO_TREE": 56,
+    "SOLD": 736,
     "MINTED": 1152,
     "INVALIDATED": 4,
     "EXPENSED": 5,
@@ -14,8 +14,8 @@
     "GIFT": 3
   },
   "by_asset_type": {
-    "tree": 628,
-    "cacao_bag": 1446
+    "tree": 629,
+    "cacao_bag": 1445
   },
   "qrs": [
     {
@@ -3335,8 +3335,8 @@
     },
     {
       "qr_id": "2024_20261027_21",
-      "asset_type": "cacao_bag",
-      "status": "SOLD",
+      "asset_type": "tree",
+      "status": "ASSIGNED_TO_TREE",
       "farm": "Oscar's Farm",
       "country": "Brazil",
       "harvest_year": "2024",

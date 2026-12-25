@@ -1,8 +1,8 @@
 {
   "schema_version": "v0",
-  "generated_at": "2026-12-25T18:06:05Z",
+  "generated_at": "2026-12-25T18:12:13Z",
   "owner_email_hash": "0a8a4f084e0fe8cd",
-  "tree_count": 21,
+  "tree_count": 22,
   "trees": [
     {
       "qr_id": "2025_20261025_34",
@@ -154,6 +154,23 @@
       "guardian_name": "Tribe Boheme",
       "linked_tree": "Edgar_20260908011102_155",
       "scan_target": "https://truesight.me/qr/?id=2024_20261027_39",
+      "planting_farm": "Paulo La do Sitio",
+      "planting_region": "Medio Xingu, Para"
+    },
+    {
+      "qr_id": "2024_20261027_21",
+      "farm": "Oscar's Farm",
+      "state": "Bahia",
+      "country": "Brazil",
+      "status": "ASSIGNED_TO_TREE",
+      "planted_at": "2026-09-08",
+      "minted_at": "2026-10-27",
+      "seedling_photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20260908011230_192.jpg",
+      "planting_video_url": "",
+      "certificate_url": "",
+      "guardian_name": "Bhavana",
+      "linked_tree": "Edgar_20260908011230_191",
+      "scan_target": "https://truesight.me/qr/?id=2024_20261027_21",
       "planting_farm": "Paulo La do Sitio",
       "planting_region": "Medio Xingu, Para"
     },
@@ -362,7 +379,7 @@
       "planting_region": "Altamira, Para"
     }
   ],
-  "pending_count": 105,
+  "pending_count": 104,
   "pending": [
     {
       "qr_id": "2025_20261216_2",
@@ -597,15 +614,6 @@
       "status": "SOLD",
       "purchased_at": "",
       "scan_target": "https://truesight.me/qr/?id=2024_20261027_23"
-    },
-    {
-      "qr_id": "2024_20261027_21",
-      "farm": "Oscar's Farm",
-      "state": "Bahia",
-      "country": "Brazil",
-      "status": "SOLD",
-      "purchased_at": "",
-      "scan_target": "https://truesight.me/qr/?id=2024_20261027_21"
     },
     {
       "qr_id": "2024_20260710_24",
