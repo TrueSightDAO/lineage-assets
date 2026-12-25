@@ -691,6 +691,24 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -51.850881,
+     -3.389928
+    ]
+   },
+   "properties": {
+    "qr_id": "2024_20261027_23",
+    "guardian": "Olaf H.",
+    "planting_farm": "Paulo La do Sitio",
+    "planting_region": "Medio Xingu, Para",
+    "planted_at": "2026-09-08",
+    "scan_target": "https://truesight.me/qr/?id=2024_20261027_23"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -51.850906,
      -3.389844
     ]
