@@ -24,6 +24,12 @@ name: Sync lineage assets (seed + index)
 
 on:
   workflow_dispatch: # manual "run now"
+  # Edgar (dao_protocol) asks for a run right after it publishes a tree certificate or
+  # links a tree, so the provenance page and My Trees update in minutes instead of at the
+  # next (often hours-late) scheduled run. repository_dispatch needs only Contents: write
+  # on the caller's token; workflow_dispatch needs Actions: write, which Edgar's PAT lacks.
+  repository_dispatch:
+    types: [sync-lineage-assets]
   schedule:
     # Every 30 min, offset from :00/:30 (box crons) and :27 (advisory snapshot).
     # This repo is PUBLIC, so Actions minutes are free -- the 30-min cadence
