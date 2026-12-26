@@ -1,7 +1,35 @@
 {
   "status": "success",
-  "count": 562,
+  "count": 564,
   "items": [
+    {
+      "qr_code": "2024_20261226_2",
+      "status": "SOLD",
+      "farm": "Oscar's Farm",
+      "country": "Brazil",
+      "harvest_year": "2024",
+      "product": "Cacao Mass Bar (500grams) - Ilheus, Brazil 2024 + 047-3175-3223 - San Francisco",
+      "product_image": "https://agroverse.shop/assets/images/products/cacao-mass-bar-500g-1.jpeg",
+      "price": "25",
+      "owner_email_present": true,
+      "owner_email_hash": "e5653c9ce4c509d9",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/1GE7PUq-UT6x2rBN-Q2ksogbWpgyuh2SaxJyG_uEK6PU/edit#gid=472328231&range=A2076",
+      "minted_at": "2026-12-26"
+    },
+    {
+      "qr_code": "2024_20261226_1",
+      "status": "SOLD",
+      "farm": "Oscar's Farm",
+      "country": "Brazil",
+      "harvest_year": "2024",
+      "product": "Cacao Mass Bar (500grams) - Ilheus, Brazil 2024 + 047-3175-3223 - San Francisco",
+      "product_image": "https://agroverse.shop/assets/images/products/cacao-mass-bar-500g-1.jpeg",
+      "price": "25",
+      "owner_email_present": true,
+      "owner_email_hash": "e5653c9ce4c509d9",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/1GE7PUq-UT6x2rBN-Q2ksogbWpgyuh2SaxJyG_uEK6PU/edit#gid=472328231&range=A2075",
+      "minted_at": "2026-12-26"
+    },
     {
       "qr_code": "2024_20261207_5",
       "status": "SOLD",
