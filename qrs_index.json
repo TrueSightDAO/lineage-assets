@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-26T01:42:39Z",
+  "generated_at": "2026-12-26T03:51:15Z",
   "source": "build_index.py",
-  "qr_count": 2074,
+  "qr_count": 2076,
   "by_status": {
+    "SOLD": 733,
     "ASSIGNED_TO_TREE": 61,
-    "SOLD": 731,
     "MINTED": 1152,
     "INVALIDATED": 4,
     "EXPENSED": 5,
@@ -14,10 +14,44 @@
     "GIFT": 3
   },
   "by_asset_type": {
-    "tree": 634,
-    "cacao_bag": 1440
+    "cacao_bag": 1442,
+    "tree": 634
   },
   "qrs": [
+    {
+      "qr_id": "2024_20261226_2",
+      "asset_type": "cacao_bag",
+      "status": "SOLD",
+      "farm": "Oscar's Farm",
+      "country": "Brazil",
+      "harvest_year": "2024",
+      "product": "Cacao Mass Bar (500grams) - Ilheus, Brazil 2024 + 047-3175-3223 - San Francisco",
+      "product_image": "https://agroverse.shop/assets/images/products/cacao-mass-bar-500g-1.jpeg",
+      "price": "25",
+      "owner_email_present": true,
+      "owner_email_hash": "e5653c9ce4c509d9",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/1GE7PUq-UT6x2rBN-Q2ksogbWpgyuh2SaxJyG_uEK6PU/edit#gid=472328231&range=A2076",
+      "minted_at": "2026-12-26",
+      "current_holder": null,
+      "scan_target": "https://truesight.me/qr/?id=2024_20261226_2"
+    },
+    {
+      "qr_id": "2024_20261226_1",
+      "asset_type": "cacao_bag",
+      "status": "SOLD",
+      "farm": "Oscar's Farm",
+      "country": "Brazil",
+      "harvest_year": "2024",
+      "product": "Cacao Mass Bar (500grams) - Ilheus, Brazil 2024 + 047-3175-3223 - San Francisco",
+      "product_image": "https://agroverse.shop/assets/images/products/cacao-mass-bar-500g-1.jpeg",
+      "price": "25",
+      "owner_email_present": true,
+      "owner_email_hash": "e5653c9ce4c509d9",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/1GE7PUq-UT6x2rBN-Q2ksogbWpgyuh2SaxJyG_uEK6PU/edit#gid=472328231&range=A2075",
+      "minted_at": "2026-12-26",
+      "current_holder": null,
+      "scan_target": "https://truesight.me/qr/?id=2024_20261226_1"
+    },
     {
       "qr_id": "2025_20261219_1",
       "asset_type": "tree",

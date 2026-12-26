@@ -1,0 +1,41 @@
+{
+  "qr_id": "2024_20261226_1",
+  "asset_type": "cacao_bag",
+  "schema_version": "v0",
+  "minted_at": "2026-12-26",
+  "minted_by": "Kirsten Ritschel",
+  "status": "SOLD",
+  "current_holder": null,
+  "lineage": {
+    "farm": "Oscar's Farm",
+    "state": "Bahia",
+    "country": "Brazil",
+    "harvest_year": "2024",
+    "sku": "Cacao Mass Bar (500grams) - Ilheus, Brazil 2024 + 047-3175-3223 - San Francisco",
+    "product_image": "https://agroverse.shop/assets/images/products/cacao-mass-bar-500g-1.jpeg",
+    "price": "25"
+  },
+  "events": [
+    {
+      "type": "minted",
+      "at": "2026-12-26",
+      "by": "Kirsten Ritschel",
+      "notes": "QR generated and registered on Agroverse QR codes sheet"
+    },
+    {
+      "type": "sold",
+      "by": "Kirsten Ritschel",
+      "notes": "Per Agroverse QR codes sheet status"
+    }
+  ],
+  "owner_email_hash": "e5653c9ce4c509d9",
+  "owner_email_present": true,
+  "sheet_row": 2075,
+  "sheet_url": "https://docs.google.com/spreadsheets/d/1GE7PUq-UT6x2rBN-Q2ksogbWpgyuh2SaxJyG_uEK6PU/edit#gid=472328231&range=A2075",
+  "current_landing_page": "https://www.agroverse.shop/product-page/cacao-mass-bar-500g",
+  "qr_image_url": "https://raw.githubusercontent.com/TrueSightDAO/lineage-assets/main/pngs/2024_20261226_1.png",
+  "scan_target": "https://truesight.me/qr/?id=2024_20261226_1",
+  "edgar_resolve_url": "https://edgar.truesight.me/agroverse/qr-code-check?qr_code=2024_20261226_1",
+  "_seeded_at": "2026-12-26T03:51:15Z",
+  "_source": "seed_from_sheet.py"
+}
