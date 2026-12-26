@@ -1087,6 +1087,24 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -51.852767,
+     -3.389728
+    ]
+   },
+   "properties": {
+    "qr_id": "2025_20261025_5",
+    "guardian": "Tiffany H.",
+    "planting_farm": "Paulo La do Sitio",
+    "planting_region": "Medio Xingu, Para",
+    "planted_at": "2026-09-08",
+    "scan_target": "https://truesight.me/qr/?id=2025_20261025_5"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -51.850914,
      -3.389872
     ]
