@@ -1,16 +1,8 @@
 {
   "status": "success",
-  "count": 1,
-  "generated_at": "2026-12-27T18:15:24Z",
+  "count": 0,
+  "generated_at": "2026-12-27T18:20:27Z",
   "source": "gary-mac truesight_media_courier",
   "daemon_running": true,
-  "items": [
-    {
-      "filename": "tribe_boheme_costume_night.zip",
-      "size_bytes": 391709043,
-      "status": "uploading",
-      "sha256": "9452a2ea5fee017b33043fb3cbfe4334111da3d03998c32e468e775579ef181e",
-      "added_at": "2026-12-27T18:00:48Z"
-    }
-  ]
+  "items": []
 }
