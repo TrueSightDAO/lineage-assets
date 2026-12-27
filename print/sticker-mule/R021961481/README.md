@@ -15,3 +15,6 @@ Everything else is unchanged from v8: the header, footer, logo, flag and size.
 It adopts Kirsten's "cacao farm … flavor personality" and "Amazon rainforest"; it keeps one tree mention per line, and it fits the label at the v8 type sizes.
 
 Process: agentic_ai_context `sops/STICKER_MULE_PROOF_REVIEW_SOP.md`.
+
+## source/
+The vector originals (header, logo and flag art) that `agentic_ai_context/scripts/print/bar_label_relabel.py` re-letters to produce each version.
