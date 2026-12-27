@@ -1,10 +1,10 @@
 {
   "qr_id": "2025_20261025_6",
-  "asset_type": "cacao_bag",
+  "asset_type": "tree",
   "schema_version": "v0",
   "minted_at": "2026-10-25",
   "minted_by": "Gary Teh",
-  "status": "SOLD",
+  "status": "ASSIGNED_TO_TREE",
   "current_holder": null,
   "lineage": {
     "farm": "Jesus do Deus",
@@ -13,8 +13,22 @@
     "harvest_year": "2025",
     "sku": "Agroverse 81% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261025 | San Francisco - AGL13",
     "product_image": "https://agroverse.shop/assets/images/products/81-dark-chocolate-bar-50g-packaging.jpg",
-    "price": "10"
+    "price": "10",
+    "planted_at": "2026-09-10",
+    "latitude": "-3.557308",
+    "longitude": "-51.103183",
+    "planting_video_url": "",
+    "seedling_photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/96d595b2bb9340878daa041e53dc7051.jpg",
+    "location_text": "https://github.com/TrueSightDAO/lineage-assets/blob/main/pngs/2025_20261025_6.png",
+    "linked_tree": "Edgar_20260910171200_353",
+    "linked_at": "2026-12-27T22:04:10Z",
+    "planting_site": {
+      "plot_id": "CR-PA-P2",
+      "farm": "Site Cristo Rei",
+      "region": "Pacaja, Para"
+    }
   },
+  "tree_guardian_name": "Steven",
   "events": [
     {
       "type": "minted",
@@ -26,6 +40,12 @@
       "type": "sold",
       "by": "AGL13",
       "notes": "Per Agroverse QR codes sheet status"
+    },
+    {
+      "type": "planted",
+      "at": "2026-09-10",
+      "by": "Gary Teh",
+      "notes": "Tree planted in the field"
     }
   ],
   "owner_email_hash": "0a8a4f084e0fe8cd",
@@ -36,6 +56,6 @@
   "qr_image_url": "https://raw.githubusercontent.com/TrueSightDAO/lineage-assets/main/pngs/2025_20261025_6.png",
   "scan_target": "https://truesight.me/qr/?id=2025_20261025_6",
   "edgar_resolve_url": "https://edgar.truesight.me/agroverse/qr-code-check?qr_code=2025_20261025_6",
-  "_seeded_at": "2026-12-19T05:41:23Z",
+  "_seeded_at": "2026-12-27T22:04:54Z",
   "_source": "seed_from_sheet.py"
 }
