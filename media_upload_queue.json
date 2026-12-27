@@ -1,8 +1,16 @@
 {
   "status": "success",
-  "count": 0,
-  "generated_at": "2026-12-16T18:36:25Z",
+  "count": 1,
+  "generated_at": "2026-12-27T13:18:19Z",
   "source": "gary-mac truesight_media_courier",
   "daemon_running": true,
-  "items": []
+  "items": [
+    {
+      "filename": "drum_manifest_truth_2026.zip",
+      "size_bytes": 778618598,
+      "status": "uploading",
+      "sha256": "c43fadd6bf72e85127ff3cf30f56b58f2ef0b257b65cda9178c4fa29f710cc3b",
+      "added_at": "2026-12-27T12:51:51Z"
+    }
+  ]
 }
