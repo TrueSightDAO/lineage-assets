@@ -1,16 +1,8 @@
 {
   "status": "success",
-  "count": 1,
-  "generated_at": "2026-12-28T11:21:08Z",
+  "count": 0,
+  "generated_at": "2026-12-28T11:26:13Z",
   "source": "gary-mac truesight_media_courier",
   "daemon_running": true,
-  "items": [
-    {
-      "filename": "wong_residence_bean_to_bar.zip",
-      "size_bytes": 1050710889,
-      "status": "uploading",
-      "sha256": "04d0fc7d46a0242a25edf374989868d1562e28f893cb5bc6c0096a5501863cfd",
-      "added_at": "2026-12-28T11:15:51Z"
-    }
-  ]
+  "items": []
 }
