@@ -997,6 +997,24 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -51.103222,
+     -3.557306
+    ]
+   },
+   "properties": {
+    "qr_id": "2025_20261025_14",
+    "guardian": "Lawrence K.",
+    "planting_farm": "Site Cristo Rei",
+    "planting_region": "Pacaja, Para",
+    "planted_at": "2026-09-10",
+    "scan_target": "https://truesight.me/qr/?id=2025_20261025_14"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -51.850872,
      -3.389839
     ]
