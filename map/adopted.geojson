@@ -295,6 +295,24 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -51.851711,
+     -3.389958
+    ]
+   },
+   "properties": {
+    "qr_id": "2024PAULO_20251004",
+    "guardian": "Donna R.",
+    "planting_farm": "Paulo La do Sitio",
+    "planting_region": "Medio Xingu, Para",
+    "planted_at": "2026-09-08",
+    "scan_target": "https://truesight.me/qr/?id=2024PAULO_20251004"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -51.104233,
      -3.557103
     ]
