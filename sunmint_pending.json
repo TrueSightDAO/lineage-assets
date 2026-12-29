@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "count": 716,
+  "count": 714,
   "items": [
     {
       "telegram_message_id": "Edgar_20260908010234_065",
@@ -464,38 +464,6 @@
       "submission_source": "autopilot-sophia",
       "program": "",
       "request_txid": "CSS4ZSq8tsudEF/offD9G1jaJlRwzO/JddQcDzaGn8wZ1gZ5z0u6M8Aon2rL50+w9p7gDGg2OtrcQGAT+JcPjuQKXJA0Fk1cKdT37FxOokgbf/2+uPjlFMSSyaruD2PWBRxR+bjMxIRIvJ/0m3HCugvDN4KMpQweNbDdwXqjqu6xXQBBy0ILMJkK1223dBUb2oFcFaGHwBrwv4rzT5QqyJLcuZcZwZUXOpdLcGK/9nHJAvPIHaRiQE2NrdKnrUAK/SErf9txXDxJ1HbzVpvlBTQXiqjOmc4aIJpw8IPdv8pfUcLx+MqbNs5p/z3qH6lzDkGd1cdh26OBL5G6faKynA==",
-      "recipient_pk_hash": ""
-    },
-    {
-      "telegram_message_id": "Edgar_20260908011346_225",
-      "submitted_name": "Sophia Truesight",
-      "planting_date": "2026-09-08",
-      "photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20260908011346_226.jpg",
-      "photo_hash": "99c898f42b654d5a",
-      "latitude": "-3.390128",
-      "longitude": "-51.851456",
-      "coord_source": "submitted",
-      "species": "Cacau - Hybrid",
-      "status": "NEW",
-      "submission_source": "autopilot-sophia",
-      "program": "",
-      "request_txid": "IjX+1EMk4miYbj4HUxZ7P90pmKA4fi06K8VpiNIRlxIoD9IOuRRBFBDGmgxexGy6zHScpfrufbWeyLcL2BIUMKeZdUbzh1OE1rNnV05q0zuSEtC3qRDgYwNCCwCnKXkD4Ftjiy5DC9g5zfQmUFQSAvcpE8HlpxUljt8AJP7wQy4xBJB4JU6CzuOHIqdlCLBk3+nCDxQsVpkA94En0gncgdjhbo4psGb6hZQ/6KUSDN3LD4DurhnRoi1WnLO1opSxL0/RyMhW4HDRgj+kxiFCx9M7tpfAF9tMxguCMW7A59emhY/RVFqWxyGRdFlJfV2VwyxpwehUU7Kl32JWxXBKZg==",
-      "recipient_pk_hash": ""
-    },
-    {
-      "telegram_message_id": "Edgar_20260908011350_227",
-      "submitted_name": "Sophia Truesight",
-      "planting_date": "2026-09-08",
-      "photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20260908011350_228.jpg",
-      "photo_hash": "d96cdc8716c5e930",
-      "latitude": "-3.389958",
-      "longitude": "-51.851711",
-      "coord_source": "submitted",
-      "species": "Cacau - Hybrid",
-      "status": "NEW",
-      "submission_source": "autopilot-sophia",
-      "program": "",
-      "request_txid": "kmW/l5fnwZCHzkRj1R+ba4/CuTYCcCR69IlkiNqRIOontWomxjhVZEaKP/J4jOD9GiNwGzh5piOfcfIKpIIhkVGkfcmk5eX73n6wpR67rrfzDcLd3ToWKIRjXqiyIVRVLjdmBzGETvmVU5qgcgIVrfR1yB7emqzWmmpGTc00K580h/me81qF/GFp50BRiKP9wAqEYBqcqZWlle9DJ6VeRpD0b0NuyEOAxUogo7FtMVbpXk+W8iGDC4AjcJHBt6SSyiXf/nsZ4Xu46Y6R6kLvXNh4h2cxiyLbGZtz54Bo99g2+IHU1tZuN80N+miLliunH95kuRPF3Uv/quFxVRWfrA==",
       "recipient_pk_hash": ""
     },
     {
