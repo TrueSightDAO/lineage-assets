@@ -1,0 +1,36 @@
+{
+  "qr_id": "2025_20261229_80_C70",
+  "asset_type": "cacao_bag",
+  "schema_version": "v0",
+  "minted_at": "2026-12-29",
+  "minted_by": "Kirsten Ritschel",
+  "status": "MINTED",
+  "current_holder": null,
+  "lineage": {
+    "farm": "Jesus do Deus",
+    "state": "Bahia",
+    "country": "Brazil",
+    "harvest_year": "2025",
+    "sku": "Agroverse 70% Cacao Chocolate Bar 50g | Vivi Cacao Nibs | Kirsten 20261229 | San Francisco - AGL13",
+    "product_image": "https://agroverse.shop/assets/images/products/81-dark-chocolate-bar-50g-packaging.jpg",
+    "price": "12"
+  },
+  "events": [
+    {
+      "type": "minted",
+      "at": "2026-12-29",
+      "by": "Kirsten Ritschel",
+      "notes": "QR generated and registered on Agroverse QR codes sheet"
+    }
+  ],
+  "owner_email_hash": null,
+  "owner_email_present": false,
+  "sheet_row": 2156,
+  "sheet_url": "https://docs.google.com/spreadsheets/d/1GE7PUq-UT6x2rBN-Q2ksogbWpgyuh2SaxJyG_uEK6PU/edit#gid=472328231&range=A2156",
+  "current_landing_page": "https://agroverse.shop/shipments/agl13/index.html",
+  "qr_image_url": "https://raw.githubusercontent.com/TrueSightDAO/lineage-assets/main/pngs/2025_20261229_80_C70.png",
+  "scan_target": "https://truesight.me/qr/?id=2025_20261229_80_C70",
+  "edgar_resolve_url": "https://edgar.truesight.me/agroverse/qr-code-check?qr_code=2025_20261229_80_C70",
+  "_seeded_at": "2026-12-29T09:58:34Z",
+  "_source": "seed_from_sheet.py"
+}
