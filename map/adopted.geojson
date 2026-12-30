@@ -1614,6 +1614,42 @@
     ]
    },
    "properties": {
+    "qr_id": "pk-Fd3q3S0Bq-6F",
+    "guardian": "M. S.",
+    "planting_farm": "Sítio Catarinense",
+    "planting_region": "Anapu, Pará",
+    "planted_at": "2026-10-12",
+    "scan_target": "https://truesight.me/qr/?id=pk-Fd3q3S0Bq-6F"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -51.57497,
+     -3.522919
+    ]
+   },
+   "properties": {
+    "qr_id": "pk-FgGGKCdJFijx",
+    "guardian": "M. A.",
+    "planting_farm": "Sítio Catarinense",
+    "planting_region": "Anapu, Pará",
+    "planted_at": "2026-10-12",
+    "scan_target": "https://truesight.me/qr/?id=pk-FgGGKCdJFijx"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -51.57497,
+     -3.522919
+    ]
+   },
+   "properties": {
     "qr_id": "pk-GS2vciUwr369",
     "guardian": "Momina A.",
     "planting_farm": "Sítio Catarinense",
@@ -1782,6 +1818,24 @@
     "planting_region": "Anapu, Pará",
     "planted_at": "2026-10-12",
     "scan_target": "https://truesight.me/qr/?id=pk-MLyFddTpWh1e"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -51.57497,
+     -3.522919
+    ]
+   },
+   "properties": {
+    "qr_id": "pk-NTqCXKtd7yXC",
+    "guardian": "M. T.",
+    "planting_farm": "Sítio Catarinense",
+    "planting_region": "Anapu, Pará",
+    "planted_at": "2026-10-12",
+    "scan_target": "https://truesight.me/qr/?id=pk-NTqCXKtd7yXC"
    }
   },
   {
@@ -2358,6 +2412,24 @@
     "planting_region": "",
     "planted_at": "2026-09-29",
     "scan_target": "https://truesight.me/qr/?id=pk-kRNjwo8Iqpwa"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -51.57497,
+     -3.522919
+    ]
+   },
+   "properties": {
+    "qr_id": "pk-kW9Dr8DAEJ5O",
+    "guardian": "Arham I.",
+    "planting_farm": "Sítio Catarinense",
+    "planting_region": "Anapu, Pará",
+    "planted_at": "2026-10-12",
+    "scan_target": "https://truesight.me/qr/?id=pk-kW9Dr8DAEJ5O"
    }
   },
   {
