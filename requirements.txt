@@ -1,6 +1,10 @@
 # Third-party deps for scripts/ (everything else is stdlib).
 # The autopilot box installs these globally; CI installs them here.
 gspread>=6.0
+# scripts/qr_generator (batch_compiler.py -> gdrive.py) imports googleapiclient.
+# Without it batch_compiler sets gdrive=None and generate-qr-pngs.yml dies with
+# AttributeError: 'NoneType' object has no attribute 'DEFAULT_CREDENTIALS_FILE'.
+google-api-python-client>=2.111
 Pillow>=10.0
 # QR label renderer (scripts/qr_generator/batch_compiler.py) + the workflow's
 # post-render report step. Missing qrcode made generate-qr-pngs.yml fail on
