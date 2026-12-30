@@ -1339,6 +1339,24 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -51.574971,
+     -3.522919
+    ]
+   },
+   "properties": {
+    "qr_id": "pk-2QBKOeqIfVSG",
+    "guardian": "Fahad H.",
+    "planting_farm": "Sítio Catarinense",
+    "planting_region": "Anapu, Pará",
+    "planted_at": "2026-10-12",
+    "scan_target": "https://truesight.me/qr/?id=pk-2QBKOeqIfVSG"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -51.57497,
      -3.522919
     ]
@@ -1501,6 +1519,24 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -51.574971,
+     -3.522919
+    ]
+   },
+   "properties": {
+    "qr_id": "pk-DXDofYc0ESp7",
+    "guardian": "Saima K.",
+    "planting_farm": "Sítio Catarinense",
+    "planting_region": "Anapu, Pará",
+    "planted_at": "2026-10-12",
+    "scan_target": "https://truesight.me/qr/?id=pk-DXDofYc0ESp7"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -51.574781,
      -3.522895
     ]
@@ -1638,6 +1674,24 @@
     "planting_region": "Anapu, Pará",
     "planted_at": "2026-09-24",
     "scan_target": "https://truesight.me/qr/?id=pk-FVv9dt_vdgqm"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -51.574971,
+     -3.522919
+    ]
+   },
+   "properties": {
+    "qr_id": "pk-FaSZxIBdebqe",
+    "guardian": "Nosheen S.",
+    "planting_farm": "Sítio Catarinense",
+    "planting_region": "Anapu, Pará",
+    "planted_at": "2026-10-12",
+    "scan_target": "https://truesight.me/qr/?id=pk-FaSZxIBdebqe"
    }
   },
   {
@@ -2484,6 +2538,24 @@
     "planting_region": "Anapu, Pará",
     "planted_at": "2026-09-24",
     "scan_target": "https://truesight.me/qr/?id=pk-gXS5pgwAvNR6"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -51.574971,
+     -3.522919
+    ]
+   },
+   "properties": {
+    "qr_id": "pk-h5qizrAWl76c",
+    "guardian": "Asifa K.",
+    "planting_farm": "Sítio Catarinense",
+    "planting_region": "Anapu, Pará",
+    "planted_at": "2026-10-12",
+    "scan_target": "https://truesight.me/qr/?id=pk-h5qizrAWl76c"
    }
   },
   {
