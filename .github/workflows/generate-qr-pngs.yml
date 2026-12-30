@@ -108,7 +108,8 @@ jobs:
           codes="$(echo "${QR_CODES:-}" | tr ',' ' ' | xargs || true)"
           if [ -n "$codes" ]; then
             # shellcheck disable=SC2206
-            ARGS+=(--qr $codes)
+            # --qr is action=append: one flag PER code ("--qr a b" is a usage error).
+            for c in $codes; do ARGS+=(--qr "$c"); done
             echo "Rendering explicit codes: $codes"
           elif [ "${ONLY_MISSING:-true}" = "true" ]; then
             ARGS+=(--only-missing-png)
