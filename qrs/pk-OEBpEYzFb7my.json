@@ -1,0 +1,48 @@
+{
+  "qr_id": "pk-OEBpEYzFb7my",
+  "asset_type": "tree",
+  "schema_version": "v0",
+  "minted_at": "2026-12-30",
+  "minted_by": "Gary Teh",
+  "status": "SOLD",
+  "current_holder": null,
+  "lineage": {
+    "farm": "ERA Butterfly Effect Club",
+    "state": "",
+    "country": "",
+    "harvest_year": "",
+    "sku": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+    "product_image": "",
+    "price": "1",
+    "planted_at": null,
+    "latitude": "",
+    "longitude": "",
+    "planting_video_url": "",
+    "seedling_photo_url": "",
+    "location_text": "https://github.com/TrueSightDAO/lineage-assets/blob/main/pngs/pk-OEBpEYzFb7my.png"
+  },
+  "tree_guardian_name": "Hajira Sajjid",
+  "events": [
+    {
+      "type": "minted",
+      "at": "2026-12-30",
+      "by": "Gary Teh",
+      "notes": "QR generated and registered on Agroverse QR codes sheet"
+    },
+    {
+      "type": "sold",
+      "by": "BEC",
+      "notes": "Per Agroverse QR codes sheet status"
+    }
+  ],
+  "owner_email_hash": null,
+  "owner_email_present": false,
+  "sheet_row": 2158,
+  "sheet_url": "https://docs.google.com/spreadsheets/d/1GE7PUq-UT6x2rBN-Q2ksogbWpgyuh2SaxJyG_uEK6PU/edit#gid=472328231&range=A2158",
+  "current_landing_page": "https://truesight.me/programs/butterfly-effect/credentials/#pk-OEBpEYzFb7my",
+  "qr_image_url": "https://raw.githubusercontent.com/TrueSightDAO/lineage-assets/main/pngs/pk-OEBpEYzFb7my.png",
+  "scan_target": "https://truesight.me/qr/?id=pk-OEBpEYzFb7my",
+  "edgar_resolve_url": "https://edgar.truesight.me/agroverse/qr-code-check?qr_code=pk-OEBpEYzFb7my",
+  "_seeded_at": "2026-12-30T06:24:52Z",
+  "_source": "seed_from_sheet.py"
+}

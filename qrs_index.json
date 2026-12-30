@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-30T03:42:54Z",
+  "generated_at": "2026-12-30T06:24:52Z",
   "source": "build_index.py",
-  "qr_count": 2157,
+  "qr_count": 2159,
   "by_status": {
+    "SOLD": 730,
     "MINTED": 1231,
-    "SOLD": 728,
     "ASSIGNED_TO_TREE": 68,
     "INVALIDATED": 4,
     "EXPENSED": 5,
@@ -14,10 +14,44 @@
     "GIFT": 3
   },
   "by_asset_type": {
-    "cacao_bag": 1516,
-    "tree": 641
+    "tree": 643,
+    "cacao_bag": 1516
   },
   "qrs": [
+    {
+      "qr_id": "pk-YiOGUB9t7zql",
+      "asset_type": "tree",
+      "status": "SOLD",
+      "farm": "ERA Butterfly Effect Club",
+      "country": "",
+      "harvest_year": "",
+      "product": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+      "product_image": "",
+      "price": "1",
+      "owner_email_present": false,
+      "owner_email_hash": "",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/1GE7PUq-UT6x2rBN-Q2ksogbWpgyuh2SaxJyG_uEK6PU/edit#gid=472328231&range=A2159",
+      "minted_at": "2026-12-30",
+      "current_holder": null,
+      "scan_target": "https://truesight.me/qr/?id=pk-YiOGUB9t7zql"
+    },
+    {
+      "qr_id": "pk-OEBpEYzFb7my",
+      "asset_type": "tree",
+      "status": "SOLD",
+      "farm": "ERA Butterfly Effect Club",
+      "country": "",
+      "harvest_year": "",
+      "product": "Butterfly Effect Club Tree Planting Pledge - QR Code",
+      "product_image": "",
+      "price": "1",
+      "owner_email_present": false,
+      "owner_email_hash": "",
+      "sheet_url": "https://docs.google.com/spreadsheets/d/1GE7PUq-UT6x2rBN-Q2ksogbWpgyuh2SaxJyG_uEK6PU/edit#gid=472328231&range=A2158",
+      "minted_at": "2026-12-30",
+      "current_holder": null,
+      "scan_target": "https://truesight.me/qr/?id=pk-OEBpEYzFb7my"
+    },
     {
       "qr_id": "2025_20261229_9_C81",
       "asset_type": "cacao_bag",
