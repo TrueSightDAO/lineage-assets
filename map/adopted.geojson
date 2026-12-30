@@ -1321,6 +1321,24 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -51.300393,
+     -3.389093
+    ]
+   },
+   "properties": {
+    "qr_id": "pk-AYaWLpc6YFZs",
+    "guardian": "Fatima T.",
+    "planting_farm": "",
+    "planting_region": "",
+    "planted_at": "2026-09-29",
+    "scan_target": "https://truesight.me/qr/?id=pk-AYaWLpc6YFZs"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -51.574754,
      -3.522983
     ]
@@ -1537,6 +1555,24 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -51.300536,
+     -3.389498
+    ]
+   },
+   "properties": {
+    "qr_id": "pk-fDfmXT1aG3vy",
+    "guardian": "Malina M.",
+    "planting_farm": "",
+    "planting_region": "",
+    "planted_at": "2026-09-29",
+    "scan_target": "https://truesight.me/qr/?id=pk-fDfmXT1aG3vy"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -51.574754,
      -3.522983
     ]
@@ -1609,6 +1645,24 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -51.326778,
+     -3.672322
+    ]
+   },
+   "properties": {
+    "qr_id": "pk-uAjDCC7wR-0x",
+    "guardian": "Hamza H.",
+    "planting_farm": "",
+    "planting_region": "",
+    "planted_at": "2026-09-29",
+    "scan_target": "https://truesight.me/qr/?id=pk-uAjDCC7wR-0x"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -51.574781,
      -3.522895
     ]
@@ -1620,6 +1674,24 @@
     "planting_region": "Anapu, Pará",
     "planted_at": "2026-09-24",
     "scan_target": "https://truesight.me/qr/?id=pk-w7X8Ji8bqMfp"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -51.300536,
+     -3.389498
+    ]
+   },
+   "properties": {
+    "qr_id": "pk-xXNke871qn-e",
+    "guardian": "Eman Z.",
+    "planting_farm": "",
+    "planting_region": "",
+    "planted_at": "2026-09-29",
+    "scan_target": "https://truesight.me/qr/?id=pk-xXNke871qn-e"
    }
   }
  ]

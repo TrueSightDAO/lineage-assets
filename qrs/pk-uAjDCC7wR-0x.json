@@ -4,7 +4,7 @@
   "schema_version": "v0",
   "minted_at": "2026-06-02",
   "minted_by": "Gary Teh",
-  "status": "SOLD",
+  "status": "ASSIGNED_TO_TREE",
   "current_holder": null,
   "lineage": {
     "farm": "ERA Butterfly Effect Club",
@@ -14,12 +14,14 @@
     "sku": "Butterfly Effect Club Tree Planting Pledge - QR Code",
     "product_image": "",
     "price": "1",
-    "planted_at": null,
-    "latitude": "",
-    "longitude": "",
+    "planted_at": "2026-09-29",
+    "latitude": "-3.672322222",
+    "longitude": "-51.32677778",
     "planting_video_url": "",
-    "seedling_photo_url": "",
-    "location_text": "https://github.com/TrueSightDAO/qr_codes/blob/main/pk-uAjDCC7wR-0x.png"
+    "seedling_photo_url": "https://github.com/TrueSightDAO/sunmint/tree/main/images/20260929145643_MIIBIjANBgkqhkiG9w0B.jpg",
+    "location_text": "https://github.com/TrueSightDAO/qr_codes/blob/main/pk-uAjDCC7wR-0x.png",
+    "linked_tree": "Edgar_20260929181630_227",
+    "linked_at": "2026-12-30T16:02:40Z"
   },
   "tree_guardian_name": "Hamza Habib",
   "events": [
@@ -33,6 +35,12 @@
       "type": "sold",
       "by": "BEC",
       "notes": "Per Agroverse QR codes sheet status"
+    },
+    {
+      "type": "planted",
+      "at": "2026-09-29",
+      "by": "Gary Teh",
+      "notes": "Tree planted in the field"
     }
   ],
   "owner_email_hash": null,
@@ -43,6 +51,6 @@
   "qr_image_url": "https://raw.githubusercontent.com/TrueSightDAO/lineage-assets/main/pngs/pk-uAjDCC7wR-0x.png",
   "scan_target": "https://truesight.me/qr/?id=pk-uAjDCC7wR-0x",
   "edgar_resolve_url": "https://edgar.truesight.me/agroverse/qr-code-check?qr_code=pk-uAjDCC7wR-0x",
-  "_seeded_at": "2026-12-30T11:15:28Z",
+  "_seeded_at": "2026-12-30T16:02:53Z",
   "_source": "seed_from_sheet.py"
 }
