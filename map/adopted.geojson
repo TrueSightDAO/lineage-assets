@@ -1297,6 +1297,24 @@
     "planted_at": "2026-08-22",
     "scan_target": "https://truesight.me/qr/?id=TEST_AGL4_20260822_3"
    }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -51.574971,
+     -3.52292
+    ]
+   },
+   "properties": {
+    "qr_id": "pk-UnHl7lBpTBlH",
+    "guardian": "Ayesha T.",
+    "planting_farm": "Sítio Catarinense",
+    "planting_region": "Anapu, Pará",
+    "planted_at": "2026-09-24",
+    "scan_target": "https://truesight.me/qr/?id=pk-UnHl7lBpTBlH"
+   }
   }
  ]
 }
