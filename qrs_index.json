@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-30T18:41:53Z",
+  "generated_at": "2026-12-30T18:51:48Z",
   "source": "build_index.py",
   "qr_count": 2159,
   "by_status": {
     "ASSIGNED_TO_TREE": 166,
-    "MINTED": 1231,
-    "SOLD": 632,
+    "MINTED": 1230,
+    "SOLD": 633,
     "INVALIDATED": 4,
     "EXPENSED": 5,
     "VOID": 1,
@@ -33953,7 +33953,7 @@
     {
       "qr_id": "2024OSCAR_20250826_NIBS_30",
       "asset_type": "cacao_bag",
-      "status": "MINTED",
+      "status": "SOLD",
       "farm": "Oscar Farm",
       "country": "Brazil",
       "harvest_year": "2024",
