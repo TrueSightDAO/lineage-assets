@@ -21,7 +21,7 @@
     "seedling_photo_url": "",
     "location_text": "https://github.com/TrueSightDAO/qr_codes/blob/main/pk-UnHl7lBpTBlH.png"
   },
-  "tree_guardian_name": "",
+  "tree_guardian_name": "Ayesha Tabassum",
   "events": [
     {
       "type": "minted",
@@ -37,12 +37,12 @@
   ],
   "owner_email_hash": null,
   "owner_email_present": false,
-  "sheet_row": null,
-  "sheet_url": "",
+  "sheet_row": 1461,
+  "sheet_url": "https://docs.google.com/spreadsheets/d/1GE7PUq-UT6x2rBN-Q2ksogbWpgyuh2SaxJyG_uEK6PU/edit#gid=472328231&range=A1461",
   "current_landing_page": "https://truesight.me/programs/butterfly-effect/credentials/#pk-UnHl7lBpTBlH",
   "qr_image_url": "https://raw.githubusercontent.com/TrueSightDAO/lineage-assets/main/pngs/pk-UnHl7lBpTBlH.png",
   "scan_target": "https://truesight.me/qr/?id=pk-UnHl7lBpTBlH",
   "edgar_resolve_url": "https://edgar.truesight.me/agroverse/qr-code-check?qr_code=pk-UnHl7lBpTBlH",
-  "_seeded_at": "2026-12-30T06:37:53Z",
-  "_source": "batch_compiler.py"
+  "_seeded_at": "2026-12-30T11:15:28Z",
+  "_source": "seed_from_sheet.py"
 }

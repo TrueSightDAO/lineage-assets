@@ -21,7 +21,7 @@
     "seedling_photo_url": "",
     "location_text": "https://github.com/TrueSightDAO/lineage-assets/blob/main/pngs/pk-OEBpEYzFb7my.png"
   },
-  "tree_guardian_name": "",
+  "tree_guardian_name": "Hajira Sajjid",
   "events": [
     {
       "type": "minted",
@@ -37,12 +37,12 @@
   ],
   "owner_email_hash": null,
   "owner_email_present": false,
-  "sheet_row": null,
-  "sheet_url": "",
+  "sheet_row": 2158,
+  "sheet_url": "https://docs.google.com/spreadsheets/d/1GE7PUq-UT6x2rBN-Q2ksogbWpgyuh2SaxJyG_uEK6PU/edit#gid=472328231&range=A2158",
   "current_landing_page": "https://truesight.me/programs/butterfly-effect/credentials/#pk-OEBpEYzFb7my",
   "qr_image_url": "https://raw.githubusercontent.com/TrueSightDAO/lineage-assets/main/pngs/pk-OEBpEYzFb7my.png",
   "scan_target": "https://truesight.me/qr/?id=pk-OEBpEYzFb7my",
   "edgar_resolve_url": "https://edgar.truesight.me/agroverse/qr-code-check?qr_code=pk-OEBpEYzFb7my",
-  "_seeded_at": "2026-12-30T06:38:00Z",
-  "_source": "batch_compiler.py"
+  "_seeded_at": "2026-12-30T11:15:28Z",
+  "_source": "seed_from_sheet.py"
 }
