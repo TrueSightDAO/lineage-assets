@@ -19,7 +19,9 @@
     "longitude": "",
     "planting_video_url": "",
     "seedling_photo_url": "",
-    "location_text": "https://github.com/TrueSightDAO/qr_codes/blob/main/pk-mCtkfhPhU8BK.png"
+    "location_text": "https://github.com/TrueSightDAO/qr_codes/blob/main/pk-mCtkfhPhU8BK.png",
+    "linked_tree": "Edgar_20260924132231_091",
+    "linked_at": "2026-12-30T15:59:44Z"
   },
   "tree_guardian_name": "Rameesa Naseer ud Din",
   "events": [
@@ -43,6 +45,6 @@
   "qr_image_url": "https://raw.githubusercontent.com/TrueSightDAO/lineage-assets/main/pngs/pk-mCtkfhPhU8BK.png",
   "scan_target": "https://truesight.me/qr/?id=pk-mCtkfhPhU8BK",
   "edgar_resolve_url": "https://edgar.truesight.me/agroverse/qr-code-check?qr_code=pk-mCtkfhPhU8BK",
-  "_seeded_at": "2026-12-30T11:15:28Z",
+  "_seeded_at": "2026-12-30T15:59:52Z",
   "_source": "seed_from_sheet.py"
 }
