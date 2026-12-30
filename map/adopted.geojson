@@ -1447,6 +1447,42 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -51.574754,
+     -3.522983
+    ]
+   },
+   "properties": {
+    "qr_id": "pk-ZYIdgV-VYhvk",
+    "guardian": "Saif-ur-Rehman",
+    "planting_farm": "Sítio Catarinense",
+    "planting_region": "Anapu, Pará",
+    "planted_at": "2026-09-24",
+    "scan_target": "https://truesight.me/qr/?id=pk-ZYIdgV-VYhvk"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -51.574754,
+     -3.522983
+    ]
+   },
+   "properties": {
+    "qr_id": "pk-gXS5pgwAvNR6",
+    "guardian": "Assadullah S.",
+    "planting_farm": "Sítio Catarinense",
+    "planting_region": "Anapu, Pará",
+    "planted_at": "2026-09-24",
+    "scan_target": "https://truesight.me/qr/?id=pk-gXS5pgwAvNR6"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -51.574812,
      -3.522803
     ]

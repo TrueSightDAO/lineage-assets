@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-30T16:00:59Z",
+  "generated_at": "2026-12-30T16:01:31Z",
   "source": "build_index.py",
   "qr_count": 2159,
   "by_status": {
-    "SOLD": 719,
+    "SOLD": 717,
     "MINTED": 1231,
-    "ASSIGNED_TO_TREE": 79,
+    "ASSIGNED_TO_TREE": 81,
     "INVALIDATED": 4,
     "EXPENSED": 5,
     "VOID": 1,
@@ -10731,7 +10731,7 @@
     {
       "qr_id": "pk-gXS5pgwAvNR6",
       "asset_type": "tree",
-      "status": "SOLD",
+      "status": "ASSIGNED_TO_TREE",
       "farm": "ERA Butterfly Effect Club",
       "country": "",
       "harvest_year": "",
@@ -10918,7 +10918,7 @@
     {
       "qr_id": "pk-ZYIdgV-VYhvk",
       "asset_type": "tree",
-      "status": "SOLD",
+      "status": "ASSIGNED_TO_TREE",
       "farm": "ERA Butterfly Effect Club",
       "country": "",
       "harvest_year": "",
