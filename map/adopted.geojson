@@ -1303,6 +1303,42 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -51.574781,
+     -3.522895
+    ]
+   },
+   "properties": {
+    "qr_id": "pk-5h_LyW0Ggge8",
+    "guardian": "Yousuf M.",
+    "planting_farm": "Sítio Catarinense",
+    "planting_region": "Anapu, Pará",
+    "planted_at": "2026-09-24",
+    "scan_target": "https://truesight.me/qr/?id=pk-5h_LyW0Ggge8"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -51.574812,
+     -3.522803
+    ]
+   },
+   "properties": {
+    "qr_id": "pk-BxUykgKZeX40",
+    "guardian": "Tayyaba I.",
+    "planting_farm": "Sítio Catarinense",
+    "planting_region": "Anapu, Pará",
+    "planted_at": "2026-09-24",
+    "scan_target": "https://truesight.me/qr/?id=pk-BxUykgKZeX40"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -51.574812,
      -3.522803
     ]
@@ -1314,6 +1350,24 @@
     "planting_region": "Anapu, Pará",
     "planted_at": "2026-09-24",
     "scan_target": "https://truesight.me/qr/?id=pk-DDRZ4LAfjYqp"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -51.574781,
+     -3.522895
+    ]
+   },
+   "properties": {
+    "qr_id": "pk-DaIKW8Lub7a5",
+    "guardian": "Umme F.",
+    "planting_farm": "Sítio Catarinense",
+    "planting_region": "Anapu, Pará",
+    "planted_at": "2026-09-24",
+    "scan_target": "https://truesight.me/qr/?id=pk-DaIKW8Lub7a5"
    }
   },
   {
@@ -1422,6 +1476,24 @@
     "planting_region": "Anapu, Pará",
     "planted_at": "2026-09-24",
     "scan_target": "https://truesight.me/qr/?id=pk-reZoV5ltBwFD"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -51.574781,
+     -3.522895
+    ]
+   },
+   "properties": {
+    "qr_id": "pk-w7X8Ji8bqMfp",
+    "guardian": "Yasir D.",
+    "planting_farm": "Sítio Catarinense",
+    "planting_region": "Anapu, Pará",
+    "planted_at": "2026-09-24",
+    "scan_target": "https://truesight.me/qr/?id=pk-w7X8Ji8bqMfp"
    }
   }
  ]

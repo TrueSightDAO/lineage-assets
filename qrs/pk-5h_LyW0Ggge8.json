@@ -4,7 +4,7 @@
   "schema_version": "v0",
   "minted_at": "2026-06-02",
   "minted_by": "Gary Teh",
-  "status": "SOLD",
+  "status": "ASSIGNED_TO_TREE",
   "current_holder": null,
   "lineage": {
     "farm": "ERA Butterfly Effect Club",
@@ -14,12 +14,19 @@
     "sku": "Butterfly Effect Club Tree Planting Pledge - QR Code",
     "product_image": "",
     "price": "1",
-    "planted_at": null,
-    "latitude": "",
-    "longitude": "",
+    "planted_at": "2026-09-24",
+    "latitude": "-3.522895",
+    "longitude": "-51.574781",
     "planting_video_url": "",
-    "seedling_photo_url": "",
-    "location_text": "https://github.com/TrueSightDAO/qr_codes/blob/main/pk-5h_LyW0Ggge8.png"
+    "seedling_photo_url": "https://github.com/TrueSightDAO/sunmint/tree/main/images/20260924102454_MIIBIjANBgkqhkiG9w0B.jpg",
+    "location_text": "https://github.com/TrueSightDAO/qr_codes/blob/main/pk-5h_LyW0Ggge8.png",
+    "linked_tree": "Edgar_20260924132457_105",
+    "linked_at": "2026-12-30T16:00:50Z",
+    "planting_site": {
+      "plot_id": "SC-P1",
+      "farm": "Sítio Catarinense",
+      "region": "Anapu, Pará"
+    }
   },
   "tree_guardian_name": "Yousuf Mansoor",
   "events": [
@@ -33,6 +40,12 @@
       "type": "sold",
       "by": "BEC",
       "notes": "Per Agroverse QR codes sheet status"
+    },
+    {
+      "type": "planted",
+      "at": "2026-09-24",
+      "by": "Gary Teh",
+      "notes": "Tree planted in the field"
     }
   ],
   "owner_email_hash": null,
@@ -43,6 +56,6 @@
   "qr_image_url": "https://raw.githubusercontent.com/TrueSightDAO/lineage-assets/main/pngs/pk-5h_LyW0Ggge8.png",
   "scan_target": "https://truesight.me/qr/?id=pk-5h_LyW0Ggge8",
   "edgar_resolve_url": "https://edgar.truesight.me/agroverse/qr-code-check?qr_code=pk-5h_LyW0Ggge8",
-  "_seeded_at": "2026-12-30T11:15:28Z",
+  "_seeded_at": "2026-12-30T16:00:59Z",
   "_source": "seed_from_sheet.py"
 }
