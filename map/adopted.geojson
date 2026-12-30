@@ -1465,6 +1465,24 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -51.57497,
+     -3.522919
+    ]
+   },
+   "properties": {
+    "qr_id": "pk-PF1DMYbrF9wX",
+    "guardian": "Mehar A.",
+    "planting_farm": "Sítio Catarinense",
+    "planting_region": "Anapu, Pará",
+    "planted_at": "2026-10-12",
+    "scan_target": "https://truesight.me/qr/?id=pk-PF1DMYbrF9wX"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -51.574812,
      -3.522803
     ]
@@ -1609,6 +1627,24 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -51.30038,
+     -3.389065
+    ]
+   },
+   "properties": {
+    "qr_id": "pk-kRNjwo8Iqpwa",
+    "guardian": "Manha M.",
+    "planting_farm": "",
+    "planting_region": "",
+    "planted_at": "2026-09-29",
+    "scan_target": "https://truesight.me/qr/?id=pk-kRNjwo8Iqpwa"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -51.574812,
      -3.522803
     ]
@@ -1656,6 +1692,24 @@
     "planting_region": "",
     "planted_at": "2026-09-29",
     "scan_target": "https://truesight.me/qr/?id=pk-uAjDCC7wR-0x"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -51.30038,
+     -3.389065
+    ]
+   },
+   "properties": {
+    "qr_id": "pk-uIogqc4C5cZ-",
+    "guardian": "Maryam K.",
+    "planting_farm": "",
+    "planting_region": "",
+    "planted_at": "2026-09-29",
+    "scan_target": "https://truesight.me/qr/?id=pk-uIogqc4C5cZ-"
    }
   },
   {
