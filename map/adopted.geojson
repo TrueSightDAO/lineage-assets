@@ -97,6 +97,24 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -51.850942,
+     -3.389772
+    ]
+   },
+   "properties": {
+    "qr_id": "2024OSCAR_20250826_NIBS_30",
+    "guardian": "Hummingbird B.",
+    "planting_farm": "Paulo La do Sitio",
+    "planting_region": "Medio Xingu, Para",
+    "planted_at": "2026-09-08",
+    "scan_target": "https://truesight.me/qr/?id=2024OSCAR_20250826_NIBS_30"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -51.850856,
      -3.389806
     ]
