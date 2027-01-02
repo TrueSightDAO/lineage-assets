@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "count": 1,
-  "generated_at": "2027-01-02T05:33:22Z",
+  "count": 3,
+  "generated_at": "2027-01-02T05:38:26Z",
   "source": "gary-mac truesight_media_courier",
   "daemon_running": true,
   "items": [
@@ -11,6 +11,18 @@
       "status": "uploading",
       "sha256": "4a794aeb1a4d259f59baa049cc95253edaff04ee60cc27fbc2e329b94dd5fc6d",
       "added_at": "2027-01-02T05:31:22Z"
+    },
+    {
+      "filename": "chocolate_dripped_bacon_quartzite.zip",
+      "size_bytes": 686618540,
+      "status": "queued",
+      "added_at": "2027-01-02T05:33:40Z"
+    },
+    {
+      "filename": "winter_solstics_2027_quartzite.zip",
+      "size_bytes": 794637447,
+      "status": "queued",
+      "added_at": "2027-01-02T05:37:42Z"
     }
   ]
 }
