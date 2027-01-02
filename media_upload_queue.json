@@ -1,8 +1,16 @@
 {
   "status": "success",
-  "count": 0,
-  "generated_at": "2026-12-28T11:26:13Z",
+  "count": 1,
+  "generated_at": "2027-01-02T05:33:22Z",
   "source": "gary-mac truesight_media_courier",
   "daemon_running": true,
-  "items": []
+  "items": [
+    {
+      "filename": "bombay_beach_2027_new_years_eve.zip",
+      "size_bytes": 681753496,
+      "status": "uploading",
+      "sha256": "4a794aeb1a4d259f59baa049cc95253edaff04ee60cc27fbc2e329b94dd5fc6d",
+      "added_at": "2027-01-02T05:31:22Z"
+    }
+  ]
 }
