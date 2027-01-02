@@ -655,6 +655,24 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -51.850944,
+     -3.38975
+    ]
+   },
+   "properties": {
+    "qr_id": "2024_20261027_16",
+    "guardian": "Dax H.",
+    "planting_farm": "Paulo La do Sitio",
+    "planting_region": "Medio Xingu, Para",
+    "planted_at": "2026-09-08",
+    "scan_target": "https://truesight.me/qr/?id=2024_20261027_16"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -51.851128,
      -3.389839
     ]
@@ -792,6 +810,24 @@
     "planting_region": "Medio Xingu, Para",
     "planted_at": "2026-09-08",
     "scan_target": "https://truesight.me/qr/?id=2024_20261027_24"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -51.850922,
+     -3.389725
+    ]
+   },
+   "properties": {
+    "qr_id": "2024_20261027_25",
+    "guardian": "Sullivan G.",
+    "planting_farm": "Paulo La do Sitio",
+    "planting_region": "Medio Xingu, Para",
+    "planted_at": "2026-09-08",
+    "scan_target": "https://truesight.me/qr/?id=2024_20261027_25"
    }
   },
   {
@@ -1123,6 +1159,24 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -51.850906,
+     -3.389736
+    ]
+   },
+   "properties": {
+    "qr_id": "2025_20261025_32",
+    "guardian": "Livi M.",
+    "planting_farm": "Paulo La do Sitio",
+    "planting_region": "Medio Xingu, Para",
+    "planted_at": "2026-09-08",
+    "scan_target": "https://truesight.me/qr/?id=2025_20261025_32"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -51.852478,
      -3.388214
     ]
@@ -1134,6 +1188,24 @@
     "planting_region": "Medio Xingu, Para",
     "planted_at": "2026-09-08",
     "scan_target": "https://truesight.me/qr/?id=2025_20261025_34"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -51.850933,
+     -3.389744
+    ]
+   },
+   "properties": {
+    "qr_id": "2025_20261025_36",
+    "guardian": "Livi M.",
+    "planting_farm": "Paulo La do Sitio",
+    "planting_region": "Medio Xingu, Para",
+    "planted_at": "2026-09-08",
+    "scan_target": "https://truesight.me/qr/?id=2025_20261025_36"
    }
   },
   {

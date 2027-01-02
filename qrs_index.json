@@ -1,11 +1,11 @@
 {
-  "generated_at": "2027-01-02T00:15:35Z",
+  "generated_at": "2027-01-02T00:16:58Z",
   "source": "build_index.py",
   "qr_count": 2159,
   "by_status": {
-    "ASSIGNED_TO_TREE": 167,
+    "ASSIGNED_TO_TREE": 171,
     "MINTED": 1230,
-    "SOLD": 632,
+    "SOLD": 628,
     "INVALIDATED": 4,
     "EXPENSED": 5,
     "VOID": 1,
@@ -14,8 +14,8 @@
     "GIFT": 3
   },
   "by_asset_type": {
-    "tree": 645,
-    "cacao_bag": 1514
+    "tree": 649,
+    "cacao_bag": 1510
   },
   "qrs": [
     {
@@ -4712,8 +4712,8 @@
     },
     {
       "qr_id": "2024_20261027_25",
-      "asset_type": "cacao_bag",
-      "status": "SOLD",
+      "asset_type": "tree",
+      "status": "ASSIGNED_TO_TREE",
       "farm": "Oscar's Farm",
       "country": "Brazil",
       "harvest_year": "2024",
@@ -4882,8 +4882,8 @@
     },
     {
       "qr_id": "2024_20261027_16",
-      "asset_type": "cacao_bag",
-      "status": "SOLD",
+      "asset_type": "tree",
+      "status": "ASSIGNED_TO_TREE",
       "farm": "Oscar's Farm",
       "country": "Brazil",
       "harvest_year": "2024",
@@ -5341,8 +5341,8 @@
     },
     {
       "qr_id": "2025_20261025_36",
-      "asset_type": "cacao_bag",
-      "status": "SOLD",
+      "asset_type": "tree",
+      "status": "ASSIGNED_TO_TREE",
       "farm": "Jesus do Deus",
       "country": "Brazil",
       "harvest_year": "2025",
@@ -5375,8 +5375,8 @@
     },
     {
       "qr_id": "2025_20261025_32",
-      "asset_type": "cacao_bag",
-      "status": "SOLD",
+      "asset_type": "tree",
+      "status": "ASSIGNED_TO_TREE",
       "farm": "Jesus do Deus",
       "country": "Brazil",
       "harvest_year": "2025",

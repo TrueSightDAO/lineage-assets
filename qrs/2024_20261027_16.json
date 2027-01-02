@@ -1,10 +1,10 @@
 {
   "qr_id": "2024_20261027_16",
-  "asset_type": "cacao_bag",
+  "asset_type": "tree",
   "schema_version": "v0",
   "minted_at": "2026-10-27",
   "minted_by": "Gary Teh",
-  "status": "SOLD",
+  "status": "ASSIGNED_TO_TREE",
   "current_holder": null,
   "lineage": {
     "farm": "Oscar's Farm",
@@ -13,8 +13,22 @@
     "harvest_year": "2024",
     "sku": "Agroverse 81% Cacao Chocolate Bar 50g | Oscar Cacao Nibs | Kirsten 20261027 | San Francisco - MAIN",
     "product_image": "",
-    "price": "10"
+    "price": "10",
+    "planted_at": "2026-09-08",
+    "latitude": "-3.38975",
+    "longitude": "-51.8509444",
+    "planting_video_url": "",
+    "seedling_photo_url": "https://raw.githubusercontent.com/TrueSightDAO/sunmint/main/images/20260908010326_090.jpg",
+    "location_text": "",
+    "linked_tree": "Edgar_20260908010326_089",
+    "linked_at": "2027-01-02T00:16:07Z",
+    "planting_site": {
+      "plot_id": "V-06-29-reforestation_20260907_plot_1",
+      "farm": "Paulo La do Sitio",
+      "region": "Medio Xingu, Para"
+    }
   },
+  "tree_guardian_name": "Dax Horning",
   "events": [
     {
       "type": "minted",
@@ -42,6 +56,6 @@
   "qr_image_url": "https://raw.githubusercontent.com/TrueSightDAO/lineage-assets/main/pngs/2024_20261027_16.png",
   "scan_target": "https://truesight.me/qr/?id=2024_20261027_16",
   "edgar_resolve_url": "https://edgar.truesight.me/agroverse/qr-code-check?qr_code=2024_20261027_16",
-  "_seeded_at": "2026-12-21T02:32:04Z",
+  "_seeded_at": "2027-01-02T00:16:58Z",
   "_source": "seed_from_sheet.py"
 }
