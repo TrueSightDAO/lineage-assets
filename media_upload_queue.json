@@ -1,16 +1,8 @@
 {
   "status": "success",
-  "count": 1,
-  "generated_at": "2027-01-02T06:24:13Z",
+  "count": 0,
+  "generated_at": "2027-01-02T06:39:18Z",
   "source": "gary-mac truesight_media_courier",
   "daemon_running": true,
-  "items": [
-    {
-      "filename": "winter_solstics_2027_quartzite.zip",
-      "size_bytes": 794637447,
-      "status": "uploading",
-      "sha256": "322372c4ba8e334b680323e6005b279ab697d68b4f908a23a4ffdf25a30e6926",
-      "added_at": "2027-01-02T05:37:42Z"
-    }
-  ]
+  "items": []
 }
